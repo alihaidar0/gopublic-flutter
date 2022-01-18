@@ -1,2 +1,3 @@
-export 'bloc/account_bloc.dart';
-export 'widgets/register_screen.dart';
+export 'bloc/register_bloc.dart';
+export 'models/models.dart';
+export 'widgets/widgets.dart';

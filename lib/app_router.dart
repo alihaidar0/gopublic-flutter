@@ -4,7 +4,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'view/view.dart';
 
 class AppRouter {
-  final _accountBloc = AccountBloc();
+  final _registerBloc = RegisterBloc();
   final _splashScreenBloc = SplashScreenBloc();
 
   Route? onGenerateRoute(RouteSettings settings) {
@@ -19,7 +19,7 @@ class AppRouter {
       case '/register':
         return MaterialPageRoute(
           builder: (_) => BlocProvider.value(
-            value: _accountBloc,
+            value: _registerBloc,
             child: const RegisterScreen(),
           ),
         );
@@ -29,6 +29,6 @@ class AppRouter {
   }
 
   void dispose() {
-    _accountBloc.close();
+    _registerBloc.close();
   }
 }
