@@ -8,7 +8,7 @@ abstract class RegisterEvent extends Equatable {
 }
 
 class RegisterUsernameChanged extends RegisterEvent {
-  const RegisterUsernameChanged(this.username);
+  const RegisterUsernameChanged({required this.username});
 
   final String username;
 

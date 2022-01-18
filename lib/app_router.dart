@@ -13,7 +13,7 @@ class AppRouter {
         return MaterialPageRoute(
           builder: (_) => BlocProvider.value(
             value: _splashScreenBloc,
-            child: SplashScreen(),
+            child: const SplashScreen(),
           ),
         );
       case '/register':

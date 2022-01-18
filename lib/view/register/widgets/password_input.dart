@@ -16,7 +16,7 @@ class PasswordInput extends StatelessWidget {
           initialValue: state.password.value,
           focusNode: focusNode,
           decoration: InputDecoration(
-            icon: const Icon(Icons.lock),
+            prefixIcon: const Icon(Icons.lock),
             helperText:
             '''Password should be at least 8 characters with at least one letter and number''',
             helperMaxLines: 2,
@@ -25,6 +25,21 @@ class PasswordInput extends StatelessWidget {
             errorText: state.password.invalid
                 ? '''Password must be at least 8 characters and contain at least one letter and number'''
                 : null,
+            border: OutlineInputBorder(
+                borderSide: BorderSide(
+                    color: Theme.of(context)
+                        .focusColor
+                        .withOpacity(0.2))),
+            focusedBorder: OutlineInputBorder(
+                borderSide: BorderSide(
+                    color: Theme.of(context)
+                        .focusColor
+                        .withOpacity(0.5))),
+            enabledBorder: OutlineInputBorder(
+                borderSide: BorderSide(
+                    color: Theme.of(context)
+                        .focusColor
+                        .withOpacity(0.2))),
           ),
           obscureText: true,
           onChanged: (value) {

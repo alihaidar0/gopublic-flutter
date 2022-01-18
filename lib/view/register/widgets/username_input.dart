@@ -13,14 +13,37 @@ class UsernameInput extends StatelessWidget {
     return BlocBuilder<RegisterBloc, RegisterState>(
       buildWhen: (previous, current) => previous.username != current.username,
       builder: (context, state) {
-        return TextField(
-          key: const Key('loginForm_usernameInput_textField'),
-          onChanged: (username) =>
-              context.read<RegisterBloc>().add(RegisterUsernameChanged(username)),
+        return TextFormField(
+          initialValue: state.email.value,
+          focusNode: focusNode,
           decoration: InputDecoration(
-            labelText: 'username',
-            errorText: state.username.invalid ? 'invalid username' : null,
+            prefixIcon: const Icon(Icons.account_circle_outlined),
+            labelText: 'Username',
+            helperText: 'e.g. joe',
+            errorText: state.email.invalid
+                ? 'Please ensure the username entered is valid'
+                : null,
+            border: OutlineInputBorder(
+                borderSide: BorderSide(
+                    color: Theme.of(context)
+                        .focusColor
+                        .withOpacity(0.2))),
+            focusedBorder: OutlineInputBorder(
+                borderSide: BorderSide(
+                    color: Theme.of(context)
+                        .focusColor
+                        .withOpacity(0.5))),
+            enabledBorder: OutlineInputBorder(
+                borderSide: BorderSide(
+                    color: Theme.of(context)
+                        .focusColor
+                        .withOpacity(0.2))),
           ),
+          keyboardType: TextInputType.emailAddress,
+          onChanged: (value) {
+            context.read<RegisterBloc>().add(RegisterUsernameChanged(username: value));
+          },
+          textInputAction: TextInputAction.next,
         );
       },
     );

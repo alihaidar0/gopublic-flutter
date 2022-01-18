@@ -16,12 +16,27 @@ class EmailInput extends StatelessWidget {
           initialValue: state.email.value,
           focusNode: focusNode,
           decoration: InputDecoration(
-            icon: const Icon(Icons.email),
+            prefixIcon: const Icon(Icons.email),
             labelText: 'Email',
             helperText: 'A complete, valid email e.g. joe@gmail.com',
             errorText: state.email.invalid
                 ? 'Please ensure the email entered is valid'
                 : null,
+            border: OutlineInputBorder(
+                borderSide: BorderSide(
+                    color: Theme.of(context)
+                        .focusColor
+                        .withOpacity(0.2))),
+            focusedBorder: OutlineInputBorder(
+                borderSide: BorderSide(
+                    color: Theme.of(context)
+                        .focusColor
+                        .withOpacity(0.5))),
+            enabledBorder: OutlineInputBorder(
+                borderSide: BorderSide(
+                    color: Theme.of(context)
+                        .focusColor
+                        .withOpacity(0.2))),
           ),
           keyboardType: TextInputType.emailAddress,
           onChanged: (value) {

@@ -27,5 +27,5 @@ class RegisterState extends Equatable {
   }
 
   @override
-  List<Object?> get props => [email, password, status];
+  List<Object?> get props => [username, email, password, status];
 }

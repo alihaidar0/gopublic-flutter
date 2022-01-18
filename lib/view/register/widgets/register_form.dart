@@ -21,13 +21,11 @@ class _RegisterFormState extends State<RegisterForm> {
     _usernameFocusNode.addListener(() {
       if (!_usernameFocusNode.hasFocus) {
         context.read<RegisterBloc>().add(RegisterUsernameUnfocused());
-        FocusScope.of(context).requestFocus(_usernameFocusNode);
       }
     });
     _emailFocusNode.addListener(() {
       if (!_emailFocusNode.hasFocus) {
         context.read<RegisterBloc>().add(RegisterEmailUnfocused());
-        FocusScope.of(context).requestFocus(_emailFocusNode);
       }
     });
     _passwordFocusNode.addListener(() {
@@ -39,6 +37,7 @@ class _RegisterFormState extends State<RegisterForm> {
 
   @override
   void dispose() {
+    _usernameFocusNode.dispose();
     _emailFocusNode.dispose();
     _passwordFocusNode.dispose();
     super.dispose();
@@ -74,8 +73,12 @@ class _RegisterFormState extends State<RegisterForm> {
         padding: const EdgeInsets.all(8.0),
         child: Column(
           children: <Widget>[
+            UsernameInput(focusNode: _usernameFocusNode),
+            const SizedBox(height: 20,),
             EmailInput(focusNode: _emailFocusNode),
+            const SizedBox(height: 20,),
             PasswordInput(focusNode: _passwordFocusNode),
+            const SizedBox(height: 20,),
             const SubmitButton(),
           ],
         ),
