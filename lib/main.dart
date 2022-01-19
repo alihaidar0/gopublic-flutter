@@ -5,10 +5,12 @@ import 'package:global_configuration/global_configuration.dart';
 
 import 'my_app.dart';
 import 'my_bloc_observer.dart';
-import 'utils/utils.dart';
+import 'src/repositories/repositories.dart';
+import 'src/utils/utils.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  await PreferencesRepository.init();
   SystemChrome.setPreferredOrientations(
       [DeviceOrientation.portraitUp, DeviceOrientation.portraitDown]);
   SystemChrome.setSystemUIOverlayStyle(SystemUiOverlayStyle.light.copyWith(

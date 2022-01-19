@@ -8,8 +8,10 @@ class SplashScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      body: _buildBody(context),
+    return SafeArea(
+      child: Scaffold(
+        body: _buildBody(context),
+      ),
     );
   }
 

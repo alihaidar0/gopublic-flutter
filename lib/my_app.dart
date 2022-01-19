@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-
+import 'package:flutter_localizations/flutter_localizations.dart';
+import 'generated/l10n.dart';
 import 'app_router.dart';
 
 class MyApp extends StatefulWidget {
@@ -18,6 +19,13 @@ class _MyAppState extends State<MyApp> {
         title: 'Go Public App',
         debugShowCheckedModeBanner: false,
         onGenerateRoute: _router.onGenerateRoute,
+        localizationsDelegates: const [
+          S.delegate,
+          GlobalMaterialLocalizations.delegate,
+          GlobalWidgetsLocalizations.delegate,
+        ],
+        supportedLocales: S.delegate.supportedLocales,
+        locale: const Locale("ar", ""),
         theme: ThemeData(
           fontFamily: 'ProductSans',
           primaryColor: Colors.white,
