@@ -1,0 +1,39 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+
+import '../../../../../../generated/l10n.dart';
+import '../register.dart';
+
+class RegisterPasswordInput extends StatelessWidget {
+  final FocusNode focusNode;
+
+  const RegisterPasswordInput({Key? key, required this.focusNode})
+      : super(key: key);
+
+  @override
+  Widget build(BuildContext context) {
+    return BlocBuilder<RegisterBloc, RegisterState>(
+      builder: (context, state) {
+        return TextFormField(
+          keyboardType: TextInputType.visiblePassword,
+          textDirection: TextDirection.ltr,
+          initialValue: state.password.value,
+          focusNode: focusNode,
+          decoration: InputDecoration(
+            prefixIcon: const Icon(Icons.lock),
+            labelText: S.of(context).password,
+            errorText:
+                state.password.invalid ? S.of(context).errorInPasswordInput : null,
+          ),
+          // obscureText: true,
+          onChanged: (value) {
+            context
+                .read<RegisterBloc>()
+                .add(RegisterPasswordChanged(password: value));
+          },
+          textInputAction: TextInputAction.done,
+        );
+      },
+    );
+  }
+}

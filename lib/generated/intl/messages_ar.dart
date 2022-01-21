@@ -22,6 +22,57 @@ class MessageLookup extends MessageLookupByLibrary {
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
-        "hello": MessageLookupByLibrary.simpleMessage("مرحبا")
+        "confirmIdentity": MessageLookupByLibrary.simpleMessage("تأكيد الهوية"),
+        "confirmPassword":
+            MessageLookupByLibrary.simpleMessage("تأكيد كلمة المرور"),
+        "confirmVerificationCode":
+            MessageLookupByLibrary.simpleMessage("تأكيد رمز التحقق"),
+        "didNotGetAMessage":
+            MessageLookupByLibrary.simpleMessage("لم تصلك رسالة؟"),
+        "doNotYouHaveAnAccount":
+            MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
+        "doYouHaveAnAccount":
+            MessageLookupByLibrary.simpleMessage("لديك حساب؟"),
+        "email": MessageLookupByLibrary.simpleMessage("البريد الإلكتروني"),
+        "enterTheNewPassword":
+            MessageLookupByLibrary.simpleMessage("أدخل كلمة المرور الجديدة"),
+        "enterTheVerificationCode":
+            MessageLookupByLibrary.simpleMessage("أدخل رمز التحقق"),
+        "enterYourPhoneNumber":
+            MessageLookupByLibrary.simpleMessage("أدخال رقم الجوال"),
+        "errorInConfirmPasswordInput":
+            MessageLookupByLibrary.simpleMessage("كلمة المرور يجب ان تتطابق"),
+        "errorInEmailInput": MessageLookupByLibrary.simpleMessage(
+            "الرجاء التأكد أن البريد الالكتروني المدخل صالح"),
+        "errorInNameInput": MessageLookupByLibrary.simpleMessage(
+            "الرجاء التأكد من أدخال الاسم الكامل"),
+        "errorInPasswordInput": MessageLookupByLibrary.simpleMessage(
+            "كلمة المرور يجب ان تتكون من 8 محارف وعلى الاقل حرف و رقم"),
+        "errorInPhoneNumberInput": MessageLookupByLibrary.simpleMessage(
+            "الرجاء التأكد أن رقم الجوال المدخل صالح"),
+        "forgotPassword":
+            MessageLookupByLibrary.simpleMessage("نسيت كلمة المرور"),
+        "fullName": MessageLookupByLibrary.simpleMessage("الاسم الكامل"),
+        "hello": MessageLookupByLibrary.simpleMessage("مرحبا بك"),
+        "helperPhoneNumber":
+            MessageLookupByLibrary.simpleMessage("999 999 993 963+"),
+        "johnDoe": MessageLookupByLibrary.simpleMessage("John Doe"),
+        "login": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
+        "next": MessageLookupByLibrary.simpleMessage("التالي"),
+        "password": MessageLookupByLibrary.simpleMessage("كلمة المرور"),
+        "phoneNumber": MessageLookupByLibrary.simpleMessage("رقم الجوال"),
+        "pleaseEnterTheFollowingInformation":
+            MessageLookupByLibrary.simpleMessage(
+                "يرجى إدخال المعلومات التالية"),
+        "pleaseEnterYourPhoneNumber":
+            MessageLookupByLibrary.simpleMessage("يرجى إدخال رقم الجوال"),
+        "register": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
+        "registerANewAccount":
+            MessageLookupByLibrary.simpleMessage("إنشاء حساب جديد"),
+        "resend": MessageLookupByLibrary.simpleMessage("أرسل مرة أخرى"),
+        "submit": MessageLookupByLibrary.simpleMessage("إرسال"),
+        "theCodeWasSentToPhoneNumber":
+            MessageLookupByLibrary.simpleMessage("تم إرسال الرمز للرقم"),
+        "verificationCode": MessageLookupByLibrary.simpleMessage("رمز التحقق")
       };
 }

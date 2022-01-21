@@ -22,6 +22,59 @@ class MessageLookup extends MessageLookupByLibrary {
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
-        "hello": MessageLookupByLibrary.simpleMessage("Hello")
+        "confirmIdentity":
+            MessageLookupByLibrary.simpleMessage("confirm identity"),
+        "confirmPassword":
+            MessageLookupByLibrary.simpleMessage("confirm password"),
+        "confirmVerificationCode":
+            MessageLookupByLibrary.simpleMessage("Confirm verification code"),
+        "didNotGetAMessage":
+            MessageLookupByLibrary.simpleMessage("Didn\'t get a message?"),
+        "doNotYouHaveAnAccount":
+            MessageLookupByLibrary.simpleMessage("Don\'t you\'ve an account"),
+        "doYouHaveAnAccount":
+            MessageLookupByLibrary.simpleMessage("Do you\'ve an account"),
+        "email": MessageLookupByLibrary.simpleMessage("Email"),
+        "enterTheNewPassword":
+            MessageLookupByLibrary.simpleMessage("Enter the new password"),
+        "enterTheVerificationCode":
+            MessageLookupByLibrary.simpleMessage("enter the verification code"),
+        "enterYourPhoneNumber":
+            MessageLookupByLibrary.simpleMessage("Enter your phone number"),
+        "errorInConfirmPasswordInput":
+            MessageLookupByLibrary.simpleMessage("Passwords must match"),
+        "errorInEmailInput": MessageLookupByLibrary.simpleMessage(
+            "Please ensure the email entered is valid"),
+        "errorInNameInput": MessageLookupByLibrary.simpleMessage(
+            "Please ensure that you entered the full name"),
+        "errorInPasswordInput": MessageLookupByLibrary.simpleMessage(
+            "Password should be at least 8 characters with at least one letter and number"),
+        "errorInPhoneNumberInput": MessageLookupByLibrary.simpleMessage(
+            "Please ensure the phone number entered is valid"),
+        "forgotPassword":
+            MessageLookupByLibrary.simpleMessage("forgot password"),
+        "fullName": MessageLookupByLibrary.simpleMessage("Full name"),
+        "hello": MessageLookupByLibrary.simpleMessage("Hello"),
+        "helperPhoneNumber":
+            MessageLookupByLibrary.simpleMessage("+963 993 999 999"),
+        "johnDoe": MessageLookupByLibrary.simpleMessage("John Doe"),
+        "login": MessageLookupByLibrary.simpleMessage("Login"),
+        "next": MessageLookupByLibrary.simpleMessage("Next"),
+        "password": MessageLookupByLibrary.simpleMessage("Password"),
+        "phoneNumber": MessageLookupByLibrary.simpleMessage("Phone Number"),
+        "pleaseEnterTheFollowingInformation":
+            MessageLookupByLibrary.simpleMessage(
+                "Please enter the following information"),
+        "pleaseEnterYourPhoneNumber": MessageLookupByLibrary.simpleMessage(
+            "Please enter your phone number"),
+        "register": MessageLookupByLibrary.simpleMessage("Register"),
+        "registerANewAccount":
+            MessageLookupByLibrary.simpleMessage("Register a new account"),
+        "resend": MessageLookupByLibrary.simpleMessage("ٌResend"),
+        "submit": MessageLookupByLibrary.simpleMessage("Submit"),
+        "theCodeWasSentToPhoneNumber": MessageLookupByLibrary.simpleMessage(
+            "The code was sent to phone number"),
+        "verificationCode":
+            MessageLookupByLibrary.simpleMessage("verification code")
       };
 }

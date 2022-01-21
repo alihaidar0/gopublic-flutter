@@ -59,6 +59,316 @@ class S {
       args: [],
     );
   }
+
+  /// `Email`
+  String get email {
+    return Intl.message(
+      'Email',
+      name: 'email',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Full name`
+  String get fullName {
+    return Intl.message(
+      'Full name',
+      name: 'fullName',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `John Doe`
+  String get johnDoe {
+    return Intl.message(
+      'John Doe',
+      name: 'johnDoe',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Phone Number`
+  String get phoneNumber {
+    return Intl.message(
+      'Phone Number',
+      name: 'phoneNumber',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Password`
+  String get password {
+    return Intl.message(
+      'Password',
+      name: 'password',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `confirm password`
+  String get confirmPassword {
+    return Intl.message(
+      'confirm password',
+      name: 'confirmPassword',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `forgot password`
+  String get forgotPassword {
+    return Intl.message(
+      'forgot password',
+      name: 'forgotPassword',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Enter the new password`
+  String get enterTheNewPassword {
+    return Intl.message(
+      'Enter the new password',
+      name: 'enterTheNewPassword',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `+963 993 999 999`
+  String get helperPhoneNumber {
+    return Intl.message(
+      '+963 993 999 999',
+      name: 'helperPhoneNumber',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please enter your phone number`
+  String get pleaseEnterYourPhoneNumber {
+    return Intl.message(
+      'Please enter your phone number',
+      name: 'pleaseEnterYourPhoneNumber',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Enter your phone number`
+  String get enterYourPhoneNumber {
+    return Intl.message(
+      'Enter your phone number',
+      name: 'enterYourPhoneNumber',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please enter the following information`
+  String get pleaseEnterTheFollowingInformation {
+    return Intl.message(
+      'Please enter the following information',
+      name: 'pleaseEnterTheFollowingInformation',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please ensure that you entered the full name`
+  String get errorInNameInput {
+    return Intl.message(
+      'Please ensure that you entered the full name',
+      name: 'errorInNameInput',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please ensure the email entered is valid`
+  String get errorInEmailInput {
+    return Intl.message(
+      'Please ensure the email entered is valid',
+      name: 'errorInEmailInput',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please ensure the phone number entered is valid`
+  String get errorInPhoneNumberInput {
+    return Intl.message(
+      'Please ensure the phone number entered is valid',
+      name: 'errorInPhoneNumberInput',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Password should be at least 8 characters with at least one letter and number`
+  String get errorInPasswordInput {
+    return Intl.message(
+      'Password should be at least 8 characters with at least one letter and number',
+      name: 'errorInPasswordInput',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Passwords must match`
+  String get errorInConfirmPasswordInput {
+    return Intl.message(
+      'Passwords must match',
+      name: 'errorInConfirmPasswordInput',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Submit`
+  String get submit {
+    return Intl.message(
+      'Submit',
+      name: 'submit',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Register`
+  String get register {
+    return Intl.message(
+      'Register',
+      name: 'register',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Register a new account`
+  String get registerANewAccount {
+    return Intl.message(
+      'Register a new account',
+      name: 'registerANewAccount',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Do you've an account`
+  String get doYouHaveAnAccount {
+    return Intl.message(
+      'Do you\'ve an account',
+      name: 'doYouHaveAnAccount',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Don't you've an account`
+  String get doNotYouHaveAnAccount {
+    return Intl.message(
+      'Don\'t you\'ve an account',
+      name: 'doNotYouHaveAnAccount',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Login`
+  String get login {
+    return Intl.message(
+      'Login',
+      name: 'login',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `confirm identity`
+  String get confirmIdentity {
+    return Intl.message(
+      'confirm identity',
+      name: 'confirmIdentity',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `The code was sent to phone number`
+  String get theCodeWasSentToPhoneNumber {
+    return Intl.message(
+      'The code was sent to phone number',
+      name: 'theCodeWasSentToPhoneNumber',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `verification code`
+  String get verificationCode {
+    return Intl.message(
+      'verification code',
+      name: 'verificationCode',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `enter the verification code`
+  String get enterTheVerificationCode {
+    return Intl.message(
+      'enter the verification code',
+      name: 'enterTheVerificationCode',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Confirm verification code`
+  String get confirmVerificationCode {
+    return Intl.message(
+      'Confirm verification code',
+      name: 'confirmVerificationCode',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Didn't get a message?`
+  String get didNotGetAMessage {
+    return Intl.message(
+      'Didn\'t get a message?',
+      name: 'didNotGetAMessage',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `ٌResend`
+  String get resend {
+    return Intl.message(
+      'ٌResend',
+      name: 'resend',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Next`
+  String get next {
+    return Intl.message(
+      'Next',
+      name: 'next',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/scheduler.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../view.dart';
@@ -18,21 +19,15 @@ class SplashScreen extends StatelessWidget {
   BlocProvider<SplashScreenBloc> _buildBody(BuildContext context) {
     return BlocProvider(
       create: (context) => SplashScreenBloc(),
-      child: Container(
-        height: MediaQuery.of(context).size.height,
-        width: MediaQuery.of(context).size.width,
-        color: Colors.orange,
-        child: Center(
-          child: BlocBuilder<SplashScreenBloc, SplashScreenState>(
-            builder: (context, state) {
-              if (state is Loaded) {
-                return const RegisterScreen();
-              } else {
-                return const SplashScreenWidget();
-              }
-            },
-          ),
-        ),
+      child: BlocBuilder<SplashScreenBloc, SplashScreenState>(
+        builder: (context, state) {
+          if (state is Loaded) {
+            SchedulerBinding.instance?.addPostFrameCallback((_) {
+              Navigator.of(context).pushReplacementNamed('/register');
+            });
+          }
+          return const SplashScreenWidget();
+        },
       ),
     );
   }

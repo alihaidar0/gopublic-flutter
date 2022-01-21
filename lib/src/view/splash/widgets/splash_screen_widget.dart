@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+
 import '../../../../generated/l10n.dart';
 import '../splash.dart';
 
@@ -11,7 +12,6 @@ class SplashScreenWidget extends StatefulWidget {
 }
 
 class _SplashScreenWidgetState extends State<SplashScreenWidget> {
-
   @override
   void initState() {
     final splashScreenBloc = BlocProvider.of<SplashScreenBloc>(context);
@@ -21,12 +21,18 @@ class _SplashScreenWidgetState extends State<SplashScreenWidget> {
 
   @override
   Widget build(BuildContext context) {
-    return SizedBox(
+    return Container(
+      decoration: const BoxDecoration(
+        image: DecorationImage(
+          image: AssetImage('assets/img/background.png'),
+          fit: BoxFit.cover,
+        ),
+      ),
       height: MediaQuery.of(context).size.height,
       width: MediaQuery.of(context).size.width,
       child: Column(
-        mainAxisAlignment: MainAxisAlignment.start,
-        crossAxisAlignment: CrossAxisAlignment.start,
+        mainAxisAlignment: MainAxisAlignment.center,
+        crossAxisAlignment: CrossAxisAlignment.center,
         children: <Widget>[
           Text(
             S.of(context).hello,
@@ -41,7 +47,6 @@ class _SplashScreenWidgetState extends State<SplashScreenWidget> {
               bottom: 30,
             ),
           ),
-          // Here place a gif or a loader as I did.
           const CircularProgressIndicator(
             backgroundColor: Colors.white,
           ),
