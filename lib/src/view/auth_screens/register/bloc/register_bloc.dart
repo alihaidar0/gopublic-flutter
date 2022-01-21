@@ -5,7 +5,6 @@ import 'package:formz/formz.dart';
 import '../../models/models.dart';
 
 part 'register_event.dart';
-
 part 'register_state.dart';
 
 class RegisterBloc extends Bloc<RegisterEvent, RegisterState> {
@@ -31,8 +30,10 @@ class RegisterBloc extends Bloc<RegisterEvent, RegisterState> {
   }
 
   /// Name
-  void _onNameChanged(RegisterNameChanged event,
-      Emitter<RegisterState> emit,) {
+  void _onNameChanged(
+    RegisterNameChanged event,
+    Emitter<RegisterState> emit,
+  ) {
     final name = Name.dirty(event.name);
     emit(state.copyWith(
       name: name.valid ? name : const Name.pure(),
@@ -46,8 +47,8 @@ class RegisterBloc extends Bloc<RegisterEvent, RegisterState> {
     ));
   }
 
-  void _onNameUnfocused(RegisterNameUnfocused event,
-      Emitter<RegisterState> emit) {
+  void _onNameUnfocused(
+      RegisterNameUnfocused event, Emitter<RegisterState> emit) {
     final name = Name.dirty(state.name.value);
     emit(state.copyWith(
       name: name,
@@ -62,8 +63,8 @@ class RegisterBloc extends Bloc<RegisterEvent, RegisterState> {
   }
 
   ///Email
-  void _onEmailChanged(RegisterEmailChanged event,
-      Emitter<RegisterState> emit) {
+  void _onEmailChanged(
+      RegisterEmailChanged event, Emitter<RegisterState> emit) {
     final email = Email.dirty(event.email);
     emit(state.copyWith(
       email: email.valid ? email : Email.pure(event.email),
@@ -77,8 +78,8 @@ class RegisterBloc extends Bloc<RegisterEvent, RegisterState> {
     ));
   }
 
-  void _onEmailUnfocused(RegisterEmailUnfocused event,
-      Emitter<RegisterState> emit) {
+  void _onEmailUnfocused(
+      RegisterEmailUnfocused event, Emitter<RegisterState> emit) {
     final email = Email.dirty(state.email.value);
     emit(state.copyWith(
       email: email,
@@ -93,12 +94,12 @@ class RegisterBloc extends Bloc<RegisterEvent, RegisterState> {
   }
 
   ///Phone Number
-  void _onPhoneNumberChanged(RegisterPhoneNumberChanged event,
-      Emitter<RegisterState> emit) {
+  void _onPhoneNumberChanged(
+      RegisterPhoneNumberChanged event, Emitter<RegisterState> emit) {
     final phoneNumber = PhoneNumber.dirty(event.phoneNumber);
     emit(state.copyWith(
       phoneNumber:
-      phoneNumber.valid ? phoneNumber : PhoneNumber.pure(event.phoneNumber),
+          phoneNumber.valid ? phoneNumber : PhoneNumber.pure(event.phoneNumber),
       status: Formz.validate([
         state.name,
         state.email,
@@ -109,8 +110,10 @@ class RegisterBloc extends Bloc<RegisterEvent, RegisterState> {
     ));
   }
 
-  void _onPhoneNumberUnfocused(RegisterPhoneNumberUnfocused event,
-      Emitter<RegisterState> emit,) {
+  void _onPhoneNumberUnfocused(
+    RegisterPhoneNumberUnfocused event,
+    Emitter<RegisterState> emit,
+  ) {
     final phoneNumber = PhoneNumber.dirty(state.phoneNumber.value);
     emit(state.copyWith(
       phoneNumber: phoneNumber,
@@ -125,8 +128,8 @@ class RegisterBloc extends Bloc<RegisterEvent, RegisterState> {
   }
 
   /// Password
-  void _onPasswordChanged(RegisterPasswordChanged event,
-      Emitter<RegisterState> emit) {
+  void _onPasswordChanged(
+      RegisterPasswordChanged event, Emitter<RegisterState> emit) {
     final password = Password.dirty(event.password);
     emit(state.copyWith(
       password: password.valid ? password : Password.pure(event.password),
@@ -140,8 +143,10 @@ class RegisterBloc extends Bloc<RegisterEvent, RegisterState> {
     ));
   }
 
-  void _onPasswordUnfocused(RegisterPasswordUnfocused event,
-      Emitter<RegisterState> emit,) {
+  void _onPasswordUnfocused(
+    RegisterPasswordUnfocused event,
+    Emitter<RegisterState> emit,
+  ) {
     final password = Password.dirty(state.password.value);
     emit(state.copyWith(
       password: password,
@@ -156,8 +161,8 @@ class RegisterBloc extends Bloc<RegisterEvent, RegisterState> {
   }
 
   /// Confirm Password
-  void _onConfirmPasswordChanged(RegisterConfirmPasswordChanged event,
-      Emitter<RegisterState> emit) {
+  void _onConfirmPasswordChanged(
+      RegisterConfirmPasswordChanged event, Emitter<RegisterState> emit) {
     final password = ConfirmPassword.dirty(
         password: state.password.value, value: event.confirmPassword);
     print('confirm is valid ${password.valid}');
@@ -173,8 +178,10 @@ class RegisterBloc extends Bloc<RegisterEvent, RegisterState> {
     ));
   }
 
-  void _onConfirmPasswordUnfocused(RegisterConfirmPasswordUnfocused event,
-      Emitter<RegisterState> emit,) {
+  void _onConfirmPasswordUnfocused(
+    RegisterConfirmPasswordUnfocused event,
+    Emitter<RegisterState> emit,
+  ) {
     final confirmPassword = ConfirmPassword.dirty(
         password: state.password.value, value: state.confirmPassword.value);
     emit(state.copyWith(
@@ -190,8 +197,8 @@ class RegisterBloc extends Bloc<RegisterEvent, RegisterState> {
   }
 
   ///Submit
-  void _onFormSubmitted(RegisterFormSubmitted event,
-      Emitter<RegisterState> emit) async {
+  void _onFormSubmitted(
+      RegisterFormSubmitted event, Emitter<RegisterState> emit) async {
     if (state.status.isValidated) {
       emit(state.copyWith(status: FormzStatus.submissionInProgress));
       await Future<void>.delayed(const Duration(seconds: 1));
@@ -200,8 +207,8 @@ class RegisterBloc extends Bloc<RegisterEvent, RegisterState> {
   }
 
   /// Navigation
-  void _navigateToSignInScreen(NavigateToSignInScreen event,
-      Emitter<RegisterState> emit) async {
+  void _navigateToSignInScreen(
+      NavigateToSignInScreen event, Emitter<RegisterState> emit) async {
     emit(state);
-}
+  }
 }

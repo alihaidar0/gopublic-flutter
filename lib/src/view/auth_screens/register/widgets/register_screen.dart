@@ -55,8 +55,7 @@ class RegisterScreen extends StatelessWidget {
                         const SizedBox(width: 5),
                         InkWell(
                           onTap: () {
-                            Navigator.of(context)
-                                .pushReplacementNamed('/signIn');
+                            Navigator.of(context).pushNamed('/signIn');
                           },
                           child: Text(
                             S.of(context).login,

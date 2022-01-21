@@ -24,7 +24,8 @@ class RegisterEmailInput extends StatelessWidget {
           decoration: InputDecoration(
             prefixIcon: const Icon(Icons.email),
             labelText: S.of(context).email,
-            errorText: state.email.invalid ? S.of(context).errorInEmailInput : null,
+            errorText:
+                state.email.invalid ? S.of(context).errorInEmailInput : null,
           ),
           onChanged: (value) {
             context

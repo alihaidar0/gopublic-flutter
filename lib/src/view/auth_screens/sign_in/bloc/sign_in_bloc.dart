@@ -5,7 +5,6 @@ import 'package:formz/formz.dart';
 import '../../models/models.dart';
 
 part 'sign_in_event.dart';
-
 part 'sign_in_state.dart';
 
 class SignInBloc extends Bloc<SignInEvent, SignInState> {

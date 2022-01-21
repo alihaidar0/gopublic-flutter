@@ -1,6 +1,6 @@
 part of 'sign_in_bloc.dart';
 
-abstract class SignInEvent extends Equatable{
+abstract class SignInEvent extends Equatable {
   const SignInEvent();
 
   @override
@@ -31,4 +31,4 @@ class SignInPasswordChanged extends SignInEvent {
 
 class SignInPasswordUnfocused extends SignInEvent {}
 
-class SignInShowHidePassword extends SignInEvent{}
+class SignInShowHidePassword extends SignInEvent {}

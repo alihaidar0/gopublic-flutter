@@ -5,7 +5,6 @@ import 'package:formz/formz.dart';
 import '../../models/models.dart';
 
 part 'reset_password_event.dart';
-
 part 'reset_password_state.dart';
 
 class ResetPasswordBloc extends Bloc<ResetPasswordEvent, ResetPasswordState> {
@@ -13,8 +12,8 @@ class ResetPasswordBloc extends Bloc<ResetPasswordEvent, ResetPasswordState> {
     on<ResetPasswordChanged>(_onPasswordChanged);
   }
 
-  void _onPasswordChanged(ResetPasswordChanged event,
-      Emitter<ResetPasswordState> emit) {
+  void _onPasswordChanged(
+      ResetPasswordChanged event, Emitter<ResetPasswordState> emit) {
     final password = Password.dirty(event.password);
     emit(state.copyWith(
       password: password.valid ? password : Password.pure(event.password),

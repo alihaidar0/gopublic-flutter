@@ -45,7 +45,10 @@ class ResetPasswordScreen extends StatelessWidget {
                     style: Theme.of(context).textTheme.headline2,
                   ),
                 ),
-                const ResetPasswordInput(),
+                BlocProvider.value(
+                  value: ResetPasswordVisibilityBloc(false),
+                  child: const ResetPasswordInput(),
+                ),
                 const SizedBox(
                   height: 20.0,
                 ),
@@ -57,12 +60,8 @@ class ResetPasswordScreen extends StatelessWidget {
                       return SubmitButton(
                         onPressed: state.status.isValidated
                             ? () {
-                                Navigator.of(context)
-                                    .pushReplacementNamed('/verification');
+                                Navigator.of(context).pushNamed('/homePage');
                               }
-                            // : () {
-                            // Navigator.of(context).pushReplacementNamed('/verification');
-                            // },
                             : null,
                         text: S.of(context).confirmPassword,
                       );

@@ -24,6 +24,5 @@ class SignInState extends Equatable {
   }
 
   @override
-  List<Object?> get props =>
-      [phoneNumber, password,status];
+  List<Object?> get props => [phoneNumber, password, status];
 }

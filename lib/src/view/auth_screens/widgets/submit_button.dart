@@ -13,10 +13,8 @@ class SubmitButton extends StatelessWidget {
       style: ButtonStyle(
           shape: MaterialStateProperty.all<RoundedRectangleBorder>(
               RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(12.0),
-              )
-          )
-      ),
+        borderRadius: BorderRadius.circular(12.0),
+      ))),
       onPressed: onPressed,
       child: Text(
         text,

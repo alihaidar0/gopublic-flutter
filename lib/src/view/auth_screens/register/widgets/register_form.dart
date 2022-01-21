@@ -72,21 +72,29 @@ class _RegisterFormState extends State<RegisterForm> {
           const SizedBox(height: 20),
           RegisterPhoneNumberInput(focusNode: _phoneNumberFocusNode),
           const SizedBox(height: 20),
-          RegisterPasswordInput(focusNode: _passwordFocusNode),
+          BlocProvider.value(
+            value: RegisterPasswordVisibilityBloc(false),
+            child: RegisterPasswordInput(focusNode: _passwordFocusNode),
+          ),
           const SizedBox(height: 20),
-          RegisterConfirmPasswordInput(focusNode: _confirmPasswordFocusNode),
+          BlocProvider.value(
+            value: RegisterConfirmPasswordVisibilityBloc(false),
+            child: RegisterConfirmPasswordInput(
+                focusNode: _confirmPasswordFocusNode),
+          ),
           const SizedBox(height: 20),
           BlocBuilder<RegisterBloc, RegisterState>(
-            buildWhen: (previous, current) =>
-                previous.status != current.status,
+            buildWhen: (previous, current) => previous.status != current.status,
             builder: (context, state) {
               return SubmitButton(
                 onPressed: state.status.isValidated
                     ? () {
-                        Navigator.of(context).pushReplacementNamed('/verification');
+                        Navigator.of(context)
+                            .pushNamed('/verification');
                       }
                     : () {
-                        Navigator.of(context).pushReplacementNamed('/verification');
+                        Navigator.of(context)
+                            .pushNamed('/verification');
                       },
                 // : null,
                 text: S.of(context).register,

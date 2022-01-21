@@ -14,25 +14,38 @@ class RegisterConfirmPasswordInput extends StatelessWidget {
   Widget build(BuildContext context) {
     return BlocBuilder<RegisterBloc, RegisterState>(
       builder: (context, state) {
-        return TextFormField(
-          keyboardType: TextInputType.visiblePassword,
-          textDirection: TextDirection.ltr,
-          initialValue: state.confirmPassword.value,
-          focusNode: focusNode,
-          decoration: InputDecoration(
-            prefixIcon: const Icon(Icons.lock),
-            labelText: S.of(context).confirmPassword,
-            errorText: state.confirmPassword.invalid
-                ? S.of(context).errorInConfirmPasswordInput
-                : null,
-          ),
-          // obscureText: true,
-          onChanged: (value) {
-            context
-                .read<RegisterBloc>()
-                .add(RegisterConfirmPasswordChanged(confirmPassword: value));
+        return BlocBuilder<RegisterConfirmPasswordVisibilityBloc, bool>(
+          builder: (context, visibilityState) {
+            return TextFormField(
+              keyboardType: TextInputType.visiblePassword,
+              textDirection: TextDirection.ltr,
+              initialValue: state.confirmPassword.value,
+              focusNode: focusNode,
+              decoration: InputDecoration(
+                prefixIcon: const Icon(Icons.lock),
+                labelText: S.of(context).confirmPassword,
+                errorText: state.confirmPassword.invalid
+                    ? S.of(context).errorInConfirmPasswordInput
+                    : null,
+                suffixIcon: IconButton(
+                  icon: Icon(
+                    visibilityState ? Icons.visibility : Icons.visibility_off,
+                  ),
+                  onPressed: () {
+                    context
+                        .read<RegisterConfirmPasswordVisibilityBloc>()
+                        .add(visibilityState);
+                  },
+                ),
+              ),
+              obscureText: visibilityState ? false : true,
+              onChanged: (value) {
+                context.read<RegisterBloc>().add(
+                    RegisterConfirmPasswordChanged(confirmPassword: value));
+              },
+              textInputAction: TextInputAction.done,
+            );
           },
-          textInputAction: TextInputAction.done,
         );
       },
     );

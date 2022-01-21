@@ -7,8 +7,8 @@ class PhoneNumber extends FormzInput<String, PhoneNumberValidationError> {
 
   const PhoneNumber.dirty([String value = '']) : super.dirty(value);
 
-  static final _phoneNumberRegex =
-      RegExp(r'^\s*(?:\+?(\d{1,3}))?[-. (]*(\d{3})[-. )]*(\d{3})[-. ]*(\d{4})(?: *x(\d+))?\s*$');
+  static final _phoneNumberRegex = RegExp(
+      r'^\s*(?:\+?(\d{1,3}))?[-. (]*(\d{3})[-. )]*(\d{3})[-. ]*(\d{4})(?: *x(\d+))?\s*$');
 
   @override
   PhoneNumberValidationError? validator(String? value) {

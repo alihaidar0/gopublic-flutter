@@ -20,6 +20,5 @@ class ResetPasswordState extends Equatable {
   }
 
   @override
-  List<Object?> get props =>
-      [password, status];
+  List<Object?> get props => [password, status];
 }

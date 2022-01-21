@@ -46,7 +46,11 @@ class _SignInFormState extends State<SignInForm> {
         children: <Widget>[
           SignInPhoneNumberInput(focusNode: _phoneNumberFocusNode),
           const SizedBox(height: 20),
-          SignInPasswordInput(focusNode: _passwordFocusNode),
+          BlocProvider.value(
+            value: SignInPasswordVisibilityBloc(false),
+            child: SignInPasswordInput(focusNode: _passwordFocusNode),
+          ),
+          const SizedBox(height: 5),
           Row(
             mainAxisAlignment: MainAxisAlignment.end,
             children: [
@@ -65,7 +69,9 @@ class _SignInFormState extends State<SignInForm> {
           BlocBuilder<SignInBloc, SignInState>(
             builder: (context, state) {
               return SubmitButton(
-                onPressed: () {},
+                onPressed: () {
+                  Navigator.of(context).pushNamed('/homePage');
+                },
                 text: S.of(context).login,
               );
             },

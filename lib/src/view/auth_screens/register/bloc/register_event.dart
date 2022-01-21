@@ -55,7 +55,7 @@ class RegisterPasswordChanged extends RegisterEvent {
 
 class RegisterPasswordUnfocused extends RegisterEvent {}
 
-class RegisterShowHidePassword extends RegisterEvent{}
+class RegisterShowHidePassword extends RegisterEvent {}
 
 /// ConfirmPassword
 class RegisterConfirmPasswordChanged extends RegisterEvent {
@@ -71,7 +71,6 @@ class RegisterConfirmPasswordUnfocused extends RegisterEvent {}
 
 /// Submit
 class RegisterFormSubmitted extends RegisterEvent {}
-
 
 /// Navigation
 class NavigateToSignInScreen extends RegisterEvent {}

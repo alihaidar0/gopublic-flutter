@@ -14,24 +14,39 @@ class SignInPasswordInput extends StatelessWidget {
   Widget build(BuildContext context) {
     return BlocBuilder<SignInBloc, SignInState>(
       builder: (context, state) {
-        return TextFormField(
-          keyboardType: TextInputType.visiblePassword,
-          textDirection: TextDirection.ltr,
-          initialValue: state.password.value,
-          focusNode: focusNode,
-          decoration: InputDecoration(
-            prefixIcon: const Icon(Icons.lock),
-            labelText: S.of(context).password,
-            errorText:
-                state.password.invalid ? S.of(context).errorInPasswordInput : null,
-          ),
-          // obscureText: true,
-          onChanged: (value) {
-            context
-                .read<SignInBloc>()
-                .add(SignInPasswordChanged(password: value));
+        return BlocBuilder<SignInPasswordVisibilityBloc, bool>(
+          builder: (context, visibilityState) {
+            return TextFormField(
+              keyboardType: TextInputType.visiblePassword,
+              textDirection: TextDirection.ltr,
+              initialValue: state.password.value,
+              focusNode: focusNode,
+              decoration: InputDecoration(
+                prefixIcon: const Icon(Icons.lock),
+                labelText: S.of(context).password,
+                errorText: state.password.invalid
+                    ? S.of(context).errorInPasswordInput
+                    : null,
+                suffixIcon: IconButton(
+                  icon: Icon(
+                    visibilityState ? Icons.visibility : Icons.visibility_off,
+                  ),
+                  onPressed: () {
+                    context
+                        .read<SignInPasswordVisibilityBloc>()
+                        .add(visibilityState);
+                  },
+                ),
+              ),
+              obscureText: visibilityState ? false : true,
+              onChanged: (value) {
+                context
+                    .read<SignInBloc>()
+                    .add(SignInPasswordChanged(password: value));
+              },
+              textInputAction: TextInputAction.done,
+            );
           },
-          textInputAction: TextInputAction.done,
         );
       },
     );
