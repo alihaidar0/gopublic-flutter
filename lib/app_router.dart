@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:gopublic/src/view/home_page/home_screen/bloc/home_screen_bloc.dart';
-import 'package:gopublic/src/view/home_page/home_screen/widgets/home_screen.dart';
 
 import 'src/view/view.dart';
 
@@ -19,7 +17,7 @@ class AppRouter {
 
   /// homePage
   final _homePageBloc = HomePageBloc();
-  final _homeScreenBloc = HomeScreenBloc();
+  final _mainScreenBloc = MainScreenBloc();
 
   Route? onGenerateRoute(RouteSettings settings) {
     switch (settings.name) {
@@ -68,8 +66,8 @@ class AppRouter {
       case '/homeScreen':
         return MaterialPageRoute(
           builder: (_) => BlocProvider.value(
-            value: _homeScreenBloc,
-            child: const HomeScreen(),
+            value: _mainScreenBloc,
+            child: const MainScreen(),
           ),
         );
       case '/homePage':
@@ -91,6 +89,6 @@ class AppRouter {
     _verificationBloc.close();
     _forgetPasswordBloc.close();
     _resetPasswordBloc.close();
-    _homeScreenBloc.close();
+    _mainScreenBloc.close();
   }
 }

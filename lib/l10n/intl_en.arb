@@ -30,5 +30,11 @@
   "confirmVerificationCode": "Confirm verification code",
   "didNotGetAMessage": "Didn't get a message?",
   "resend": "ٌResend",
-  "next": "Next"
+  "next": "Next",
+  "tapAgainToLeave": "Tap again to leave",
+  "home": "Home",
+  "main": "Main",
+  "cart": "My cart",
+  "myProfile": "My profile",
+  "orders": "Orders"
 }

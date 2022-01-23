@@ -22,6 +22,7 @@ class MessageLookup extends MessageLookupByLibrary {
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
+        "cart": MessageLookupByLibrary.simpleMessage("سلة المشتريات"),
         "confirmIdentity": MessageLookupByLibrary.simpleMessage("تأكيد الهوية"),
         "confirmPassword":
             MessageLookupByLibrary.simpleMessage("تأكيد كلمة المرور"),
@@ -56,9 +57,13 @@ class MessageLookup extends MessageLookupByLibrary {
         "hello": MessageLookupByLibrary.simpleMessage("مرحبا بك"),
         "helperPhoneNumber":
             MessageLookupByLibrary.simpleMessage("999 999 993 963+"),
+        "home": MessageLookupByLibrary.simpleMessage("Home"),
         "johnDoe": MessageLookupByLibrary.simpleMessage("John Doe"),
         "login": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
+        "main": MessageLookupByLibrary.simpleMessage("الرئيسية"),
+        "myProfile": MessageLookupByLibrary.simpleMessage("الملف الشخصي"),
         "next": MessageLookupByLibrary.simpleMessage("التالي"),
+        "orders": MessageLookupByLibrary.simpleMessage("الطلبات"),
         "password": MessageLookupByLibrary.simpleMessage("كلمة المرور"),
         "phoneNumber": MessageLookupByLibrary.simpleMessage("رقم الجوال"),
         "pleaseEnterTheFollowingInformation":
@@ -71,6 +76,8 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("إنشاء حساب جديد"),
         "resend": MessageLookupByLibrary.simpleMessage("أرسل مرة أخرى"),
         "submit": MessageLookupByLibrary.simpleMessage("إرسال"),
+        "tapAgainToLeave":
+            MessageLookupByLibrary.simpleMessage("أنقر مرة أخرى للمغادرة"),
         "theCodeWasSentToPhoneNumber":
             MessageLookupByLibrary.simpleMessage("تم إرسال الرمز للرقم"),
         "verificationCode": MessageLookupByLibrary.simpleMessage("رمز التحقق")

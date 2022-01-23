@@ -35,7 +35,8 @@ ThemeData lightTheme = ThemeData(
   /// 4
   /// This is the background color of major parts of the app like toolbars,
   /// tab bars, appbar, and many more.
-  primaryColor: const Color(0xFFFBBB33),
+  primaryColor: Colors.white,
+  // primaryColor: const Color(0xFFFBBB33),
 
   /// 5
   /// This is the brightness of the primary color. It is used to determine
@@ -53,7 +54,7 @@ ThemeData lightTheme = ThemeData(
   /// 8
   /// This sets the default fontFamily for any TextStyle.fontFamily that
   /// isn’t set directly in the textTheme, primaryTextTheme, or accentTextTheme.
-  fontFamily: 'ProductSans',
+  fontFamily: 'AwanZaman',
 
   /// 9
   ///
@@ -70,13 +71,13 @@ ThemeData lightTheme = ThemeData(
 
   /// 12
   ///It is the background color of the Scaffold widget.
-  scaffoldBackgroundColor: const Color(0xFFFBBB33),
+  scaffoldBackgroundColor: const Color(0xFFFAFAFA),
 
   /// 13
   /// It is the default color for BottomAppBar color.
   /// This can be overridden by specifying color in BottomAppBar
   /// e.g. BottomAppBar(color:#color);
-  bottomAppBarColor: const Color(0xff6D42CE),
+  bottomAppBarColor: const Color(0xFFFBBB33),
 
   /// 14
   /// This is the color of Material when used as a Card
@@ -101,12 +102,12 @@ ThemeData lightTheme = ThemeData(
   /// The highlight color is used to show if something is selected.
   /// The highlight color is used during ink splash animations or to indicate
   /// an item in a menu is selected.
-  highlightColor: const Color(0xff936F3E),
+  highlightColor: const Color(0xFFFBBB33),
 
   /// 19
   /// The splash color is visible when we tap on ink.
   /// It is the color of ink splashes.
-  splashColor: const Color(0xff457BE0),
+  splashColor: const Color(0xFFFBBB33),
 
   /// 20
   /// This special object defines the appearance of ink splashes produced by
@@ -163,9 +164,9 @@ ThemeData lightTheme = ThemeData(
   /// selectionHandleColor: This is the color of the handles used to adjust
   /// what part of the text is currently selected.
   textSelectionTheme: const TextSelectionThemeData(
-    selectionColor: Color(0xffB5BFD3),
-    cursorColor: Color(0xff936F3E),
-    selectionHandleColor: Color(0xff936F3E),
+    selectionColor: Colors.white,
+    cursorColor: Colors.white,
+    selectionHandleColor: Colors.white,
   ),
 
   /// 28
@@ -179,7 +180,7 @@ ThemeData lightTheme = ThemeData(
 
   /// 30
   /// This is an indicator color of a selected tab in the tab bar.
-  indicatorColor: const Color(0xff457BE0),
+  indicatorColor: const Color(0xFFFBBB33),
 
   /// 31
   /// This is the color of hint texts or placeholder text color in TextFields.
@@ -192,135 +193,300 @@ ThemeData lightTheme = ThemeData(
   /// 33
   /// This color is used to highlight the active states of toggleable widgets
   /// like Switch, Radio, and Checkbox.
-  toggleableActiveColor: const Color(0xff6D42CE),
+  toggleableActiveColor: const Color(0xFFFBBB33),
 
   /// 34
   /// Text with color that contrasts with the card and canvas colors.
   textTheme: const TextTheme(
-    headline5: TextStyle(
-        fontSize: 22.0,
-        fontWeight: FontWeight.w700,
-        color: Colors.white,
-        height: 1.3),
-    headline4: TextStyle(
-        fontSize: 20.0,
-        fontWeight: FontWeight.w700,
-        color: Colors.white,
-        height: 1.3),
-    headline3: TextStyle(
-        fontSize: 22.0,
-        fontWeight: FontWeight.w700,
-        color: Colors.white,
-        height: 1.3),
-    headline2: TextStyle(
-        fontSize: 24.0,
-        fontWeight: FontWeight.w700,
-        color: Colors.white,
-        height: 1.4),
+    /// Extremely large text.
     headline1: TextStyle(
-        fontSize: 26.0,
-        fontWeight: FontWeight.w300,
-        color: Colors.white,
-        height: 1.4),
-    subtitle1: TextStyle(
-        fontSize: 17.0,
-        fontWeight: FontWeight.w500,
-        color: Colors.white,
-        height: 1.2),
+      fontSize: 30.0,
+      fontWeight: FontWeight.w700,
+      color: Color(0xFFEA9F00),
+      height: 1.4,
+    ),
+
+    /// Very, very large text.
+    headline2: TextStyle(
+      fontSize: 26.0,
+      fontWeight: FontWeight.w500,
+      color: Color(0xFFEA9F00),
+      height: 1.4,
+    ),
+
+    /// Very large text.
+    headline3: TextStyle(
+      fontSize: 24.0,
+      fontWeight: FontWeight.w700,
+      color: Color(0xFFEA9F00),
+      height: 1.3,
+    ),
+
+    /// Large text.
+    headline4: TextStyle(
+      fontSize: 22.0,
+      fontWeight: FontWeight.w700,
+      color: Color(0xFFEA9F00),
+      height: 1.3,
+    ),
+
+    /// Used for large text in dialogs (e.g., the month and year
+    /// in the dialog shown by showDatePicker).
+    headline5: TextStyle(
+      fontSize: 20.0,
+      fontWeight: FontWeight.w500,
+      color: Color(0xFFEA9F00),
+      height: 1.3,
+    ),
+
+    /// Used for the primary text in app bars and dialogs
+    /// (e.g., AppBar.title and AlertDialog.title).
     headline6: TextStyle(
-        fontSize: 17.0,
-        fontWeight: FontWeight.w700,
-        color: Colors.white,
-        height: 1.3),
-    bodyText2: TextStyle(
-        fontSize: 14.0,
-        fontWeight: FontWeight.w400,
-        color: Colors.white,
-        height: 1.2),
+      fontSize: 16.0,
+      fontWeight: FontWeight.w500,
+      color: Color(0xFFEA9F00),
+      height: 1.3,
+    ),
+
+    /// Used for the primary text in lists
+    subtitle1: TextStyle(
+      fontSize: 12.0,
+      fontWeight: FontWeight.w500,
+      color: Color(0xFFEA9F00),
+      height: 1.2,
+    ),
+
+    /// For medium emphasis text that's a little smaller than subtitle1.
+    subtitle2: TextStyle(
+      fontSize: 12.0,
+      fontWeight: FontWeight.w700,
+      color: Color(0xFFEA9F00),
+      height: 1.2,
+    ),
+
+    /// Used for emphasizing text that would otherwise be bodyText2.
     bodyText1: TextStyle(
-        fontSize: 15.0,
-        fontWeight: FontWeight.w400,
-        color: Colors.white,
-        height: 1.3),
+      fontSize: 15.0,
+      fontWeight: FontWeight.w400,
+      color: Color(0xFFEA9F00),
+      height: 1.3,
+    ),
+
+    /// The default text style for Material.
+    bodyText2: TextStyle(
+      fontSize: 14.0,
+      fontWeight: FontWeight.w400,
+      color: Color(0xFFEA9F00),
+      height: 1.2,
+    ),
+
+    /// Used for auxiliary text associated with images.
     caption: TextStyle(
-        fontSize: 14.0,
-        fontWeight: FontWeight.w300,
-        color: Colors.white,
-        height: 1.2),
+      fontSize: 10.0,
+      fontWeight: FontWeight.w500,
+      color: Color(0xFFEA9F00),
+      height: 1.2,
+    ),
+
+    /// Used for text on ElevatedButton, TextButton and OutlinedButton.
+    button: TextStyle(
+      fontSize: 20.0,
+      fontWeight: FontWeight.w700,
+      color: Color(0xFFEA9F00),
+      height: 1.4,
+    ),
+
+    /// The smallest style.
+    overline: TextStyle(
+      fontSize: 17.0,
+      fontWeight: FontWeight.w500,
+      color: Color(0xFFEA9F00),
+      height: 1.2,
+    ),
   ),
 
   /// 35
   /// This is a text theme that contrasts with the primary color.
   primaryTextTheme: const TextTheme(
-    headline5: TextStyle(
-        fontSize: 22.0,
-        fontWeight: FontWeight.w700,
-        color: Color(0xFFEA9F00),
-        height: 1.3),
-    headline4: TextStyle(
-        fontSize: 20.0,
-        fontWeight: FontWeight.w700,
-        color: Color(0xFFEA9F00),
-        height: 1.3),
-    headline3: TextStyle(
-        fontSize: 22.0,
-        fontWeight: FontWeight.w700,
-        color: Color(0xFFEA9F00),
-        height: 1.3),
-    headline2: TextStyle(
-        fontSize: 24.0,
-        fontWeight: FontWeight.w700,
-        color: Color(0xFFEA9F00),
-        height: 1.4),
+    /// Extremely large text.
     headline1: TextStyle(
-        fontSize: 26.0,
-        fontWeight: FontWeight.w300,
-        color: Color(0xFFEA9F00),
-        height: 1.4),
-    subtitle1: TextStyle(
-        fontSize: 17.0,
-        fontWeight: FontWeight.w500,
-        color: Color(0xFFEA9F00),
-        height: 1.2),
+      fontSize: 30.0,
+      fontWeight: FontWeight.w700,
+      color: Colors.white,
+      height: 1.4,
+    ),
+
+    /// Very, very large text.
+    headline2: TextStyle(
+      fontSize: 26.0,
+      fontWeight: FontWeight.w500,
+      color: Colors.white,
+      height: 1.4,
+    ),
+
+    /// Very large text.
+    headline3: TextStyle(
+      fontSize: 24.0,
+      fontWeight: FontWeight.w700,
+      color: Colors.white,
+      height: 1.3,
+    ),
+
+    /// Large text.
+    headline4: TextStyle(
+      fontSize: 20.0,
+      fontWeight: FontWeight.w700,
+      color: Colors.white,
+      height: 1.3,
+    ),
+
+    /// Used for large text in dialogs (e.g., the month and year
+    /// in the dialog shown by showDatePicker).
+    headline5: TextStyle(
+      fontSize: 18.0,
+      fontWeight: FontWeight.w500,
+      color: Colors.white,
+      height: 1.3,
+    ),
+
+    /// Used for the primary text in app bars and dialogs
+    /// (e.g., AppBar.title and AlertDialog.title).
     headline6: TextStyle(
-        fontSize: 17.0,
-        fontWeight: FontWeight.w700,
-        color: Color(0xFFEA9F00),
-        height: 1.3),
-    bodyText2: TextStyle(
-        fontSize: 14.0,
-        fontWeight: FontWeight.w400,
-        color: Color(0xFFEA9F00),
-        height: 1.2),
+      fontSize: 16.0,
+      fontWeight: FontWeight.w500,
+      color: Colors.white,
+      height: 1.3,
+    ),
+
+    /// Used for the primary text in lists
+    subtitle1: TextStyle(
+      fontSize: 12.0,
+      fontWeight: FontWeight.w500,
+      color: Colors.white,
+      height: 1.2,
+    ),
+
+    /// For medium emphasis text that's a little smaller than subtitle1.
+    subtitle2: TextStyle(
+      fontSize: 12.0,
+      fontWeight: FontWeight.w700,
+      color: Colors.white,
+      height: 1.2,
+    ),
+
+    /// Used for emphasizing text that would otherwise be bodyText2.
     bodyText1: TextStyle(
-        fontSize: 15.0,
-        fontWeight: FontWeight.w400,
-        color: Color(0xFFEA9F00),
-        height: 1.3),
+      fontSize: 15.0,
+      fontWeight: FontWeight.w400,
+      color: Colors.white,
+      height: 1.3,
+    ),
+
+    /// The default text style for Material.
+    bodyText2: TextStyle(
+      fontSize: 14.0,
+      fontWeight: FontWeight.w400,
+      color: Colors.white,
+      height: 1.2,
+    ),
+
+    /// Used for auxiliary text associated with images.
     caption: TextStyle(
-        fontSize: 14.0,
-        fontWeight: FontWeight.w300,
-        color: Color(0xFFEA9F00),
-        height: 1.2),
+      fontSize: 10.0,
+      fontWeight: FontWeight.w500,
+      color: Colors.white,
+      height: 1.2,
+    ),
+
+    /// Used for text on ElevatedButton, TextButton and OutlinedButton.
+    button: TextStyle(
+      fontSize: 20.0,
+      fontWeight: FontWeight.w700,
+      color: Colors.white,
+      height: 1.4,
+    ),
+
+    /// The smallest style.
+    overline: TextStyle(
+      fontSize: 17.0,
+      fontWeight: FontWeight.w500,
+      color: Colors.white,
+      height: 1.2,
+    ),
   ),
 
   /// 36
   /// The default InputDecoration values for InputDecorator,
   /// TextField, and TextFormField are based on this theme.
   inputDecorationTheme: InputDecorationTheme(
-    errorStyle: const TextStyle(
-      color: Colors.red,
+    labelStyle: const TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 20.0,
+      fontWeight: FontWeight.w500,
+      color: Colors.white,
+      height: 1.2,
     ),
-    iconColor: const Color(0xFFFBBB33),
-    suffixIconColor: const Color(0xFFFBBB33),
+    floatingLabelStyle: const TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 20.0,
+      fontWeight: FontWeight.w500,
+      color: Colors.white,
+      height: 1.2,
+    ),
+    helperStyle: const TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 20.0,
+      fontWeight: FontWeight.w500,
+      color: Colors.white,
+      height: 1.2,
+    ),
     helperMaxLines: 2,
+    hintStyle: const TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 20.0,
+      fontWeight: FontWeight.w500,
+      color: Colors.white,
+      height: 1.2,
+    ),
+    errorStyle: const TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 16.0,
+      fontWeight: FontWeight.w500,
+      color: Colors.red,
+      height: 1.2,
+    ),
     errorMaxLines: 2,
-    labelStyle: const TextStyle(color: Colors.white),
+    isDense: false,
+    contentPadding: const EdgeInsets.all(8.0),
+    isCollapsed: false,
+    iconColor: const Color(0xFFFBBB33),
+    prefixStyle: const TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 20.0,
+      fontWeight: FontWeight.w500,
+      color: Colors.white,
+      height: 1.2,
+    ),
+    prefixIconColor: const Color(0xFFFBBB33),
+    suffixStyle: const TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 20.0,
+      fontWeight: FontWeight.w500,
+      color: Colors.white,
+      height: 1.2,
+    ),
+    suffixIconColor: const Color(0xFFFBBB33),
+    counterStyle: const TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 20.0,
+      fontWeight: FontWeight.w500,
+      color: Colors.white,
+      height: 1.2,
+    ),
+    filled: false,
     fillColor: Colors.white,
     focusColor: Colors.white,
     hoverColor: Colors.white,
-    prefixIconColor: const Color(0xFFFBBB33),
-    contentPadding: const EdgeInsets.all(8.0),
     border: OutlineInputBorder(
       borderRadius: BorderRadius.circular(9.0),
       borderSide: BorderSide(
@@ -389,16 +555,18 @@ ThemeData lightTheme = ThemeData(
       shape: StadiumBorder(),
       brightness: Brightness.light,
       labelPadding: EdgeInsets.all(8),
-      labelStyle: TextStyle(),
+      labelStyle: TextStyle(
+        color: Colors.white
+      ),
       padding: EdgeInsets.all(8),
-      secondaryLabelStyle: TextStyle(),
+      secondaryLabelStyle: TextStyle(color: Colors.white),
       secondarySelectedColor: Colors.white38,
       selectedColor: Colors.white),
 
   /// 44
   /// The platform the material widgets should adapt to target.
   /// This should be used in order to style UI elements according to platform conventions.
-  platform: TargetPlatform.android,
+// platform: TargetPlatform.android,
 
   /// 45
   /// This is used to configure hit test size of certain Material widgets.

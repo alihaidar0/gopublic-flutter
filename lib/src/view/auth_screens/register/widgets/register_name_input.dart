@@ -19,6 +19,12 @@ class RegisterNameInput extends StatelessWidget {
           keyboardType: TextInputType.text,
           initialValue: state.name.value,
           focusNode: focusNode,
+          style: const TextStyle(
+            fontSize: 20.0,
+            fontWeight: FontWeight.w500,
+            color: Colors.white,
+            height: 1.4,
+          ),
           decoration: InputDecoration(
             prefixIcon: const Icon(Icons.account_circle_outlined),
             labelText: S.of(context).fullName,

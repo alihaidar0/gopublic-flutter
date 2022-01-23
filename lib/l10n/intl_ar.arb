@@ -30,5 +30,11 @@
   "confirmVerificationCode": "تأكيد رمز التحقق",
   "didNotGetAMessage": "لم تصلك رسالة؟",
   "resend": "أرسل مرة أخرى",
-  "next": "التالي"
+  "next": "التالي",
+  "tapAgainToLeave": "أنقر مرة أخرى للمغادرة",
+  "home": "Home",
+  "main": "الرئيسية",
+  "cart": "سلة المشتريات",
+  "myProfile": "الملف الشخصي",
+  "orders": "الطلبات"
 }

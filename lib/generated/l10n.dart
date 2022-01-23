@@ -369,6 +369,66 @@ class S {
       args: [],
     );
   }
+
+  /// `Tap again to leave`
+  String get tapAgainToLeave {
+    return Intl.message(
+      'Tap again to leave',
+      name: 'tapAgainToLeave',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Home`
+  String get home {
+    return Intl.message(
+      'Home',
+      name: 'home',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Main`
+  String get main {
+    return Intl.message(
+      'Main',
+      name: 'main',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `My cart`
+  String get cart {
+    return Intl.message(
+      'My cart',
+      name: 'cart',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `My profile`
+  String get myProfile {
+    return Intl.message(
+      'My profile',
+      name: 'myProfile',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Orders`
+  String get orders {
+    return Intl.message(
+      'Orders',
+      name: 'orders',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

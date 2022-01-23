@@ -22,6 +22,7 @@ class MessageLookup extends MessageLookupByLibrary {
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
+        "cart": MessageLookupByLibrary.simpleMessage("My cart"),
         "confirmIdentity":
             MessageLookupByLibrary.simpleMessage("confirm identity"),
         "confirmPassword":
@@ -57,9 +58,13 @@ class MessageLookup extends MessageLookupByLibrary {
         "hello": MessageLookupByLibrary.simpleMessage("Hello"),
         "helperPhoneNumber":
             MessageLookupByLibrary.simpleMessage("+963 993 999 999"),
+        "home": MessageLookupByLibrary.simpleMessage("Home"),
         "johnDoe": MessageLookupByLibrary.simpleMessage("John Doe"),
         "login": MessageLookupByLibrary.simpleMessage("Login"),
+        "main": MessageLookupByLibrary.simpleMessage("Main"),
+        "myProfile": MessageLookupByLibrary.simpleMessage("My profile"),
         "next": MessageLookupByLibrary.simpleMessage("Next"),
+        "orders": MessageLookupByLibrary.simpleMessage("Orders"),
         "password": MessageLookupByLibrary.simpleMessage("Password"),
         "phoneNumber": MessageLookupByLibrary.simpleMessage("Phone Number"),
         "pleaseEnterTheFollowingInformation":
@@ -72,6 +77,8 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("Register a new account"),
         "resend": MessageLookupByLibrary.simpleMessage("ٌResend"),
         "submit": MessageLookupByLibrary.simpleMessage("Submit"),
+        "tapAgainToLeave":
+            MessageLookupByLibrary.simpleMessage("Tap again to leave"),
         "theCodeWasSentToPhoneNumber": MessageLookupByLibrary.simpleMessage(
             "The code was sent to phone number"),
         "verificationCode":

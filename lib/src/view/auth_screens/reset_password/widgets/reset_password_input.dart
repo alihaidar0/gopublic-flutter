@@ -14,6 +14,12 @@ class ResetPasswordInput extends StatelessWidget {
         return BlocBuilder<ResetPasswordVisibilityBloc, bool>(
           builder: (context, visibilityState) {
             return TextFormField(
+              style: const TextStyle(
+                fontSize: 20.0,
+                fontWeight: FontWeight.w500,
+                color: Colors.white,
+                height: 1.4,
+              ),
               keyboardType: TextInputType.visiblePassword,
               textDirection: TextDirection.ltr,
               initialValue: state.password.value,

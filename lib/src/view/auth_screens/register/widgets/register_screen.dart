@@ -40,7 +40,7 @@ class RegisterScreen extends StatelessWidget {
                     padding: const EdgeInsets.only(top: 10, bottom: 10),
                     child: Text(
                       S.of(context).pleaseEnterTheFollowingInformation,
-                      style: Theme.of(context).textTheme.headline2,
+                      style: Theme.of(context).primaryTextTheme.headline2,
                     ),
                   ),
                   const RegisterForm(),

@@ -2,8 +2,6 @@ import 'package:flutter/material.dart';
 
 import '../../../../../generated/l10n.dart';
 import '../../../../src.dart';
-import '../../../../utils/utils.dart';
-import '../verification.dart';
 
 class VerificationScreen extends StatelessWidget {
   const VerificationScreen({Key? key}) : super(key: key);
@@ -13,7 +11,7 @@ class VerificationScreen extends StatelessWidget {
     final deviceData = DeviceData.init(context);
     return SafeArea(
         child: Scaffold(
-      resizeToAvoidBottomInset: false,
+      resizeToAvoidBottomInset: true,
       body: Container(
         height: deviceData.screenHeight,
         width: deviceData.screenWidth,

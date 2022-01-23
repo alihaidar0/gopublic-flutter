@@ -17,11 +17,24 @@ class RegisterConfirmPasswordInput extends StatelessWidget {
         return BlocBuilder<RegisterConfirmPasswordVisibilityBloc, bool>(
           builder: (context, visibilityState) {
             return TextFormField(
+              style: const TextStyle(
+                fontSize: 20.0,
+                fontWeight: FontWeight.w500,
+                color: Colors.white,
+                height: 1.4,
+              ),
               keyboardType: TextInputType.visiblePassword,
               textDirection: TextDirection.ltr,
               initialValue: state.confirmPassword.value,
               focusNode: focusNode,
               decoration: InputDecoration(
+                labelStyle: const TextStyle(
+                  fontFamily: 'AwanZaman',
+                  fontSize: 20.0,
+                  fontWeight: FontWeight.w500,
+                  color: Colors.white,
+                  height: 1.2,
+                ),
                 prefixIcon: const Icon(Icons.lock),
                 labelText: S.of(context).confirmPassword,
                 errorText: state.confirmPassword.invalid

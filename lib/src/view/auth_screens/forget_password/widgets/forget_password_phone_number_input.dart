@@ -12,6 +12,12 @@ class ForgetPasswordPhoneNumberInput extends StatelessWidget {
     return BlocBuilder<ForgetPasswordBloc, ForgetPasswordState>(
       builder: (context, state) {
         return TextFormField(
+          style: const TextStyle(
+            fontSize: 20.0,
+            fontWeight: FontWeight.w500,
+            color: Colors.white,
+            height: 1.4,
+          ),
           keyboardType: TextInputType.phone,
           textDirection: TextDirection.ltr,
           // initialValue: state.phoneNumber.value,

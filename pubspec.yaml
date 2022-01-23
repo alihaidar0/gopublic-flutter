@@ -24,6 +24,7 @@ dependencies:
   cached_network_image: ^3.2.0
   intl: ^0.17.0
   shared_preferences: ^2.0.12
+  fluttertoast: ^8.0.8
 
 dev_dependencies:
   flutter_test:
@@ -41,27 +42,28 @@ flutter:
   assets:
     - assets/cfg/
     - assets/img/
+    - assets/img/navigation-bar/
 
   fonts:
-    - family: ProductSans
+    - family: AwanZaman
       fonts:
-        - asset: assets/fonts/ProductSans-Thin.ttf
+        - asset: assets/fonts/AwanZamanTh.ttf
           weight: 100
-        - asset: assets/fonts/ProductSans-Thin.ttf
+        - asset: assets/fonts/AwanZamanTh.ttf
           weight: 200
-        - asset: assets/fonts/ProductSans-Light.ttf
+        - asset: assets/fonts/AwanZamanXLt.ttf
           weight: 300
-        - asset: assets/fonts/ProductSans-Regular.ttf
+        - asset: assets/fonts/AwanZamanLt.ttf
           weight: 400
-        - asset: assets/fonts/ProductSans-Medium.ttf
+        - asset: assets/fonts/AwanZaman-Regular.ttf
           weight: 500
-        - asset: assets/fonts/ProductSans-Bold.ttf
+        - asset: assets/fonts/AwanZamanMd.ttf
           weight: 600
-        - asset: assets/fonts/ProductSans-Black.ttf
+        - asset: assets/fonts/AwanZaman-Bold.ttf
           weight: 700
-        - asset: assets/fonts/ProductSans-Black.ttf
+        - asset: assets/fonts/AwanZamanHv.ttf
           weight: 800
-        - asset: assets/fonts/ProductSans-Black.ttf
+        - asset: assets/fonts/AwanZamanHv.ttf
           weight: 900
 flutter_intl:
   enabled: true

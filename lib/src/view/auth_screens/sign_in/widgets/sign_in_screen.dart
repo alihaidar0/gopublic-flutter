@@ -12,7 +12,7 @@ class SignInScreen extends StatelessWidget {
     final deviceData = DeviceData.init(context);
     return SafeArea(
         child: Scaffold(
-      resizeToAvoidBottomInset: false,
+      resizeToAvoidBottomInset: true,
       body: Container(
         height: deviceData.screenHeight,
         width: deviceData.screenWidth,
