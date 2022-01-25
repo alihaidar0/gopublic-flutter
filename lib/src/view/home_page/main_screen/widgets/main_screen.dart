@@ -1,29 +1,83 @@
 import 'package:flutter/material.dart';
 
+import '../../../../../generated/l10n.dart';
 import '../../../../utils/utils.dart';
+import '../main_screen.dart';
 
 class MainScreen extends StatelessWidget {
   const MainScreen({Key? key}) : super(key: key);
 
   @override
   Widget build(BuildContext context) {
+    final List<String> slides = [
+      "assets/img/main-screen/slide1.png",
+    ];
+    final List<String> categories = [
+      "assets/img/main-screen/slide1.png",
+      "assets/img/main-screen/cat2.png",
+      "assets/img/main-screen/cat3.png",
+      "assets/img/main-screen/cat4.png",
+      "assets/img/main-screen/cat5.png",
+      "assets/img/main-screen/cat6.png",
+    ];
+    final List<String> offers = [
+      "assets/img/main-screen/offer1.png",
+      "assets/img/main-screen/offer1.png",
+      "assets/img/main-screen/offer1.png",
+    ];
     final deviceData = DeviceData.init(context);
     return SafeArea(
-        child: Scaffold(
-      resizeToAvoidBottomInset: false,
-      body: Container(
-        height: deviceData.screenHeight,
-        width: deviceData.screenWidth,
-        decoration: const BoxDecoration(
-          image: DecorationImage(
-            image: AssetImage('assets/img/background.png'),
-            fit: BoxFit.cover,
+      child: Scaffold(
+        resizeToAvoidBottomInset: false,
+        body: Container(
+          height: deviceData.screenHeight,
+          width: deviceData.screenWidth,
+          decoration: const BoxDecoration(
+            image: DecorationImage(
+              image: AssetImage('assets/img/background.png'),
+              fit: BoxFit.cover,
+            ),
+          ),
+          child: SingleChildScrollView(
+            physics: const AlwaysScrollableScrollPhysics(),
+            padding: const EdgeInsets.only(top: 5, bottom: 40),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisAlignment: MainAxisAlignment.start,
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                HomeBannerSliderWidget(
+                  slides: slides,
+                ),
+                ListTile(
+                  dense: true,
+                  contentPadding: const EdgeInsets.symmetric(horizontal: 20),
+                  title: Text(
+                    S.of(context).categories,
+                    style: Theme.of(context).primaryTextTheme.headline3,
+                  ),
+                ),
+                CategoriesCarouselWidget(
+                  categories: categories,
+                  onPressed: (String category) {},
+                ),
+                ListTile(
+                  dense: true,
+                  contentPadding: const EdgeInsets.symmetric(horizontal: 20),
+                  title: Text(
+                    S.of(context).offers,
+                    style: Theme.of(context).primaryTextTheme.headline3,
+                  ),
+                ),
+                OffersCarouselWidget(
+                  offers: offers,
+                  onPressed: (String offer) {},
+                )
+              ],
+            ),
           ),
         ),
-        child: const Center(
-          child: Text('Home Screen'),
-        ),
       ),
-    ));
+    );
   }
 }

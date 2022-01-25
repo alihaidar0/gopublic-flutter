@@ -23,6 +23,7 @@
   "doYouHaveAnAccount": "Do you've an account",
   "doNotYouHaveAnAccount": "Don't you've an account",
   "login": "Login",
+  "logout": "Log out",
   "confirmIdentity": "confirm identity",
   "theCodeWasSentToPhoneNumber": "The code was sent to phone number",
   "verificationCode": "verification code",
@@ -36,5 +37,16 @@
   "main": "Main",
   "cart": "My cart",
   "myProfile": "My profile",
-  "orders": "Orders"
+  "orders": "Orders",
+  "notifications": "Notifications",
+  "about": "About",
+  "settings": "Setting",
+  "advertisingPlan": "Advertising plan",
+  "termsAndConditions": "terms and conditions",
+  "or": "or",
+  "contactUs": "Contact us",
+  "contactUsVia": "Contact us via",
+  "categories": "Categories",
+  "offers": "Offers",
+  "details": "Details"
 }

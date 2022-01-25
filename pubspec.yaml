@@ -25,6 +25,7 @@ dependencies:
   intl: ^0.17.0
   shared_preferences: ^2.0.12
   fluttertoast: ^8.0.8
+  carousel_slider: ^4.0.0
 
 dev_dependencies:
   flutter_test:
@@ -41,8 +42,10 @@ flutter:
 
   assets:
     - assets/cfg/
+    - assets/icons/
     - assets/img/
     - assets/img/navigation-bar/
+    - assets/img/main-screen/
 
   fonts:
     - family: AwanZaman

@@ -1,16 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:fluttertoast/fluttertoast.dart';
+
 import '../../generated/l10n.dart';
 
 class Helper {
   late final BuildContext context;
   late final DateTime currentBackPressTime;
 
-  Helper.of(BuildContext _context,) {
+  Helper.of(
+    BuildContext _context,
+  ) {
     context = _context;
   }
-
 
   Future<bool> onWillPop() {
     DateTime now = DateTime.now();

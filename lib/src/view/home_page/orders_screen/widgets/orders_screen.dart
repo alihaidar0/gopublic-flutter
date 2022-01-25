@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+
 import '../../../../utils/utils.dart';
+
 class OrdersScreen extends StatelessWidget {
   const OrdersScreen({Key? key}) : super(key: key);
 
@@ -7,21 +9,22 @@ class OrdersScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final deviceData = DeviceData.init(context);
     return SafeArea(
-        child: Scaffold(
-          resizeToAvoidBottomInset: false,
-          body: Container(
-            height: deviceData.screenHeight,
-            width: deviceData.screenWidth,
-            decoration: const BoxDecoration(
-              image: DecorationImage(
-                image: AssetImage('assets/img/background.png'),
-                fit: BoxFit.cover,
-              ),
-            ),
-            child: const Center(
-              child: Text('Orders Screen'),
+      child: Scaffold(
+        resizeToAvoidBottomInset: false,
+        body: Container(
+          height: deviceData.screenHeight,
+          width: deviceData.screenWidth,
+          decoration: const BoxDecoration(
+            image: DecorationImage(
+              image: AssetImage('assets/img/background.png'),
+              fit: BoxFit.cover,
             ),
           ),
-        ));
+          child: const Center(
+            child: Text('Orders Screen'),
+          ),
+        ),
+      ),
+    );
   }
 }

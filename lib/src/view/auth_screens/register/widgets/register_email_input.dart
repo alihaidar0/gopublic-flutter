@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../register.dart';
+import '../../auth_screens.dart';
 
 class RegisterEmailInput extends StatelessWidget {
   final FocusNode focusNode;
@@ -17,12 +17,7 @@ class RegisterEmailInput extends StatelessWidget {
     return BlocBuilder<RegisterBloc, RegisterState>(
       builder: (context, state) {
         return TextFormField(
-          style: const TextStyle(
-            fontSize: 20.0,
-            fontWeight: FontWeight.w500,
-            color: Colors.white,
-            height: 1.4,
-          ),
+          style: inputTheme,
           keyboardType: TextInputType.emailAddress,
           textDirection: TextDirection.ltr,
           initialValue: state.email.value,

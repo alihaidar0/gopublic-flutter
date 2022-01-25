@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../register.dart';
+import '../../auth_screens.dart';
 
 class RegisterNameInput extends StatelessWidget {
   final FocusNode focusNode;
@@ -19,12 +19,7 @@ class RegisterNameInput extends StatelessWidget {
           keyboardType: TextInputType.text,
           initialValue: state.name.value,
           focusNode: focusNode,
-          style: const TextStyle(
-            fontSize: 20.0,
-            fontWeight: FontWeight.w500,
-            color: Colors.white,
-            height: 1.4,
-          ),
+          style: inputTheme,
           decoration: InputDecoration(
             prefixIcon: const Icon(Icons.account_circle_outlined),
             labelText: S.of(context).fullName,

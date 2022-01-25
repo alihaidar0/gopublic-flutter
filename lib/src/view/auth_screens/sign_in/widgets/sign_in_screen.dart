@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../../../../generated/l10n.dart';
 import '../../../../utils/utils.dart';
-import 'widgets.dart';
+import '../../auth_screens.dart';
 
 class SignInScreen extends StatelessWidget {
   const SignInScreen({Key? key}) : super(key: key);

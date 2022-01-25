@@ -44,9 +44,7 @@ class ForgetPasswordScreen extends StatelessWidget {
                   ),
                 ),
                 const ForgetPasswordPhoneNumberInput(),
-                const SizedBox(
-                  height: 20.0,
-                ),
+                const SizedBox(height: 20.0),
                 Center(
                   child: SubmitButton(
                     onPressed: () {

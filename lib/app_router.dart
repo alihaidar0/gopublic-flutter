@@ -4,7 +4,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'src/view/view.dart';
 
 class AppRouter {
-  ///splash
+  ///splash_screen
   final _splashScreenBloc = SplashScreenBloc();
 
   ///auth
@@ -17,7 +17,6 @@ class AppRouter {
 
   /// homePage
   final _homePageBloc = HomePageBloc();
-  final _mainScreenBloc = MainScreenBloc();
 
   Route? onGenerateRoute(RouteSettings settings) {
     switch (settings.name) {
@@ -63,18 +62,18 @@ class AppRouter {
             child: const ResetPasswordScreen(),
           ),
         );
-      case '/homeScreen':
-        return MaterialPageRoute(
-          builder: (_) => BlocProvider.value(
-            value: _mainScreenBloc,
-            child: const MainScreen(),
-          ),
-        );
       case '/homePage':
         return MaterialPageRoute(
           builder: (_) => BlocProvider.value(
             value: _homePageBloc,
-            child: const HomePage(),
+            child: HomePage(),
+          ),
+        );
+      case '/notificationsScreen':
+        return MaterialPageRoute(
+          builder: (_) => BlocProvider.value(
+            value: _homePageBloc,
+            child: NotificationsScreen(),
           ),
         );
       default:
@@ -89,6 +88,5 @@ class AppRouter {
     _verificationBloc.close();
     _forgetPasswordBloc.close();
     _resetPasswordBloc.close();
-    _mainScreenBloc.close();
   }
 }

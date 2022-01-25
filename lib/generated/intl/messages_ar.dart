@@ -22,12 +22,19 @@ class MessageLookup extends MessageLookupByLibrary {
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
+        "about": MessageLookupByLibrary.simpleMessage("حول التطبيق"),
+        "advertisingPlan":
+            MessageLookupByLibrary.simpleMessage("الخطة الإعلانية"),
         "cart": MessageLookupByLibrary.simpleMessage("سلة المشتريات"),
+        "categories": MessageLookupByLibrary.simpleMessage("تصنيفات"),
         "confirmIdentity": MessageLookupByLibrary.simpleMessage("تأكيد الهوية"),
         "confirmPassword":
             MessageLookupByLibrary.simpleMessage("تأكيد كلمة المرور"),
         "confirmVerificationCode":
             MessageLookupByLibrary.simpleMessage("تأكيد رمز التحقق"),
+        "contactUs": MessageLookupByLibrary.simpleMessage("تواصل معنا"),
+        "contactUsVia": MessageLookupByLibrary.simpleMessage("تواصل معنا عبر"),
+        "details": MessageLookupByLibrary.simpleMessage("التفاصيل"),
         "didNotGetAMessage":
             MessageLookupByLibrary.simpleMessage("لم تصلك رسالة؟"),
         "doNotYouHaveAnAccount":
@@ -60,9 +67,13 @@ class MessageLookup extends MessageLookupByLibrary {
         "home": MessageLookupByLibrary.simpleMessage("Home"),
         "johnDoe": MessageLookupByLibrary.simpleMessage("John Doe"),
         "login": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
+        "logout": MessageLookupByLibrary.simpleMessage("تسجيل الخروج"),
         "main": MessageLookupByLibrary.simpleMessage("الرئيسية"),
         "myProfile": MessageLookupByLibrary.simpleMessage("الملف الشخصي"),
         "next": MessageLookupByLibrary.simpleMessage("التالي"),
+        "notifications": MessageLookupByLibrary.simpleMessage("الإشعارات"),
+        "offers": MessageLookupByLibrary.simpleMessage("العروض"),
+        "or": MessageLookupByLibrary.simpleMessage("أو"),
         "orders": MessageLookupByLibrary.simpleMessage("الطلبات"),
         "password": MessageLookupByLibrary.simpleMessage("كلمة المرور"),
         "phoneNumber": MessageLookupByLibrary.simpleMessage("رقم الجوال"),
@@ -75,9 +86,12 @@ class MessageLookup extends MessageLookupByLibrary {
         "registerANewAccount":
             MessageLookupByLibrary.simpleMessage("إنشاء حساب جديد"),
         "resend": MessageLookupByLibrary.simpleMessage("أرسل مرة أخرى"),
+        "settings": MessageLookupByLibrary.simpleMessage("الإعدادات"),
         "submit": MessageLookupByLibrary.simpleMessage("إرسال"),
         "tapAgainToLeave":
             MessageLookupByLibrary.simpleMessage("أنقر مرة أخرى للمغادرة"),
+        "termsAndConditions":
+            MessageLookupByLibrary.simpleMessage("الأحكام والشروط"),
         "theCodeWasSentToPhoneNumber":
             MessageLookupByLibrary.simpleMessage("تم إرسال الرمز للرقم"),
         "verificationCode": MessageLookupByLibrary.simpleMessage("رمز التحقق")

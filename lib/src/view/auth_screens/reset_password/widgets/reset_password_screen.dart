@@ -49,9 +49,7 @@ class ResetPasswordScreen extends StatelessWidget {
                   value: ResetPasswordVisibilityBloc(false),
                   child: const ResetPasswordInput(),
                 ),
-                const SizedBox(
-                  height: 20.0,
-                ),
+                const SizedBox(height: 20.0),
                 Center(
                   child: BlocBuilder<ResetPasswordBloc, ResetPasswordState>(
                     buildWhen: (previous, current) =>

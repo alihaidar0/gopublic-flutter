@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../../../../../generated/l10n.dart';
-import '../register.dart';
+import '../../../../../generated/l10n.dart';
+import '../../auth_screens.dart';
 
 class RegisterConfirmPasswordInput extends StatelessWidget {
   final FocusNode focusNode;
@@ -17,12 +17,7 @@ class RegisterConfirmPasswordInput extends StatelessWidget {
         return BlocBuilder<RegisterConfirmPasswordVisibilityBloc, bool>(
           builder: (context, visibilityState) {
             return TextFormField(
-              style: const TextStyle(
-                fontSize: 20.0,
-                fontWeight: FontWeight.w500,
-                color: Colors.white,
-                height: 1.4,
-              ),
+              style: inputTheme,
               keyboardType: TextInputType.visiblePassword,
               textDirection: TextDirection.ltr,
               initialValue: state.confirmPassword.value,

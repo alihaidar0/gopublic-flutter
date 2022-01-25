@@ -23,6 +23,7 @@
   "doYouHaveAnAccount": "لديك حساب؟",
   "doNotYouHaveAnAccount": "ليس لديك حساب؟",
   "login": "تسجيل الدخول",
+  "logout": "تسجيل الخروج",
   "confirmIdentity": "تأكيد الهوية",
   "theCodeWasSentToPhoneNumber": "تم إرسال الرمز للرقم",
   "verificationCode": "رمز التحقق",
@@ -36,5 +37,16 @@
   "main": "الرئيسية",
   "cart": "سلة المشتريات",
   "myProfile": "الملف الشخصي",
-  "orders": "الطلبات"
+  "orders": "الطلبات",
+  "notifications": "الإشعارات",
+  "about": "حول التطبيق",
+  "settings": "الإعدادات",
+  "advertisingPlan": "الخطة الإعلانية",
+  "termsAndConditions": "الأحكام والشروط",
+  "or": "أو",
+  "contactUs": "تواصل معنا",
+  "contactUsVia": "تواصل معنا عبر",
+  "categories": "تصنيفات",
+  "offers": "العروض",
+  "details": "التفاصيل"
 }

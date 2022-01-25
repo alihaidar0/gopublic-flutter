@@ -290,6 +290,16 @@ class S {
     );
   }
 
+  /// `Log out`
+  String get logout {
+    return Intl.message(
+      'Log out',
+      name: 'logout',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `confirm identity`
   String get confirmIdentity {
     return Intl.message(
@@ -425,6 +435,116 @@ class S {
     return Intl.message(
       'Orders',
       name: 'orders',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Notifications`
+  String get notifications {
+    return Intl.message(
+      'Notifications',
+      name: 'notifications',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `About`
+  String get about {
+    return Intl.message(
+      'About',
+      name: 'about',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Setting`
+  String get settings {
+    return Intl.message(
+      'Setting',
+      name: 'settings',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Advertising plan`
+  String get advertisingPlan {
+    return Intl.message(
+      'Advertising plan',
+      name: 'advertisingPlan',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `terms and conditions`
+  String get termsAndConditions {
+    return Intl.message(
+      'terms and conditions',
+      name: 'termsAndConditions',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `or`
+  String get or {
+    return Intl.message(
+      'or',
+      name: 'or',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Contact us`
+  String get contactUs {
+    return Intl.message(
+      'Contact us',
+      name: 'contactUs',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Contact us via`
+  String get contactUsVia {
+    return Intl.message(
+      'Contact us via',
+      name: 'contactUsVia',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Categories`
+  String get categories {
+    return Intl.message(
+      'Categories',
+      name: 'categories',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Offers`
+  String get offers {
+    return Intl.message(
+      'Offers',
+      name: 'offers',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Details`
+  String get details {
+    return Intl.message(
+      'Details',
+      name: 'details',
       desc: '',
       args: [],
     );

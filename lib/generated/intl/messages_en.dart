@@ -22,13 +22,20 @@ class MessageLookup extends MessageLookupByLibrary {
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
+        "about": MessageLookupByLibrary.simpleMessage("About"),
+        "advertisingPlan":
+            MessageLookupByLibrary.simpleMessage("Advertising plan"),
         "cart": MessageLookupByLibrary.simpleMessage("My cart"),
+        "categories": MessageLookupByLibrary.simpleMessage("Categories"),
         "confirmIdentity":
             MessageLookupByLibrary.simpleMessage("confirm identity"),
         "confirmPassword":
             MessageLookupByLibrary.simpleMessage("confirm password"),
         "confirmVerificationCode":
             MessageLookupByLibrary.simpleMessage("Confirm verification code"),
+        "contactUs": MessageLookupByLibrary.simpleMessage("Contact us"),
+        "contactUsVia": MessageLookupByLibrary.simpleMessage("Contact us via"),
+        "details": MessageLookupByLibrary.simpleMessage("Details"),
         "didNotGetAMessage":
             MessageLookupByLibrary.simpleMessage("Didn\'t get a message?"),
         "doNotYouHaveAnAccount":
@@ -61,9 +68,13 @@ class MessageLookup extends MessageLookupByLibrary {
         "home": MessageLookupByLibrary.simpleMessage("Home"),
         "johnDoe": MessageLookupByLibrary.simpleMessage("John Doe"),
         "login": MessageLookupByLibrary.simpleMessage("Login"),
+        "logout": MessageLookupByLibrary.simpleMessage("Log out"),
         "main": MessageLookupByLibrary.simpleMessage("Main"),
         "myProfile": MessageLookupByLibrary.simpleMessage("My profile"),
         "next": MessageLookupByLibrary.simpleMessage("Next"),
+        "notifications": MessageLookupByLibrary.simpleMessage("Notifications"),
+        "offers": MessageLookupByLibrary.simpleMessage("Offers"),
+        "or": MessageLookupByLibrary.simpleMessage("or"),
         "orders": MessageLookupByLibrary.simpleMessage("Orders"),
         "password": MessageLookupByLibrary.simpleMessage("Password"),
         "phoneNumber": MessageLookupByLibrary.simpleMessage("Phone Number"),
@@ -76,9 +87,12 @@ class MessageLookup extends MessageLookupByLibrary {
         "registerANewAccount":
             MessageLookupByLibrary.simpleMessage("Register a new account"),
         "resend": MessageLookupByLibrary.simpleMessage("ٌResend"),
+        "settings": MessageLookupByLibrary.simpleMessage("Setting"),
         "submit": MessageLookupByLibrary.simpleMessage("Submit"),
         "tapAgainToLeave":
             MessageLookupByLibrary.simpleMessage("Tap again to leave"),
+        "termsAndConditions":
+            MessageLookupByLibrary.simpleMessage("terms and conditions"),
         "theCodeWasSentToPhoneNumber": MessageLookupByLibrary.simpleMessage(
             "The code was sent to phone number"),
         "verificationCode":

@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../../../../generated/l10n.dart';
 import '../../../../utils/utils.dart';
-import '../register.dart';
+import '../../auth_screens.dart';
 
 class RegisterScreen extends StatelessWidget {
   const RegisterScreen({Key? key}) : super(key: key);

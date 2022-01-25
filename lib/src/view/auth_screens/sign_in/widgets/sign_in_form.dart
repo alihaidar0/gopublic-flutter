@@ -1,9 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:gopublic/src/src.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../widgets/widgets.dart';
+import '../../auth_screens.dart';
 
 class SignInForm extends StatefulWidget {
   const SignInForm({Key? key}) : super(key: key);

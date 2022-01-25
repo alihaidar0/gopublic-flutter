@@ -5,19 +5,53 @@ import '../../../../generated/l10n.dart';
 import '../home_page.dart';
 
 class HomePage extends StatelessWidget {
-  const HomePage({Key? key}) : super(key: key);
+  HomePage({Key? key}) : super(key: key);
+
+  final GlobalKey<ScaffoldState> homePageScaffoldKey =
+      GlobalKey<ScaffoldState>();
 
   @override
   Widget build(BuildContext context) {
     return SafeArea(
-      child: Scaffold(
-        floatingActionButtonLocation: FloatingActionButtonLocation.centerDocked,
-        floatingActionButton: Image.asset(
-          'assets/img/navigation-bar/middle.png',
-        ),
-        bottomNavigationBar: BlocBuilder<HomePageBloc, HomePageState>(
-          builder: (context, state) {
-            return BottomNavigationBar(
+      child: BlocBuilder<HomePageBloc, HomePageState>(
+        builder: (context, homePageState) {
+          return Scaffold(
+            key: homePageScaffoldKey,
+            drawer: const DrawerWidget(),
+            appBar: AppBar(
+              title: homePageState is HomePageMain
+                  ? Image.asset(
+                      'assets/img/logo.png',
+                      height: 50,
+                    )
+                  : homePageState is HomePageMyCart
+                      ? Text(S.of(context).cart)
+                      : homePageState is HomePageMyProfile
+                          ? Text(S.of(context).myProfile)
+                          : homePageState is HomePageOrders
+                              ? Text(S.of(context).orders)
+                              : Container(),
+              leading: IconButton(
+                icon: const Icon(Icons.menu),
+                onPressed: () {
+                  homePageScaffoldKey.currentState?.openDrawer();
+                },
+              ),
+              actions: const [
+                Icon(Icons.notifications),
+                SizedBox(width: 5),
+              ],
+              automaticallyImplyLeading: false,
+            ),
+            floatingActionButtonLocation:
+                FloatingActionButtonLocation.centerDocked,
+            floatingActionButton: Image.asset(
+              'assets/img/navigation-bar/middle.png',
+              height: 70,
+              width: 70,
+            ),
+            bottomNavigationBar: BottomNavigationBar(
+              backgroundColor: const Color(0xFFFBBB33),
               selectedLabelStyle: const TextStyle(
                 fontFamily: 'AwanZaman',
                 fontWeight: FontWeight.w700,
@@ -40,7 +74,7 @@ class HomePage extends StatelessWidget {
                   context.read<HomePageBloc>().add(PageTapped(index: index)),
               items: <BottomNavigationBarItem>[
                 BottomNavigationBarItem(
-                  icon: state is HomePageMain
+                  icon: homePageState is HomePageMain
                       ? Image.asset(
                           'assets/img/navigation-bar/home-selected.png',
                           height: 40,
@@ -52,7 +86,7 @@ class HomePage extends StatelessWidget {
                   label: S.of(context).main,
                 ),
                 BottomNavigationBarItem(
-                  icon: state is HomePageMyCart
+                  icon: homePageState is HomePageMyCart
                       ? Image.asset(
                           'assets/img/navigation-bar/my-cart-selected.png',
                           height: 40,
@@ -65,7 +99,7 @@ class HomePage extends StatelessWidget {
                 ),
                 BottomNavigationBarItem(icon: Container(), label: ''),
                 BottomNavigationBarItem(
-                  icon: state is HomePageMyProfile
+                  icon: homePageState is HomePageMyProfile
                       ? Image.asset(
                           'assets/img/navigation-bar/my-profile-selected.png',
                           height: 40,
@@ -77,7 +111,7 @@ class HomePage extends StatelessWidget {
                   label: S.of(context).myProfile,
                 ),
                 BottomNavigationBarItem(
-                  icon: state is HomePageOrders
+                  icon: homePageState is HomePageOrders
                       ? Image.asset(
                           'assets/img/navigation-bar/orders-selected.png',
                           height: 40,
@@ -89,28 +123,21 @@ class HomePage extends StatelessWidget {
                   label: S.of(context).orders,
                 ),
               ],
-            );
-          },
-        ),
-        body: _homePageBodyBuilder(context),
-      ),
-    );
-  }
+            ),
+            body: homePageState is HomePageMain
+                ? const MainScreen()
+                : homePageState is HomePageMyCart
+                    ? const CartScreen()
+                    : homePageState is HomePageMyProfile
+                        ? const CartScreen()
+                        : homePageState is HomePageOrders
+                            ? const CartScreen()
+                            : Container(),
 
-  Widget _homePageBodyBuilder(BuildContext context) {
-    return BlocBuilder<HomePageBloc, HomePageState>(
-      builder: (context, state) {
-        if (state is HomePageMain) {
-          return const MainScreen();
-        } else if (state is HomePageMyCart) {
-          return const CartScreen();
-        } else if (state is HomePageMyProfile) {
-          return const MyProfileScreen();
-        } else if (state is HomePageOrders) {
-          return const OrdersScreen();
-        }
-        return Container();
-      },
+            // _homePageBodyBuilder(context),
+          );
+        },
+      ),
     );
   }
 }

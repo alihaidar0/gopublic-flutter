@@ -2,9 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:formz/formz.dart';
 
-import '../../../../../../generated/l10n.dart';
-import '../../widgets/widgets.dart';
-import '../register.dart';
+import '../../../../../generated/l10n.dart';
+import '../../auth_screens.dart';
 
 class RegisterForm extends StatefulWidget {
   const RegisterForm({Key? key}) : super(key: key);
@@ -89,12 +88,10 @@ class _RegisterFormState extends State<RegisterForm> {
               return SubmitButton(
                 onPressed: state.status.isValidated
                     ? () {
-                        Navigator.of(context)
-                            .pushNamed('/verification');
+                        Navigator.of(context).pushNamed('/verification');
                       }
                     : () {
-                        Navigator.of(context)
-                            .pushNamed('/verification');
+                        Navigator.of(context).pushNamed('/verification');
                       },
                 // : null,
                 text: S.of(context).register,

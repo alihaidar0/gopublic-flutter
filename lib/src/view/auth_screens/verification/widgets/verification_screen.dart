@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../src.dart';
+import '../../../../utils/utils.dart';
+import '../../auth_screens.dart';
 
 class VerificationScreen extends StatelessWidget {
   const VerificationScreen({Key? key}) : super(key: key);
@@ -43,9 +44,7 @@ class VerificationScreen extends StatelessWidget {
                   ),
                 ),
                 const VerificationCodeInput(),
-                const SizedBox(
-                  height: 20.0,
-                ),
+                const SizedBox(height: 20.0),
                 Center(
                   child: SubmitButton(
                     onPressed: () {
@@ -54,9 +53,7 @@ class VerificationScreen extends StatelessWidget {
                     text: S.of(context).confirmVerificationCode,
                   ),
                 ),
-                const SizedBox(
-                  height: 20.0,
-                ),
+                const SizedBox(height: 20.0),
                 Center(
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.center,

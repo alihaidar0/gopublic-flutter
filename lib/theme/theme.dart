@@ -33,7 +33,7 @@ ThemeData lightTheme = ThemeData(
   ),
 
   /// 4
-  /// This is the background color of major parts of the app like toolbars,
+  /// This is the background color of major parts of the app like toolbar`s,
   /// tab bars, appbar, and many more.
   primaryColor: Colors.white,
   // primaryColor: const Color(0xFFFBBB33),
@@ -63,7 +63,7 @@ ThemeData lightTheme = ThemeData(
   /// 10
   /// This is default color of MaterialType.canvas
   /// (Rectangle using default theme canvas color)
-  canvasColor: const Color(0xFFFBBB33),
+  canvasColor: const Color(0xFF022342),
 
   /// 11
   ///
@@ -77,7 +77,7 @@ ThemeData lightTheme = ThemeData(
   /// It is the default color for BottomAppBar color.
   /// This can be overridden by specifying color in BottomAppBar
   /// e.g. BottomAppBar(color:#color);
-  bottomAppBarColor: const Color(0xFFFBBB33),
+  bottomAppBarColor: const Color(0xFF022342),
 
   /// 14
   /// This is the color of Material when used as a Card
@@ -87,7 +87,7 @@ ThemeData lightTheme = ThemeData(
   /// 15
   /// This is color of Dividers and PopMenuDividers also used between ListTiles,
   /// between rows in DataTables and so forth.
-  dividerColor: const Color(0xFFFBBB33),
+  dividerColor: const Color(0xFF334557),
 
   /// 16
   /// This is a focus color used to indicate that a component has input focus.
@@ -100,12 +100,12 @@ ThemeData lightTheme = ThemeData(
 
   /// 18
   /// The highlight color is used to show if something is selected.
-  /// The highlight color is used during ink splash animations or to indicate
+  /// The highlight color is used during ink splash_screen animations or to indicate
   /// an item in a menu is selected.
   highlightColor: const Color(0xFFFBBB33),
 
   /// 19
-  /// The splash color is visible when we tap on ink.
+  /// The splash_screen color is visible when we tap on ink.
   /// It is the color of ink splashes.
   splashColor: const Color(0xFFFBBB33),
 
@@ -200,124 +200,16 @@ ThemeData lightTheme = ThemeData(
   textTheme: const TextTheme(
     /// Extremely large text.
     headline1: TextStyle(
+      fontFamily: 'AwanZaman',
       fontSize: 30.0,
-      fontWeight: FontWeight.w700,
-      color: Color(0xFFEA9F00),
-      height: 1.4,
-    ),
-
-    /// Very, very large text.
-    headline2: TextStyle(
-      fontSize: 26.0,
       fontWeight: FontWeight.w500,
-      color: Color(0xFFEA9F00),
-      height: 1.4,
-    ),
-
-    /// Very large text.
-    headline3: TextStyle(
-      fontSize: 24.0,
-      fontWeight: FontWeight.w700,
-      color: Color(0xFFEA9F00),
-      height: 1.3,
-    ),
-
-    /// Large text.
-    headline4: TextStyle(
-      fontSize: 22.0,
-      fontWeight: FontWeight.w700,
-      color: Color(0xFFEA9F00),
-      height: 1.3,
-    ),
-
-    /// Used for large text in dialogs (e.g., the month and year
-    /// in the dialog shown by showDatePicker).
-    headline5: TextStyle(
-      fontSize: 20.0,
-      fontWeight: FontWeight.w500,
-      color: Color(0xFFEA9F00),
-      height: 1.3,
-    ),
-
-    /// Used for the primary text in app bars and dialogs
-    /// (e.g., AppBar.title and AlertDialog.title).
-    headline6: TextStyle(
-      fontSize: 16.0,
-      fontWeight: FontWeight.w500,
-      color: Color(0xFFEA9F00),
-      height: 1.3,
-    ),
-
-    /// Used for the primary text in lists
-    subtitle1: TextStyle(
-      fontSize: 12.0,
-      fontWeight: FontWeight.w500,
-      color: Color(0xFFEA9F00),
-      height: 1.2,
-    ),
-
-    /// For medium emphasis text that's a little smaller than subtitle1.
-    subtitle2: TextStyle(
-      fontSize: 12.0,
-      fontWeight: FontWeight.w700,
-      color: Color(0xFFEA9F00),
-      height: 1.2,
-    ),
-
-    /// Used for emphasizing text that would otherwise be bodyText2.
-    bodyText1: TextStyle(
-      fontSize: 15.0,
-      fontWeight: FontWeight.w400,
-      color: Color(0xFFEA9F00),
-      height: 1.3,
-    ),
-
-    /// The default text style for Material.
-    bodyText2: TextStyle(
-      fontSize: 14.0,
-      fontWeight: FontWeight.w400,
-      color: Color(0xFFEA9F00),
-      height: 1.2,
-    ),
-
-    /// Used for auxiliary text associated with images.
-    caption: TextStyle(
-      fontSize: 10.0,
-      fontWeight: FontWeight.w500,
-      color: Color(0xFFEA9F00),
-      height: 1.2,
-    ),
-
-    /// Used for text on ElevatedButton, TextButton and OutlinedButton.
-    button: TextStyle(
-      fontSize: 20.0,
-      fontWeight: FontWeight.w700,
-      color: Color(0xFFEA9F00),
-      height: 1.4,
-    ),
-
-    /// The smallest style.
-    overline: TextStyle(
-      fontSize: 17.0,
-      fontWeight: FontWeight.w500,
-      color: Color(0xFFEA9F00),
-      height: 1.2,
-    ),
-  ),
-
-  /// 35
-  /// This is a text theme that contrasts with the primary color.
-  primaryTextTheme: const TextTheme(
-    /// Extremely large text.
-    headline1: TextStyle(
-      fontSize: 30.0,
-      fontWeight: FontWeight.w700,
       color: Colors.white,
       height: 1.4,
     ),
 
     /// Very, very large text.
     headline2: TextStyle(
+      fontFamily: 'AwanZaman',
       fontSize: 26.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
@@ -326,16 +218,18 @@ ThemeData lightTheme = ThemeData(
 
     /// Very large text.
     headline3: TextStyle(
+      fontFamily: 'AwanZaman',
       fontSize: 24.0,
-      fontWeight: FontWeight.w700,
+      fontWeight: FontWeight.w500,
       color: Colors.white,
       height: 1.3,
     ),
 
     /// Large text.
     headline4: TextStyle(
+      fontFamily: 'AwanZaman',
       fontSize: 20.0,
-      fontWeight: FontWeight.w700,
+      fontWeight: FontWeight.w500,
       color: Colors.white,
       height: 1.3,
     ),
@@ -343,6 +237,7 @@ ThemeData lightTheme = ThemeData(
     /// Used for large text in dialogs (e.g., the month and year
     /// in the dialog shown by showDatePicker).
     headline5: TextStyle(
+      fontFamily: 'AwanZaman',
       fontSize: 18.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
@@ -352,6 +247,7 @@ ThemeData lightTheme = ThemeData(
     /// Used for the primary text in app bars and dialogs
     /// (e.g., AppBar.title and AlertDialog.title).
     headline6: TextStyle(
+      fontFamily: 'AwanZaman',
       fontSize: 16.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
@@ -360,7 +256,8 @@ ThemeData lightTheme = ThemeData(
 
     /// Used for the primary text in lists
     subtitle1: TextStyle(
-      fontSize: 12.0,
+      fontFamily: 'AwanZaman',
+      fontSize: 14.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
       height: 1.2,
@@ -368,30 +265,34 @@ ThemeData lightTheme = ThemeData(
 
     /// For medium emphasis text that's a little smaller than subtitle1.
     subtitle2: TextStyle(
+      fontFamily: 'AwanZaman',
       fontSize: 12.0,
-      fontWeight: FontWeight.w700,
+      fontWeight: FontWeight.w500,
       color: Colors.white,
       height: 1.2,
     ),
 
     /// Used for emphasizing text that would otherwise be bodyText2.
     bodyText1: TextStyle(
+      fontFamily: 'AwanZaman',
       fontSize: 15.0,
-      fontWeight: FontWeight.w400,
+      fontWeight: FontWeight.w500,
       color: Colors.white,
       height: 1.3,
     ),
 
     /// The default text style for Material.
     bodyText2: TextStyle(
+      fontFamily: 'AwanZaman',
       fontSize: 14.0,
-      fontWeight: FontWeight.w400,
+      fontWeight: FontWeight.w500,
       color: Colors.white,
       height: 1.2,
     ),
 
     /// Used for auxiliary text associated with images.
     caption: TextStyle(
+      fontFamily: 'AwanZaman',
       fontSize: 10.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
@@ -400,6 +301,130 @@ ThemeData lightTheme = ThemeData(
 
     /// Used for text on ElevatedButton, TextButton and OutlinedButton.
     button: TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 20.0,
+      fontWeight: FontWeight.w500,
+      color: Colors.white,
+      height: 1.4,
+    ),
+
+    /// The smallest style.
+    overline: TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 17.0,
+      fontWeight: FontWeight.w500,
+      color: Colors.white,
+      height: 1.2,
+    ),
+  ),
+
+  /// 35
+  /// This is a text theme that contrasts with the primary color.
+  primaryTextTheme: const TextTheme(
+    /// Extremely large text.
+    headline1: TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 30.0,
+      fontWeight: FontWeight.w700,
+      color: Colors.white,
+      height: 1.4,
+    ),
+
+    /// Very, very large text.
+    headline2: TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 26.0,
+      fontWeight: FontWeight.w700,
+      color: Colors.white,
+      height: 1.4,
+    ),
+
+    /// Very large text.
+    headline3: TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 24.0,
+      fontWeight: FontWeight.w700,
+      color: Colors.white,
+      height: 1.3,
+    ),
+
+    /// Large text.
+    headline4: TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 20.0,
+      fontWeight: FontWeight.w700,
+      color: Colors.white,
+      height: 1.3,
+    ),
+
+    /// Used for large text in dialogs (e.g., the month and year
+    /// in the dialog shown by showDatePicker).
+    headline5: TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 18.0,
+      fontWeight: FontWeight.w700,
+      color: Colors.white,
+      height: 1.3,
+    ),
+
+    /// Used for the primary text in app bars and dialogs
+    /// (e.g., AppBar.title and AlertDialog.title).
+    headline6: TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 16.0,
+      fontWeight: FontWeight.w700,
+      color: Colors.white,
+      height: 1.3,
+    ),
+
+    /// Used for the primary text in lists
+    subtitle1: TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 14.0,
+      fontWeight: FontWeight.w700,
+      color: Colors.white,
+      height: 1.2,
+    ),
+
+    /// For medium emphasis text that's a little smaller than subtitle1.
+    subtitle2: TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 12.0,
+      fontWeight: FontWeight.w700,
+      color: Colors.white,
+      height: 1.2,
+    ),
+
+    /// Used for emphasizing text that would otherwise be bodyText2.
+    bodyText1: TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 15.0,
+      fontWeight: FontWeight.w700,
+      color: Colors.white,
+      height: 1.3,
+    ),
+
+    /// The default text style for Material.
+    bodyText2: TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 14.0,
+      fontWeight: FontWeight.w700,
+      color: Colors.white,
+      height: 1.2,
+    ),
+
+    /// Used for auxiliary text associated with images.
+    caption: TextStyle(
+      fontFamily: 'AwanZaman',
+      fontSize: 10.0,
+      fontWeight: FontWeight.w700,
+      color: Colors.white,
+      height: 1.2,
+    ),
+
+    /// Used for text on ElevatedButton, TextButton and OutlinedButton.
+    button: TextStyle(
+      fontFamily: 'AwanZaman',
       fontSize: 20.0,
       fontWeight: FontWeight.w700,
       color: Colors.white,
@@ -408,8 +433,9 @@ ThemeData lightTheme = ThemeData(
 
     /// The smallest style.
     overline: TextStyle(
+      fontFamily: 'AwanZaman',
       fontSize: 17.0,
-      fontWeight: FontWeight.w500,
+      fontWeight: FontWeight.w700,
       color: Colors.white,
       height: 1.2,
     ),
@@ -525,7 +551,10 @@ ThemeData lightTheme = ThemeData(
 
   /// 38
   /// This is an icon theme that contrasts with the primary Color.
-  primaryIconTheme: const IconThemeData(),
+  primaryIconTheme: const IconThemeData(
+    color: Color(0xFFFBBB33),
+    size: 40,
+  ),
 
   /// 39
   /// The colors and shapes used to render Slider.
@@ -555,9 +584,7 @@ ThemeData lightTheme = ThemeData(
       shape: StadiumBorder(),
       brightness: Brightness.light,
       labelPadding: EdgeInsets.all(8),
-      labelStyle: TextStyle(
-        color: Colors.white
-      ),
+      labelStyle: TextStyle(color: Colors.white),
       padding: EdgeInsets.all(8),
       secondaryLabelStyle: TextStyle(color: Colors.white),
       secondarySelectedColor: Colors.white38,
@@ -588,7 +615,28 @@ ThemeData lightTheme = ThemeData(
   /// 48
   /// This is a theme for customizing the color, elevation, brightness,
   /// iconTheme, and textTheme of AppBar.
-  appBarTheme: const AppBarTheme(),
+  appBarTheme: const AppBarTheme(
+      color: Color(0xFF022342),
+      elevation: 0,
+      centerTitle: true,
+      toolbarTextStyle: TextStyle(
+        fontFamily: 'AwanZaman',
+        fontSize: 30.0,
+        fontWeight: FontWeight.w700,
+        color: Colors.white,
+        height: 1.4,
+      ),
+      titleTextStyle: TextStyle(
+        fontFamily: 'AwanZaman',
+        fontSize: 30.0,
+        fontWeight: FontWeight.w700,
+        color: Colors.white,
+        height: 1.4,
+      ),
+      iconTheme: IconThemeData(
+        color: Colors.white,
+        size: 30,
+      )),
 
   /// 49
   /// A theme for customizing the shape, elevation, and color of a BottomAppBar.
@@ -632,7 +680,9 @@ ThemeData lightTheme = ThemeData(
 
   /// 55
   /// A theme for customizing the color, elevation, and shape of a bottom sheet.
-  bottomSheetTheme: const BottomSheetThemeData(),
+  bottomSheetTheme: const BottomSheetThemeData(
+    backgroundColor: Color(0xFFFBBB33),
+  ),
 
   /// 56
   /// A theme for customizing the color, shape, elevation, and text style of popup menus.
@@ -644,7 +694,9 @@ ThemeData lightTheme = ThemeData(
 
   /// 58
   /// A theme for customizing the color, thickness, and indents of Dividers, VerticalDividers etc.
-  dividerTheme: const DividerThemeData(),
+  dividerTheme: const DividerThemeData(
+    color: Color(0xFF334557),
+  ),
 
   /// 59
   /// A theme for customizing the appearance and layout of ButtonBar widgets.
@@ -750,12 +802,12 @@ ThemeData darkTheme = ThemeData(
 
   /// 18
   /// The highlight color is used to show if something is selected.
-  /// The highlight color is used during ink splash animations or to indicate
+  /// The highlight color is used during ink splash_screen animations or to indicate
   /// an item in a menu is selected.
   highlightColor: const Color(0xff936F3E),
 
   /// 19
-  /// The splash color is visible when we tap on ink.
+  /// The splash_screen color is visible when we tap on ink.
   /// It is the color of ink splashes.
   splashColor: const Color(0xff457BE0),
 
