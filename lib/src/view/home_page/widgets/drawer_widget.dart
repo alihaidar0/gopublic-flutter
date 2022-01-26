@@ -9,7 +9,7 @@ class DrawerWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     return Drawer(
       child: ListView(
-        padding: const EdgeInsets.only(left: 20, top: 10, right: 20, bottom: 5),
+        padding: const EdgeInsets.only(left: 20, top: 5, right: 20, bottom: 5),
         children: <Widget>[
           Container(
             padding: const EdgeInsets.only(bottom: 15),
@@ -85,21 +85,25 @@ class DrawerWidget extends StatelessWidget {
           const Divider(height: 1),
           ListTile(
             visualDensity: const VisualDensity(vertical: -4),
-            onTap: () {},
+            onTap: () {
+              Navigator.of(context).pushNamed('/aboutUsScreen');
+            },
             leading: const Icon(
               Icons.info,
               color: Color(0xFFFBBB33),
               size: 25,
             ),
             title: Text(
-              S.of(context).about,
+              S.of(context).aboutTheApp,
               style: Theme.of(context).primaryTextTheme.headline5,
             ),
           ),
           const Divider(height: 1),
           ListTile(
             visualDensity: const VisualDensity(vertical: -4),
-            onTap: () {},
+            onTap: () {
+              Navigator.of(context).pushNamed('/usagePolicyScreen');
+            },
             leading: Image.asset(
               'assets/icons/book.png',
               color: const Color(0xFFFBBB33),
@@ -114,7 +118,9 @@ class DrawerWidget extends StatelessWidget {
           const Divider(height: 1),
           ListTile(
             visualDensity: const VisualDensity(vertical: -4),
-            onTap: () {},
+            onTap: () {
+              Navigator.of(context).pushNamed('/settingsScreen');
+            },
             leading: Icon(
               Icons.settings,
               color: Theme.of(context).focusColor.withOpacity(1),
@@ -135,7 +141,7 @@ class DrawerWidget extends StatelessWidget {
                   height: 55,
                 ),
                 Padding(
-                  padding: const EdgeInsets.symmetric(vertical: 15.0),
+                  padding: const EdgeInsets.symmetric(vertical: 10.0),
                   child: Text(
                     'جميع الحقوق محفوظة لشركة'
                     '\n'

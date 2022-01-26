@@ -11,19 +11,19 @@ class ForgetPasswordScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final deviceData = DeviceData.init(context);
     return SafeArea(
-        child: Scaffold(
-      resizeToAvoidBottomInset: true,
-      body: Container(
-        height: deviceData.screenHeight,
-        width: deviceData.screenWidth,
-        decoration: const BoxDecoration(
-          image: DecorationImage(
-            image: AssetImage('assets/img/background.png'),
-            fit: BoxFit.cover,
+      child: Scaffold(
+        resizeToAvoidBottomInset: true,
+        body: Container(
+          height: deviceData.screenHeight,
+          width: deviceData.screenWidth,
+          decoration: const BoxDecoration(
+            image: DecorationImage(
+              image: AssetImage('assets/img/background.png'),
+              fit: BoxFit.cover,
+            ),
           ),
-        ),
-        child: SingleChildScrollView(
-          child: Container(
+          child: SingleChildScrollView(
+            physics: const AlwaysScrollableScrollPhysics(),
             padding: const EdgeInsets.only(
                 left: 25.0, top: 20.0, right: 25.0, bottom: 10.0),
             child: Column(
@@ -58,6 +58,6 @@ class ForgetPasswordScreen extends StatelessWidget {
           ),
         ),
       ),
-    ));
+    );
   }
 }

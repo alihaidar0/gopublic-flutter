@@ -39,7 +39,9 @@
   "myProfile": "الملف الشخصي",
   "orders": "الطلبات",
   "notifications": "الإشعارات",
-  "about": "حول التطبيق",
+  "about": "حول",
+  "aboutTheApp": "حول التطبيق",
+  "aboutTheCompany": "معلومات عن الشركة",
   "settings": "الإعدادات",
   "advertisingPlan": "الخطة الإعلانية",
   "termsAndConditions": "الأحكام والشروط",
@@ -48,5 +50,10 @@
   "contactUsVia": "تواصل معنا عبر",
   "categories": "تصنيفات",
   "offers": "العروض",
-  "details": "التفاصيل"
+  "details": "التفاصيل",
+  "changePassword": "تغيير كلمة المرور",
+  "usagePolicy": "سياسة الاستخدام",
+  "save": "حفظ",
+  "currentOrders": "الطلبات الحالية",
+  "oldOrders": "الطلبات السابقة"
 }

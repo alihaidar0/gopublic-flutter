@@ -2,7 +2,7 @@ import 'package:bloc/bloc.dart';
 import 'package:equatable/equatable.dart';
 import 'package:formz/formz.dart';
 
-import '../../models/models.dart';
+import '../../../../models/models.dart';
 
 part 'register_event.dart';
 part 'register_state.dart';

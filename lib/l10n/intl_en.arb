@@ -40,6 +40,8 @@
   "orders": "Orders",
   "notifications": "Notifications",
   "about": "About",
+  "aboutTheApp": "About the app",
+  "aboutTheCompany": "About the company",
   "settings": "Setting",
   "advertisingPlan": "Advertising plan",
   "termsAndConditions": "terms and conditions",
@@ -48,5 +50,10 @@
   "contactUsVia": "Contact us via",
   "categories": "Categories",
   "offers": "Offers",
-  "details": "Details"
+  "details": "Details",
+  "changePassword": "Change password",
+  "usagePolicy": "Usage policy",
+  "save": "Save",
+  "currentOrders": "Current orders",
+  "oldOrders": "Old orders"
 }

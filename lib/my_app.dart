@@ -5,7 +5,6 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'app_router.dart';
 import 'generated/l10n.dart';
 import 'src/src.dart';
-import 'theme/theme.dart';
 
 class MyApp extends StatefulWidget {
   const MyApp({Key? key}) : super(key: key);
@@ -21,10 +20,10 @@ class _MyAppState extends State<MyApp> {
   Widget build(BuildContext context) {
     return MultiBlocProvider(
       providers: [
-        BlocProvider(create: (_) => SettingBloc()),
+        BlocProvider(create: (_) => SettingsBloc()),
       ],
-      child: BlocBuilder<SettingBloc, SettingState>(
-        builder: (context, state) {
+      child: BlocBuilder<SettingsBloc, SettingsState>(
+        builder: (context, settingsState) {
           return MaterialApp(
             title: 'Go Public App',
             debugShowCheckedModeBanner: false,
@@ -35,8 +34,8 @@ class _MyAppState extends State<MyApp> {
               GlobalWidgetsLocalizations.delegate,
             ],
             supportedLocales: S.delegate.supportedLocales,
-            locale: state.locale,
-            theme: lightTheme,
+            locale: settingsState.locale,
+            theme: settingsState.themeData,
           );
         },
       ),

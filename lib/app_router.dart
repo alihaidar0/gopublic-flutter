@@ -18,6 +18,9 @@ class AppRouter {
   /// homePage
   final _homePageBloc = HomePageBloc();
 
+  /// settingsScreen
+  final _settingsScreenBloc = SettingsBloc();
+
   Route? onGenerateRoute(RouteSettings settings) {
     switch (settings.name) {
       case '/':
@@ -73,8 +76,23 @@ class AppRouter {
         return MaterialPageRoute(
           builder: (_) => BlocProvider.value(
             value: _homePageBloc,
-            child: NotificationsScreen(),
+            child: const NotificationsScreen(),
           ),
+        );
+      case '/settingsScreen':
+        return MaterialPageRoute(
+          builder: (_) => BlocProvider.value(
+            value: _settingsScreenBloc,
+            child: const SettingsScreen(),
+          ),
+        );
+      case '/aboutUsScreen':
+        return MaterialPageRoute(
+          builder: (_) => const AboutUsScreen(),
+        );
+      case '/usagePolicyScreen':
+        return MaterialPageRoute(
+          builder: (_) => const UsagePolicyScreen(),
         );
       default:
         return null;
@@ -88,5 +106,6 @@ class AppRouter {
     _verificationBloc.close();
     _forgetPasswordBloc.close();
     _resetPasswordBloc.close();
+    _settingsScreenBloc.close();
   }
 }

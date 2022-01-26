@@ -23,8 +23,9 @@ class CategoriesCarouselItemWidget extends StatelessWidget {
             width: 80,
             height: 80,
             decoration: BoxDecoration(
-                borderRadius: const BorderRadius.all(Radius.circular(40.0)),
-                border: Border.all(color: Theme.of(context).hoverColor)),
+              borderRadius: const BorderRadius.all(Radius.circular(40.0)),
+              border: Border.all(color: Theme.of(context).hoverColor),
+            ),
             child: ClipRRect(
               borderRadius: BorderRadius.circular(40.0),
               child: Image.asset(

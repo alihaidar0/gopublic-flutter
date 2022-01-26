@@ -1,5 +1,9 @@
+export 'about_us/about_us.dart';
 export 'auth_screens/auth_screens.dart';
 export 'home_page/home_page.dart';
 export 'notifications_screen/notifications_screen.dart';
+export 'settings_screen/settings_screen.dart';
 export 'splash_screen/splash_screen.dart';
+export 'theme/theme.dart';
+export 'usage_policy_screen/usage_policy_screen.dart';
 export 'widgets/widgets.dart';

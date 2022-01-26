@@ -23,10 +23,15 @@ class MessageLookup extends MessageLookupByLibrary {
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
         "about": MessageLookupByLibrary.simpleMessage("About"),
+        "aboutTheApp": MessageLookupByLibrary.simpleMessage("About the app"),
+        "aboutTheCompany":
+            MessageLookupByLibrary.simpleMessage("About the company"),
         "advertisingPlan":
             MessageLookupByLibrary.simpleMessage("Advertising plan"),
         "cart": MessageLookupByLibrary.simpleMessage("My cart"),
         "categories": MessageLookupByLibrary.simpleMessage("Categories"),
+        "changePassword":
+            MessageLookupByLibrary.simpleMessage("Change password"),
         "confirmIdentity":
             MessageLookupByLibrary.simpleMessage("confirm identity"),
         "confirmPassword":
@@ -35,6 +40,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("Confirm verification code"),
         "contactUs": MessageLookupByLibrary.simpleMessage("Contact us"),
         "contactUsVia": MessageLookupByLibrary.simpleMessage("Contact us via"),
+        "currentOrders": MessageLookupByLibrary.simpleMessage("Current orders"),
         "details": MessageLookupByLibrary.simpleMessage("Details"),
         "didNotGetAMessage":
             MessageLookupByLibrary.simpleMessage("Didn\'t get a message?"),
@@ -74,6 +80,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "next": MessageLookupByLibrary.simpleMessage("Next"),
         "notifications": MessageLookupByLibrary.simpleMessage("Notifications"),
         "offers": MessageLookupByLibrary.simpleMessage("Offers"),
+        "oldOrders": MessageLookupByLibrary.simpleMessage("Old orders"),
         "or": MessageLookupByLibrary.simpleMessage("or"),
         "orders": MessageLookupByLibrary.simpleMessage("Orders"),
         "password": MessageLookupByLibrary.simpleMessage("Password"),
@@ -87,6 +94,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "registerANewAccount":
             MessageLookupByLibrary.simpleMessage("Register a new account"),
         "resend": MessageLookupByLibrary.simpleMessage("ٌResend"),
+        "save": MessageLookupByLibrary.simpleMessage("Save"),
         "settings": MessageLookupByLibrary.simpleMessage("Setting"),
         "submit": MessageLookupByLibrary.simpleMessage("Submit"),
         "tapAgainToLeave":
@@ -95,6 +103,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("terms and conditions"),
         "theCodeWasSentToPhoneNumber": MessageLookupByLibrary.simpleMessage(
             "The code was sent to phone number"),
+        "usagePolicy": MessageLookupByLibrary.simpleMessage("Usage policy"),
         "verificationCode":
             MessageLookupByLibrary.simpleMessage("verification code")
       };

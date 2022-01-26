@@ -32,23 +32,26 @@ class HomePage extends StatelessWidget {
                               ? Text(S.of(context).orders)
                               : Container(),
               leading: IconButton(
-                icon: const Icon(Icons.menu),
+                icon: const Icon(Icons.menu,size: 25),
                 onPressed: () {
                   homePageScaffoldKey.currentState?.openDrawer();
                 },
               ),
               actions: const [
-                Icon(Icons.notifications),
+                Icon(Icons.notifications,size: 25),
                 SizedBox(width: 5),
               ],
               automaticallyImplyLeading: false,
             ),
             floatingActionButtonLocation:
                 FloatingActionButtonLocation.centerDocked,
-            floatingActionButton: Image.asset(
-              'assets/img/navigation-bar/middle.png',
-              height: 70,
-              width: 70,
+            floatingActionButton: Visibility(
+              visible: MediaQuery.of(context).viewInsets.bottom == 0.0,
+              child: Image.asset(
+                'assets/img/navigation-bar/middle.png',
+                height: 70,
+                width: 70,
+              ),
             ),
             bottomNavigationBar: BottomNavigationBar(
               backgroundColor: const Color(0xFFFBBB33),
@@ -129,9 +132,9 @@ class HomePage extends StatelessWidget {
                 : homePageState is HomePageMyCart
                     ? const CartScreen()
                     : homePageState is HomePageMyProfile
-                        ? const CartScreen()
+                        ? const MyProfileScreen()
                         : homePageState is HomePageOrders
-                            ? const CartScreen()
+                            ? OrdersScreen()
                             : Container(),
 
             // _homePageBodyBuilder(context),

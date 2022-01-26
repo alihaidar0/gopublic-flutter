@@ -460,6 +460,26 @@ class S {
     );
   }
 
+  /// `About the app`
+  String get aboutTheApp {
+    return Intl.message(
+      'About the app',
+      name: 'aboutTheApp',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `About the company`
+  String get aboutTheCompany {
+    return Intl.message(
+      'About the company',
+      name: 'aboutTheCompany',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Setting`
   String get settings {
     return Intl.message(
@@ -545,6 +565,56 @@ class S {
     return Intl.message(
       'Details',
       name: 'details',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Change password`
+  String get changePassword {
+    return Intl.message(
+      'Change password',
+      name: 'changePassword',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Usage policy`
+  String get usagePolicy {
+    return Intl.message(
+      'Usage policy',
+      name: 'usagePolicy',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Save`
+  String get save {
+    return Intl.message(
+      'Save',
+      name: 'save',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Current orders`
+  String get currentOrders {
+    return Intl.message(
+      'Current orders',
+      name: 'currentOrders',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Old orders`
+  String get oldOrders {
+    return Intl.message(
+      'Old orders',
+      name: 'oldOrders',
       desc: '',
       args: [],
     );
