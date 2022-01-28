@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import '../orders_screen.dart';
 
 class CurrentOrdersWidget extends StatelessWidget {
@@ -17,8 +18,13 @@ class CurrentOrdersWidget extends StatelessWidget {
             Container(
               padding: const EdgeInsets.only(bottom: 10),
               child: OrderWidget(
-                text: 'الإشعار: $index',
+                orderNumber: index,
+                typesOfServices: const ['راديو', 'تلفزيون', 'رسائل', 'طرقي'],
+                orderPrice: 300,
                 date: DateTime.now(),
+                paymentMethod: 'فاتورة',
+                orderStatus: 'قيد المعالجة',
+                additionalDetails: 'أرجو الواصل',
               ),
             ),
           ],

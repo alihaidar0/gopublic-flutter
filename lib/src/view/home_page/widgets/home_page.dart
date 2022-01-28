@@ -32,14 +32,19 @@ class HomePage extends StatelessWidget {
                               ? Text(S.of(context).orders)
                               : Container(),
               leading: IconButton(
-                icon: const Icon(Icons.menu,size: 25),
+                icon: const Icon(Icons.menu, size: 25),
                 onPressed: () {
                   homePageScaffoldKey.currentState?.openDrawer();
                 },
               ),
-              actions: const [
-                Icon(Icons.notifications,size: 25),
-                SizedBox(width: 5),
+              actions: [
+                IconButton(
+                  icon: const Icon(Icons.notifications, size: 25),
+                  onPressed: () {
+                    Navigator.of(context).pushNamed('/notificationsScreen');
+                  },
+                ),
+                const SizedBox(width: 5),
               ],
               automaticallyImplyLeading: false,
             ),

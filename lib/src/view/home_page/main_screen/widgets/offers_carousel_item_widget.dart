@@ -61,12 +61,14 @@ class OffersCarouselItemWidget extends StatelessWidget {
                         onTap: () {},
                         child: Text(
                           S.of(context).details,
-                          style:
-                              Theme.of(context).primaryTextTheme.headline5?.merge(
-                                    TextStyle(
-                                      color: Theme.of(context).hoverColor,
-                                    ),
-                                  ),
+                          style: Theme.of(context)
+                              .primaryTextTheme
+                              .headline5
+                              ?.merge(
+                                TextStyle(
+                                  color: Theme.of(context).hoverColor,
+                                ),
+                              ),
                         ),
                       ),
                     ],

@@ -5,6 +5,7 @@ class MyProfileScreenState extends Equatable {
   final Email email;
   final PhoneNumber phoneNumber;
   final FormzStatus status;
+
   const MyProfileScreenState({
     this.name = const Name.pure(),
     this.email = const Email.pure(),
@@ -27,6 +28,5 @@ class MyProfileScreenState extends Equatable {
   }
 
   @override
-  List<Object?> get props =>
-      [name, email, phoneNumber, status];
+  List<Object?> get props => [name, email, phoneNumber, status];
 }

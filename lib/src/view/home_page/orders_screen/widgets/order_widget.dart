@@ -1,46 +1,160 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 
-class OrderWidget extends StatelessWidget {
-  final String text;
-  final DateTime date;
+import '../../../../../generated/l10n.dart';
+import '../../../../src.dart';
 
-  const OrderWidget({Key? key, required this.text, required this.date})
+class OrderWidget extends StatelessWidget {
+  final int orderNumber;
+  final List<String> typesOfServices;
+  final double orderPrice;
+  final DateTime date;
+  final String paymentMethod;
+  final String orderStatus;
+  final String additionalDetails;
+
+  const OrderWidget(
+      {Key? key,
+      required this.orderNumber,
+      required this.typesOfServices,
+      required this.orderPrice,
+      required this.date,
+      required this.paymentMethod,
+      required this.orderStatus,
+      required this.additionalDetails})
       : super(key: key);
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 5),
-      decoration: BoxDecoration(
-        borderRadius: const BorderRadius.all(Radius.circular(10.0)),
-        border: Border.all(color: Theme.of(context).hoverColor),
-      ),
-      child: Column(
-        mainAxisAlignment: MainAxisAlignment.start,
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Text(
-            text,
-            style: Theme.of(context).textTheme.headline3,
+    return Column(
+      mainAxisAlignment: MainAxisAlignment.start,
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          S.of(context).orderNumber + ":  " + " $orderNumber",
+          style: Theme.of(context).textTheme.headline3,
+        ),
+        Container(
+          padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 5),
+          decoration: BoxDecoration(
+            borderRadius: const BorderRadius.all(Radius.circular(10.0)),
+            border: Border.all(color: Theme.of(context).hoverColor),
           ),
-          Row(
-            mainAxisAlignment: MainAxisAlignment.end,
-            crossAxisAlignment: CrossAxisAlignment.center,
+          child: Column(
             children: [
-              Text(
-                DateFormat('hh:mm:ss').format(date),
-                style: Theme.of(context).textTheme.headline5,
+              Table(
+                columnWidths: const {1: FractionColumnWidth(0.7)},
+                defaultVerticalAlignment: TableCellVerticalAlignment.middle,
+                children: [
+                  TableRow(
+                    children: [
+                      Text(
+                        S.of(context).typesOfServices + ":",
+                        style: Theme.of(context).textTheme.headline5,
+                      ),
+                      Wrap(
+                        spacing: 8.0,
+                        children: List<Widget>.generate(typesOfServices.length,
+                            (int index) {
+                          return Container(
+                            padding: const EdgeInsets.symmetric(
+                                horizontal: 5, vertical: 5),
+                            decoration: BoxDecoration(
+                              borderRadius:
+                                  const BorderRadius.all(Radius.circular(10.0)),
+                              border: Border.all(
+                                  color: Theme.of(context).hoverColor),
+                            ),
+                            child: Text(
+                              typesOfServices[index],
+                              style: Theme.of(context).textTheme.subtitle1,
+                            ),
+                          );
+                        }),
+                      ),
+                    ],
+                  ),
+                  TableRow(
+                    children: [
+                      Text(
+                        S.of(context).orderPrice + ":",
+                        style: Theme.of(context).textTheme.headline5,
+                      ),
+                      Helper.getPrice(orderPrice, context),
+                    ],
+                  ),
+                  TableRow(
+                    children: [
+                      Text(
+                        S.of(context).orderDate + ":",
+                        style: Theme.of(context).textTheme.headline5,
+                      ),
+                      Text(
+                        DateFormat('yyyy-MM-dd').format(date),
+                        style: Theme.of(context).textTheme.headline5,
+                      ),
+                    ],
+                  ),
+                  TableRow(
+                    children: [
+                      Text(
+                        S.of(context).paymentMethod + ":",
+                        style: Theme.of(context).textTheme.headline5,
+                      ),
+                      Text(
+                        paymentMethod,
+                        style: Theme.of(context).textTheme.headline5,
+                      ),
+                    ],
+                  ),
+                  TableRow(
+                    children: [
+                      Text(
+                        S.of(context).orderStatus + ":",
+                        style: Theme.of(context).textTheme.headline5,
+                      ),
+                      Text(
+                        orderStatus,
+                        style: Theme.of(context).textTheme.headline5?.merge(
+                              TextStyle(color: Theme.of(context).hoverColor),
+                            ),
+                      ),
+                    ],
+                  ),
+                  TableRow(
+                    children: [
+                      Text(
+                        S.of(context).additionalDetails + ":",
+                        style: Theme.of(context).textTheme.headline5,
+                      ),
+                      Text(
+                        additionalDetails,
+                        style: Theme.of(context).textTheme.headline5,
+                      ),
+                    ],
+                  ),
+                ],
               ),
-              const SizedBox(width: 10),
-              Text(
-                DateFormat('yyyy-MM-dd').format(date),
-                style: Theme.of(context).textTheme.headline5,
+              Row(
+                mainAxisAlignment: MainAxisAlignment.end,
+                crossAxisAlignment: CrossAxisAlignment.center,
+                children: [
+                  SubmitButton(
+                    onPressed: () {},
+                    text: S.of(context).show,
+                    style: const TextStyle(
+                      fontFamily: 'AwanZaman',
+                      fontSize: 16.0,
+                      fontWeight: FontWeight.w500,
+                      color: Colors.white,
+                    ),
+                  )
+                ],
               ),
             ],
           ),
-        ],
-      ),
+        ),
+      ],
     );
   }
 }

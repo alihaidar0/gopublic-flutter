@@ -93,7 +93,6 @@ class _RegisterFormState extends State<RegisterForm> {
                     : () {
                         Navigator.of(context).pushNamed('/verification');
                       },
-                // : null,
                 text: S.of(context).register,
               );
             },

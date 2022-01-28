@@ -50,406 +50,6 @@ class S {
     return Localizations.of<S>(context, S);
   }
 
-  /// `Hello`
-  String get hello {
-    return Intl.message(
-      'Hello',
-      name: 'hello',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Email`
-  String get email {
-    return Intl.message(
-      'Email',
-      name: 'email',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Full name`
-  String get fullName {
-    return Intl.message(
-      'Full name',
-      name: 'fullName',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `John Doe`
-  String get johnDoe {
-    return Intl.message(
-      'John Doe',
-      name: 'johnDoe',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Phone Number`
-  String get phoneNumber {
-    return Intl.message(
-      'Phone Number',
-      name: 'phoneNumber',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Password`
-  String get password {
-    return Intl.message(
-      'Password',
-      name: 'password',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `confirm password`
-  String get confirmPassword {
-    return Intl.message(
-      'confirm password',
-      name: 'confirmPassword',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `forgot password`
-  String get forgotPassword {
-    return Intl.message(
-      'forgot password',
-      name: 'forgotPassword',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Enter the new password`
-  String get enterTheNewPassword {
-    return Intl.message(
-      'Enter the new password',
-      name: 'enterTheNewPassword',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `+963 993 999 999`
-  String get helperPhoneNumber {
-    return Intl.message(
-      '+963 993 999 999',
-      name: 'helperPhoneNumber',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Please enter your phone number`
-  String get pleaseEnterYourPhoneNumber {
-    return Intl.message(
-      'Please enter your phone number',
-      name: 'pleaseEnterYourPhoneNumber',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Enter your phone number`
-  String get enterYourPhoneNumber {
-    return Intl.message(
-      'Enter your phone number',
-      name: 'enterYourPhoneNumber',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Please enter the following information`
-  String get pleaseEnterTheFollowingInformation {
-    return Intl.message(
-      'Please enter the following information',
-      name: 'pleaseEnterTheFollowingInformation',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Please ensure that you entered the full name`
-  String get errorInNameInput {
-    return Intl.message(
-      'Please ensure that you entered the full name',
-      name: 'errorInNameInput',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Please ensure the email entered is valid`
-  String get errorInEmailInput {
-    return Intl.message(
-      'Please ensure the email entered is valid',
-      name: 'errorInEmailInput',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Please ensure the phone number entered is valid`
-  String get errorInPhoneNumberInput {
-    return Intl.message(
-      'Please ensure the phone number entered is valid',
-      name: 'errorInPhoneNumberInput',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Password should be at least 8 characters with at least one letter and number`
-  String get errorInPasswordInput {
-    return Intl.message(
-      'Password should be at least 8 characters with at least one letter and number',
-      name: 'errorInPasswordInput',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Passwords must match`
-  String get errorInConfirmPasswordInput {
-    return Intl.message(
-      'Passwords must match',
-      name: 'errorInConfirmPasswordInput',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Submit`
-  String get submit {
-    return Intl.message(
-      'Submit',
-      name: 'submit',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Register`
-  String get register {
-    return Intl.message(
-      'Register',
-      name: 'register',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Register a new account`
-  String get registerANewAccount {
-    return Intl.message(
-      'Register a new account',
-      name: 'registerANewAccount',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Do you've an account`
-  String get doYouHaveAnAccount {
-    return Intl.message(
-      'Do you\'ve an account',
-      name: 'doYouHaveAnAccount',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Don't you've an account`
-  String get doNotYouHaveAnAccount {
-    return Intl.message(
-      'Don\'t you\'ve an account',
-      name: 'doNotYouHaveAnAccount',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Login`
-  String get login {
-    return Intl.message(
-      'Login',
-      name: 'login',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Log out`
-  String get logout {
-    return Intl.message(
-      'Log out',
-      name: 'logout',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `confirm identity`
-  String get confirmIdentity {
-    return Intl.message(
-      'confirm identity',
-      name: 'confirmIdentity',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `The code was sent to phone number`
-  String get theCodeWasSentToPhoneNumber {
-    return Intl.message(
-      'The code was sent to phone number',
-      name: 'theCodeWasSentToPhoneNumber',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `verification code`
-  String get verificationCode {
-    return Intl.message(
-      'verification code',
-      name: 'verificationCode',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `enter the verification code`
-  String get enterTheVerificationCode {
-    return Intl.message(
-      'enter the verification code',
-      name: 'enterTheVerificationCode',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Confirm verification code`
-  String get confirmVerificationCode {
-    return Intl.message(
-      'Confirm verification code',
-      name: 'confirmVerificationCode',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Didn't get a message?`
-  String get didNotGetAMessage {
-    return Intl.message(
-      'Didn\'t get a message?',
-      name: 'didNotGetAMessage',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `ٌResend`
-  String get resend {
-    return Intl.message(
-      'ٌResend',
-      name: 'resend',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Next`
-  String get next {
-    return Intl.message(
-      'Next',
-      name: 'next',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Tap again to leave`
-  String get tapAgainToLeave {
-    return Intl.message(
-      'Tap again to leave',
-      name: 'tapAgainToLeave',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Home`
-  String get home {
-    return Intl.message(
-      'Home',
-      name: 'home',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Main`
-  String get main {
-    return Intl.message(
-      'Main',
-      name: 'main',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `My cart`
-  String get cart {
-    return Intl.message(
-      'My cart',
-      name: 'cart',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `My profile`
-  String get myProfile {
-    return Intl.message(
-      'My profile',
-      name: 'myProfile',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Orders`
-  String get orders {
-    return Intl.message(
-      'Orders',
-      name: 'orders',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Notifications`
-  String get notifications {
-    return Intl.message(
-      'Notifications',
-      name: 'notifications',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `About`
   String get about {
     return Intl.message(
@@ -480,11 +80,11 @@ class S {
     );
   }
 
-  /// `Setting`
-  String get settings {
+  /// `Additional details`
+  String get additionalDetails {
     return Intl.message(
-      'Setting',
-      name: 'settings',
+      'Additional details',
+      name: 'additionalDetails',
       desc: '',
       args: [],
     );
@@ -500,21 +100,121 @@ class S {
     );
   }
 
-  /// `terms and conditions`
-  String get termsAndConditions {
+  /// `Amount details`
+  String get amountDetails {
     return Intl.message(
-      'terms and conditions',
-      name: 'termsAndConditions',
+      'Amount details',
+      name: 'amountDetails',
       desc: '',
       args: [],
     );
   }
 
-  /// `or`
-  String get or {
+  /// `Bill`
+  String get bill {
     return Intl.message(
-      'or',
-      name: 'or',
+      'Bill',
+      name: 'bill',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Campaign`
+  String get campaign {
+    return Intl.message(
+      'Campaign',
+      name: 'campaign',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Campaign duration`
+  String get campaignDuration {
+    return Intl.message(
+      'Campaign duration',
+      name: 'campaignDuration',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Cart`
+  String get cart {
+    return Intl.message(
+      'Cart',
+      name: 'cart',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Categories`
+  String get categories {
+    return Intl.message(
+      'Categories',
+      name: 'categories',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Cash`
+  String get cash {
+    return Intl.message(
+      'Cash',
+      name: 'cash',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Change password`
+  String get changePassword {
+    return Intl.message(
+      'Change password',
+      name: 'changePassword',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Choose a payment method`
+  String get chooseAPaymentMethod {
+    return Intl.message(
+      'Choose a payment method',
+      name: 'chooseAPaymentMethod',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `confirm identity`
+  String get confirmIdentity {
+    return Intl.message(
+      'confirm identity',
+      name: 'confirmIdentity',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `confirm password`
+  String get confirmPassword {
+    return Intl.message(
+      'confirm password',
+      name: 'confirmPassword',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Confirm verification code`
+  String get confirmVerificationCode {
+    return Intl.message(
+      'Confirm verification code',
+      name: 'confirmVerificationCode',
       desc: '',
       args: [],
     );
@@ -540,21 +240,21 @@ class S {
     );
   }
 
-  /// `Categories`
-  String get categories {
+  /// `Current orders`
+  String get currentOrders {
     return Intl.message(
-      'Categories',
-      name: 'categories',
+      'Current orders',
+      name: 'currentOrders',
       desc: '',
       args: [],
     );
   }
 
-  /// `Offers`
-  String get offers {
+  /// `Describe`
+  String get describe {
     return Intl.message(
-      'Offers',
-      name: 'offers',
+      'Describe',
+      name: 'describe',
       desc: '',
       args: [],
     );
@@ -570,21 +270,591 @@ class S {
     );
   }
 
-  /// `Change password`
-  String get changePassword {
+  /// `Didn't get a message?`
+  String get didNotGetAMessage {
     return Intl.message(
-      'Change password',
-      name: 'changePassword',
+      'Didn\'t get a message?',
+      name: 'didNotGetAMessage',
       desc: '',
       args: [],
     );
   }
 
-  /// `Usage policy`
-  String get usagePolicy {
+  /// `Don't you've an account`
+  String get doNotYouHaveAnAccount {
     return Intl.message(
-      'Usage policy',
-      name: 'usagePolicy',
+      'Don\'t you\'ve an account',
+      name: 'doNotYouHaveAnAccount',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Do you've an account`
+  String get doYouHaveAnAccount {
+    return Intl.message(
+      'Do you\'ve an account',
+      name: 'doYouHaveAnAccount',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Email`
+  String get email {
+    return Intl.message(
+      'Email',
+      name: 'email',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `End date`
+  String get endDate {
+    return Intl.message(
+      'End date',
+      name: 'endDate',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Enter the new password`
+  String get enterTheNewPassword {
+    return Intl.message(
+      'Enter the new password',
+      name: 'enterTheNewPassword',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `enter the verification code`
+  String get enterTheVerificationCode {
+    return Intl.message(
+      'enter the verification code',
+      name: 'enterTheVerificationCode',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Enter your phone number`
+  String get enterYourPhoneNumber {
+    return Intl.message(
+      'Enter your phone number',
+      name: 'enterYourPhoneNumber',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Passwords must match`
+  String get errorInConfirmPasswordInput {
+    return Intl.message(
+      'Passwords must match',
+      name: 'errorInConfirmPasswordInput',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please ensure the email entered is valid`
+  String get errorInEmailInput {
+    return Intl.message(
+      'Please ensure the email entered is valid',
+      name: 'errorInEmailInput',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please ensure that you entered the full name`
+  String get errorInNameInput {
+    return Intl.message(
+      'Please ensure that you entered the full name',
+      name: 'errorInNameInput',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Password should be at least 8 characters with at least one letter and number`
+  String get errorInPasswordInput {
+    return Intl.message(
+      'Password should be at least 8 characters with at least one letter and number',
+      name: 'errorInPasswordInput',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please ensure the phone number entered is valid`
+  String get errorInPhoneNumberInput {
+    return Intl.message(
+      'Please ensure the phone number entered is valid',
+      name: 'errorInPhoneNumberInput',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Final total`
+  String get finalTotal {
+    return Intl.message(
+      'Final total',
+      name: 'finalTotal',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `forgot password`
+  String get forgotPassword {
+    return Intl.message(
+      'forgot password',
+      name: 'forgotPassword',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Full name`
+  String get fullName {
+    return Intl.message(
+      'Full name',
+      name: 'fullName',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Go Public discount (10%)`
+  String get goPublicDiscount {
+    return Intl.message(
+      'Go Public discount (10%)',
+      name: 'goPublicDiscount',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Hello`
+  String get hello {
+    return Intl.message(
+      'Hello',
+      name: 'hello',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `+963 993 999 999`
+  String get helperPhoneNumber {
+    return Intl.message(
+      '+963 993 999 999',
+      name: 'helperPhoneNumber',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Home`
+  String get home {
+    return Intl.message(
+      'Home',
+      name: 'home',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Hosting`
+  String get hosting {
+    return Intl.message(
+      'Hosting',
+      name: 'hosting',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Interview date`
+  String get interviewDate {
+    return Intl.message(
+      'Interview date',
+      name: 'interviewDate',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Interview duration`
+  String get interviewDuration {
+    return Intl.message(
+      'Interview duration',
+      name: 'interviewDuration',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `John Doe`
+  String get johnDoe {
+    return Intl.message(
+      'John Doe',
+      name: 'johnDoe',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Login`
+  String get login {
+    return Intl.message(
+      'Login',
+      name: 'login',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Log out`
+  String get logout {
+    return Intl.message(
+      'Log out',
+      name: 'logout',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Main`
+  String get main {
+    return Intl.message(
+      'Main',
+      name: 'main',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `My profile`
+  String get myProfile {
+    return Intl.message(
+      'My profile',
+      name: 'myProfile',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Newscast`
+  String get newscast {
+    return Intl.message(
+      'Newscast',
+      name: 'newscast',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Newscast duration`
+  String get newscastDuration {
+    return Intl.message(
+      'Newscast duration',
+      name: 'newscastDuration',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Newscast times`
+  String get newscastTimes {
+    return Intl.message(
+      'Newscast times',
+      name: 'newscastTimes',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Next`
+  String get next {
+    return Intl.message(
+      'Next',
+      name: 'next',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Notes`
+  String get notes {
+    return Intl.message(
+      'Notes',
+      name: 'notes',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Notifications`
+  String get notifications {
+    return Intl.message(
+      'Notifications',
+      name: 'notifications',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Number`
+  String get number {
+    return Intl.message(
+      'Number',
+      name: 'number',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Offers`
+  String get offers {
+    return Intl.message(
+      'Offers',
+      name: 'offers',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Old orders`
+  String get oldOrders {
+    return Intl.message(
+      'Old orders',
+      name: 'oldOrders',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `or`
+  String get or {
+    return Intl.message(
+      'or',
+      name: 'or',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Order date`
+  String get orderDate {
+    return Intl.message(
+      'Order date',
+      name: 'orderDate',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Order number`
+  String get orderNumber {
+    return Intl.message(
+      'Order number',
+      name: 'orderNumber',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Order price`
+  String get orderPrice {
+    return Intl.message(
+      'Order price',
+      name: 'orderPrice',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Order status`
+  String get orderStatus {
+    return Intl.message(
+      'Order status',
+      name: 'orderStatus',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Orders`
+  String get orders {
+    return Intl.message(
+      'Orders',
+      name: 'orders',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Panel`
+  String get panel {
+    return Intl.message(
+      'Panel',
+      name: 'panel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Password`
+  String get password {
+    return Intl.message(
+      'Password',
+      name: 'password',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Payment method`
+  String get paymentMethod {
+    return Intl.message(
+      'Payment method',
+      name: 'paymentMethod',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Phone Number`
+  String get phoneNumber {
+    return Intl.message(
+      'Phone Number',
+      name: 'phoneNumber',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Place`
+  String get place {
+    return Intl.message(
+      'Place',
+      name: 'place',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please enter the following information`
+  String get pleaseEnterTheFollowingInformation {
+    return Intl.message(
+      'Please enter the following information',
+      name: 'pleaseEnterTheFollowingInformation',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please enter your phone number`
+  String get pleaseEnterYourPhoneNumber {
+    return Intl.message(
+      'Please enter your phone number',
+      name: 'pleaseEnterYourPhoneNumber',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Print price`
+  String get printPrice {
+    return Intl.message(
+      'Print price',
+      name: 'printPrice',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Price`
+  String get price {
+    return Intl.message(
+      'Price',
+      name: 'price',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Program name`
+  String get programName {
+    return Intl.message(
+      'Program name',
+      name: 'programName',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Radio`
+  String get radio {
+    return Intl.message(
+      'Radio',
+      name: 'radio',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Radio name`
+  String get radioName {
+    return Intl.message(
+      'Radio name',
+      name: 'radioName',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Register`
+  String get register {
+    return Intl.message(
+      'Register',
+      name: 'register',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Register a new account`
+  String get registerANewAccount {
+    return Intl.message(
+      'Register a new account',
+      name: 'registerANewAccount',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `ٌResend`
+  String get resend {
+    return Intl.message(
+      'ٌResend',
+      name: 'resend',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Road`
+  String get road {
+    return Intl.message(
+      'Road',
+      name: 'road',
       desc: '',
       args: [],
     );
@@ -600,21 +870,181 @@ class S {
     );
   }
 
-  /// `Current orders`
-  String get currentOrders {
+  /// `Service price`
+  String get servicePrice {
     return Intl.message(
-      'Current orders',
-      name: 'currentOrders',
+      'Service price',
+      name: 'servicePrice',
       desc: '',
       args: [],
     );
   }
 
-  /// `Old orders`
-  String get oldOrders {
+  /// `Service price before discount`
+  String get servicePriceBeforeDiscount {
     return Intl.message(
-      'Old orders',
-      name: 'oldOrders',
+      'Service price before discount',
+      name: 'servicePriceBeforeDiscount',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Setting`
+  String get settings {
+    return Intl.message(
+      'Setting',
+      name: 'settings',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Show`
+  String get show {
+    return Intl.message(
+      'Show',
+      name: 'show',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Single - Panel`
+  String get singlePanel {
+    return Intl.message(
+      'Single - Panel',
+      name: 'singlePanel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Start date`
+  String get startDate {
+    return Intl.message(
+      'Start date',
+      name: 'startDate',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Submit`
+  String get submit {
+    return Intl.message(
+      'Submit',
+      name: 'submit',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Tap again to leave`
+  String get tapAgainToLeave {
+    return Intl.message(
+      'Tap again to leave',
+      name: 'tapAgainToLeave',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `terms and conditions`
+  String get termsAndConditions {
+    return Intl.message(
+      'terms and conditions',
+      name: 'termsAndConditions',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `The code was sent to phone number`
+  String get theCodeWasSentToPhoneNumber {
+    return Intl.message(
+      'The code was sent to phone number',
+      name: 'theCodeWasSentToPhoneNumber',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `the number`
+  String get theNumber {
+    return Intl.message(
+      'the number',
+      name: 'theNumber',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `The price`
+  String get thePrice {
+    return Intl.message(
+      'The price',
+      name: 'thePrice',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Total services`
+  String get totalServices {
+    return Intl.message(
+      'Total services',
+      name: 'totalServices',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Type of service`
+  String get typeOfService {
+    return Intl.message(
+      'Type of service',
+      name: 'typeOfService',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Types of services`
+  String get typesOfServices {
+    return Intl.message(
+      'Types of services',
+      name: 'typesOfServices',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Usage policy`
+  String get usagePolicy {
+    return Intl.message(
+      'Usage policy',
+      name: 'usagePolicy',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `verification code`
+  String get verificationCode {
+    return Intl.message(
+      'verification code',
+      name: 'verificationCode',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `You have in cart`
+  String get youHaveInCart {
+    return Intl.message(
+      'You have in cart',
+      name: 'youHaveInCart',
       desc: '',
       args: [],
     );

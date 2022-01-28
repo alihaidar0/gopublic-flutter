@@ -14,11 +14,12 @@ class MyProfileScreenBloc
     on<MyProfileEmailChanged>(_onEmailChanged);
     on<MyProfilePhoneNumberChanged>(_onPhoneNumberChanged);
   }
+
   /// Name
   void _onNameChanged(
-      MyProfileNameChanged event,
-      Emitter<MyProfileScreenState> emit,
-      ) {
+    MyProfileNameChanged event,
+    Emitter<MyProfileScreenState> emit,
+  ) {
     final name = Name.dirty(event.name);
     emit(state.copyWith(
       name: name.valid ? name : const Name.pure(),
@@ -50,7 +51,7 @@ class MyProfileScreenBloc
     final phoneNumber = PhoneNumber.dirty(event.phoneNumber);
     emit(state.copyWith(
       phoneNumber:
-      phoneNumber.valid ? phoneNumber : PhoneNumber.pure(event.phoneNumber),
+          phoneNumber.valid ? phoneNumber : PhoneNumber.pure(event.phoneNumber),
       status: Formz.validate([
         state.name,
         state.email,

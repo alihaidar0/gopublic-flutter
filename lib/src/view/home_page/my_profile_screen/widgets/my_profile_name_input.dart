@@ -20,10 +20,12 @@ class MyProfileNameInput extends StatelessWidget {
             prefixIcon: const Icon(Icons.account_circle_outlined),
             labelText: S.of(context).fullName,
             errorText:
-            state.name.invalid ? S.of(context).errorInNameInput : null,
+                state.name.invalid ? S.of(context).errorInNameInput : null,
           ),
           onChanged: (value) {
-            context.read<MyProfileScreenBloc>().add(MyProfileNameChanged(name: value));
+            context
+                .read<MyProfileScreenBloc>()
+                .add(MyProfileNameChanged(name: value));
           },
           textInputAction: TextInputAction.next,
         );

@@ -7,7 +7,6 @@ import '../../../view.dart';
 class MyProfilePhoneNumberInput extends StatelessWidget {
   const MyProfilePhoneNumberInput({Key? key}) : super(key: key);
 
-
   @override
   Widget build(BuildContext context) {
     return BlocBuilder<MyProfileScreenBloc, MyProfileScreenState>(

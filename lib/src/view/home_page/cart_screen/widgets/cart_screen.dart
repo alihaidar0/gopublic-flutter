@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../../../../generated/l10n.dart';
 import '../../../../src.dart';
 
 class CartScreen extends StatelessWidget {
@@ -20,8 +21,34 @@ class CartScreen extends StatelessWidget {
               fit: BoxFit.cover,
             ),
           ),
-          child: const Center(
-            child: Text('Cart Screen'),
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.only(
+                left: 25.0, top: 10.0, right: 25.0, bottom: 20.0),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisAlignment: MainAxisAlignment.start,
+              children: [
+                Text(
+                  S.of(context).youHaveInCart + ":",
+                  style: Theme.of(context).primaryTextTheme.headline2,
+                ),
+                const RadioCartWidget(
+                  number: 3,
+                  price: 9000,
+                ),
+                const RoadCartWidget(
+                  number: 3,
+                  price: 9000,
+                ),
+                const CartAmountDetailsWidget(
+                  finalTotal: 1500,
+                  goPublicDiscount: 150,
+                  totalServices: 1350,
+                ),
+                const SizedBox(height: 10),
+                const CartPaymentMethodWidget(),
+              ],
+            ),
           ),
         ),
       ),

@@ -20,12 +20,16 @@ class AboutUsScreen extends StatelessWidget {
               height: 30,
               width: 30,
             ),
-            onPressed: () {},
+            onPressed: () {
+              Navigator.of(context).pushNamed('/homePage');
+            },
           ),
           actions: [
             IconButton(
               icon: const Icon(Icons.arrow_forward_ios, size: 20),
-              onPressed: () {},
+              onPressed: () {
+                Navigator.of(context).pop();
+              },
             ),
           ],
           bottom: const PreferredSize(

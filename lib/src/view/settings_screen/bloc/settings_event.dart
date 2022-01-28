@@ -1,8 +1,7 @@
 part of 'settings_bloc.dart';
 
 @immutable
-abstract class SettingsEvent extends Equatable {
-}
+abstract class SettingsEvent extends Equatable {}
 
 class ChangeLocale extends SettingsEvent {
   final Locale locale;
@@ -14,7 +13,6 @@ class ChangeLocale extends SettingsEvent {
 }
 
 class ChangeTheme extends SettingsEvent {
-
   @override
   List<Object?> get props => [];
 }

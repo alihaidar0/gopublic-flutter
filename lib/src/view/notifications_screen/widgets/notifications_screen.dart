@@ -13,9 +13,7 @@ class NotificationsScreen extends StatelessWidget {
     return SafeArea(
       child: Scaffold(
         appBar: AppBar(
-          title: Text(S
-              .of(context)
-              .notifications),
+          title: Text(S.of(context).notifications),
           leading: IconButton(
             icon: Image.asset(
               'assets/icons/home.png',
@@ -23,12 +21,16 @@ class NotificationsScreen extends StatelessWidget {
               height: 30,
               width: 30,
             ),
-            onPressed: () {},
+            onPressed: () {
+              Navigator.of(context).pushNamed('/homePage');
+            },
           ),
           actions: [
             IconButton(
               icon: const Icon(Icons.arrow_forward_ios, size: 20),
-              onPressed: () {},
+              onPressed: () {
+                Navigator.of(context).pop();
+              },
             ),
           ],
           bottom: const PreferredSize(

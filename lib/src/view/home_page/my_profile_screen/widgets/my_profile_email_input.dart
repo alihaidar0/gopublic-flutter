@@ -20,7 +20,7 @@ class MyProfileEmailInput extends StatelessWidget {
             prefixIcon: const Icon(Icons.email),
             labelText: S.of(context).email,
             errorText:
-            state.email.invalid ? S.of(context).errorInEmailInput : null,
+                state.email.invalid ? S.of(context).errorInEmailInput : null,
           ),
           onChanged: (value) {
             context
