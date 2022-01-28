@@ -40,6 +40,7 @@ class CartScreen extends StatelessWidget {
                   number: 3,
                   price: 9000,
                 ),
+                const SizedBox(height: 10),
                 const CartAmountDetailsWidget(
                   finalTotal: 1500,
                   goPublicDiscount: 150,
@@ -47,6 +48,17 @@ class CartScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 10),
                 const CartPaymentMethodWidget(),
+                const SizedBox(height: 15),
+                Center(
+                  child: SubmitButton(
+                    onPressed: () {
+                      showDialog(
+                          context: context,
+                          builder: (_) => const DialogWidget());
+                    },
+                    text: S.of(context).confirmation,
+                  ),
+                ),
               ],
             ),
           ),

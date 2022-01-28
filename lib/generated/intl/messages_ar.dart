@@ -31,6 +31,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "advertisingPlan":
             MessageLookupByLibrary.simpleMessage("الخطة الإعلانية"),
         "amountDetails": MessageLookupByLibrary.simpleMessage("تفاصيل المبلغ"),
+        "anotherRequest": MessageLookupByLibrary.simpleMessage("طلب آخر"),
+        "backToMain": MessageLookupByLibrary.simpleMessage("عودة إلى الرئيسية"),
         "bill": MessageLookupByLibrary.simpleMessage("فاتورة"),
         "campaign": MessageLookupByLibrary.simpleMessage("الحملة"),
         "campaignDuration": MessageLookupByLibrary.simpleMessage("مدة الحملة"),
@@ -46,6 +48,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("تأكيد كلمة المرور"),
         "confirmVerificationCode":
             MessageLookupByLibrary.simpleMessage("تأكيد رمز التحقق"),
+        "confirmation": MessageLookupByLibrary.simpleMessage("تثبيت الطلب"),
         "contactUs": MessageLookupByLibrary.simpleMessage("تواصل معنا"),
         "contactUsVia": MessageLookupByLibrary.simpleMessage("تواصل معنا عبر"),
         "currentOrders":
@@ -147,6 +150,8 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("تم إرسال الرمز للرقم"),
         "theNumber": MessageLookupByLibrary.simpleMessage("العدد"),
         "thePrice": MessageLookupByLibrary.simpleMessage("السعر"),
+        "theRequestHasBeenSuccessfullyInstalled":
+            MessageLookupByLibrary.simpleMessage("تم تثبيت الطلب  بنجاح"),
         "totalServices": MessageLookupByLibrary.simpleMessage("مجموع الخدمات"),
         "typeOfService": MessageLookupByLibrary.simpleMessage("نوع الخدمة"),
         "typesOfServices":

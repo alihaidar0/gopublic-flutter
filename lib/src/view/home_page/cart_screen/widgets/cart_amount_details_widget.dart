@@ -94,11 +94,9 @@ class CartAmountDetailsWidget extends StatelessWidget {
                   const Text(""),
                   SizedBox(
                     width: deviceData.screenWidth*0.25,
-                    child: Expanded(
-                      child: Text(
-                        'الأسعار تشمل كافة الرسوم والضرائب',
-                        style: Theme.of(context).textTheme.headline5,
-                      ),
+                    child: Text(
+                      'الأسعار تشمل كافة الرسوم والضرائب',
+                      style: Theme.of(context).textTheme.headline5,
                     ),
                   ),
                 ],

@@ -110,6 +110,26 @@ class S {
     );
   }
 
+  /// `Another request`
+  String get anotherRequest {
+    return Intl.message(
+      'Another request',
+      name: 'anotherRequest',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Back to main`
+  String get backToMain {
+    return Intl.message(
+      'Back to main',
+      name: 'backToMain',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Bill`
   String get bill {
     return Intl.message(
@@ -185,6 +205,16 @@ class S {
     return Intl.message(
       'Choose a payment method',
       name: 'chooseAPaymentMethod',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Confirmation`
+  String get confirmation {
+    return Intl.message(
+      'Confirmation',
+      name: 'confirmation',
       desc: '',
       args: [],
     );
@@ -985,6 +1015,16 @@ class S {
     return Intl.message(
       'The price',
       name: 'thePrice',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `The request has been successfully installed`
+  String get theRequestHasBeenSuccessfullyInstalled {
+    return Intl.message(
+      'The request has been successfully installed',
+      name: 'theRequestHasBeenSuccessfullyInstalled',
       desc: '',
       args: [],
     );

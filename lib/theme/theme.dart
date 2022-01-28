@@ -176,7 +176,7 @@ ThemeData lightTheme = ThemeData(
 
   /// 29
   /// This is the background color of dialog elements.
-  dialogBackgroundColor: Colors.white,
+  dialogBackgroundColor: const Color(0xFF022342),
 
   /// 30
   /// This is an indicator color of a selected tab in the tab bar.
@@ -667,7 +667,10 @@ ThemeData lightTheme = ThemeData(
 
   /// 52
   /// A theme for customizing shape of Dialog.
-  dialogTheme: const DialogTheme(),
+  dialogTheme: DialogTheme(
+    backgroundColor: Colors.white.withOpacity(0.5),
+    elevation: 0,
+  ),
 
   /// 53
   /// A theme for customizing the shape, elevation, and color of FloatingActionButton.

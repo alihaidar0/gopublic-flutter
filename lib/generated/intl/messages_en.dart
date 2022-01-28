@@ -31,6 +31,9 @@ class MessageLookup extends MessageLookupByLibrary {
         "advertisingPlan":
             MessageLookupByLibrary.simpleMessage("Advertising plan"),
         "amountDetails": MessageLookupByLibrary.simpleMessage("Amount details"),
+        "anotherRequest":
+            MessageLookupByLibrary.simpleMessage("Another request"),
+        "backToMain": MessageLookupByLibrary.simpleMessage("Back to main"),
         "bill": MessageLookupByLibrary.simpleMessage("Bill"),
         "campaign": MessageLookupByLibrary.simpleMessage("Campaign"),
         "campaignDuration":
@@ -48,6 +51,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("confirm password"),
         "confirmVerificationCode":
             MessageLookupByLibrary.simpleMessage("Confirm verification code"),
+        "confirmation": MessageLookupByLibrary.simpleMessage("Confirmation"),
         "contactUs": MessageLookupByLibrary.simpleMessage("Contact us"),
         "contactUsVia": MessageLookupByLibrary.simpleMessage("Contact us via"),
         "currentOrders": MessageLookupByLibrary.simpleMessage("Current orders"),
@@ -149,6 +153,9 @@ class MessageLookup extends MessageLookupByLibrary {
             "The code was sent to phone number"),
         "theNumber": MessageLookupByLibrary.simpleMessage("the number"),
         "thePrice": MessageLookupByLibrary.simpleMessage("The price"),
+        "theRequestHasBeenSuccessfullyInstalled":
+            MessageLookupByLibrary.simpleMessage(
+                "The request has been successfully installed"),
         "totalServices": MessageLookupByLibrary.simpleMessage("Total services"),
         "typeOfService":
             MessageLookupByLibrary.simpleMessage("Type of service"),
