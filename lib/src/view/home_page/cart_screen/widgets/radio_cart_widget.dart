@@ -16,8 +16,8 @@ class RadioCartWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ExpansionTile(
-      tilePadding:  const EdgeInsets.symmetric(vertical: 0,horizontal: 10),
-      childrenPadding: const EdgeInsets.symmetric(horizontal: 20,vertical: 0),
+      tilePadding: const EdgeInsets.symmetric(vertical: 0, horizontal: 10),
+      childrenPadding: const EdgeInsets.symmetric(horizontal: 20, vertical: 0),
       title: Row(
         mainAxisAlignment: MainAxisAlignment.start,
         crossAxisAlignment: CrossAxisAlignment.center,
@@ -44,7 +44,11 @@ class RadioCartWidget extends StatelessWidget {
             S.of(context).price + ": ",
             style: Theme.of(context).textTheme.headline5,
           ),
-          Helper.getPrice(price, context),
+          Helper.getPrice(
+            price,
+            context,
+            style: Theme.of(context).textTheme.headline5,
+          ),
           Text(
             ")",
             style: Theme.of(context).textTheme.headline5,

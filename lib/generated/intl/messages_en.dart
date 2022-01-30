@@ -26,6 +26,9 @@ class MessageLookup extends MessageLookupByLibrary {
         "aboutTheApp": MessageLookupByLibrary.simpleMessage("About the app"),
         "aboutTheCompany":
             MessageLookupByLibrary.simpleMessage("About the company"),
+        "adPlaces": MessageLookupByLibrary.simpleMessage("Ad places"),
+        "adRecording": MessageLookupByLibrary.simpleMessage("Ad recording"),
+        "adType": MessageLookupByLibrary.simpleMessage("Ad type"),
         "additionalDetails":
             MessageLookupByLibrary.simpleMessage("Additional details"),
         "advertisingPlan":
@@ -35,6 +38,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("Another request"),
         "backToMain": MessageLookupByLibrary.simpleMessage("Back to main"),
         "bill": MessageLookupByLibrary.simpleMessage("Bill"),
+        "billDetails": MessageLookupByLibrary.simpleMessage("Bill details"),
         "campaign": MessageLookupByLibrary.simpleMessage("Campaign"),
         "campaignDuration":
             MessageLookupByLibrary.simpleMessage("Campaign duration"),
@@ -55,6 +59,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "contactUs": MessageLookupByLibrary.simpleMessage("Contact us"),
         "contactUsVia": MessageLookupByLibrary.simpleMessage("Contact us via"),
         "currentOrders": MessageLookupByLibrary.simpleMessage("Current orders"),
+        "dateOfPublication":
+            MessageLookupByLibrary.simpleMessage("Date of publication"),
         "describe": MessageLookupByLibrary.simpleMessage("Describe"),
         "details": MessageLookupByLibrary.simpleMessage("Details"),
         "didNotGetAMessage":
@@ -63,6 +69,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("Don\'t you\'ve an account"),
         "doYouHaveAnAccount":
             MessageLookupByLibrary.simpleMessage("Do you\'ve an account"),
+        "e_marketing": MessageLookupByLibrary.simpleMessage("E-Marketing"),
         "email": MessageLookupByLibrary.simpleMessage("Email"),
         "endDate": MessageLookupByLibrary.simpleMessage("End date"),
         "enterTheNewPassword":
@@ -81,17 +88,23 @@ class MessageLookup extends MessageLookupByLibrary {
             "Password should be at least 8 characters with at least one letter and number"),
         "errorInPhoneNumberInput": MessageLookupByLibrary.simpleMessage(
             "Please ensure the phone number entered is valid"),
+        "externalTransfer":
+            MessageLookupByLibrary.simpleMessage("External transfer"),
+        "facebook": MessageLookupByLibrary.simpleMessage("Facebook"),
+        "facebookAd": MessageLookupByLibrary.simpleMessage("Facebook ad"),
         "finalTotal": MessageLookupByLibrary.simpleMessage("Final total"),
         "forgotPassword":
             MessageLookupByLibrary.simpleMessage("forgot password"),
         "fullName": MessageLookupByLibrary.simpleMessage("Full name"),
         "goPublicDiscount":
             MessageLookupByLibrary.simpleMessage("Go Public discount (10%)"),
+        "grid": MessageLookupByLibrary.simpleMessage("Grid"),
         "hello": MessageLookupByLibrary.simpleMessage("Hello"),
         "helperPhoneNumber":
             MessageLookupByLibrary.simpleMessage("+963 993 999 999"),
         "home": MessageLookupByLibrary.simpleMessage("Home"),
         "hosting": MessageLookupByLibrary.simpleMessage("Hosting"),
+        "instagram": MessageLookupByLibrary.simpleMessage("Instagram"),
         "interviewDate": MessageLookupByLibrary.simpleMessage("Interview date"),
         "interviewDuration":
             MessageLookupByLibrary.simpleMessage("Interview duration"),
@@ -99,6 +112,9 @@ class MessageLookup extends MessageLookupByLibrary {
         "login": MessageLookupByLibrary.simpleMessage("Login"),
         "logout": MessageLookupByLibrary.simpleMessage("Log out"),
         "main": MessageLookupByLibrary.simpleMessage("Main"),
+        "messagePackage":
+            MessageLookupByLibrary.simpleMessage("message Package"),
+        "myCampaigns": MessageLookupByLibrary.simpleMessage("My campaigns"),
         "myProfile": MessageLookupByLibrary.simpleMessage("My profile"),
         "newscast": MessageLookupByLibrary.simpleMessage("Newscast"),
         "newscastDuration":
@@ -107,16 +123,25 @@ class MessageLookup extends MessageLookupByLibrary {
         "next": MessageLookupByLibrary.simpleMessage("Next"),
         "notes": MessageLookupByLibrary.simpleMessage("Notes"),
         "notifications": MessageLookupByLibrary.simpleMessage("Notifications"),
+        "num": MessageLookupByLibrary.simpleMessage("number"),
         "number": MessageLookupByLibrary.simpleMessage("Number"),
+        "numberOfBroadcasters":
+            MessageLookupByLibrary.simpleMessage("Number of broadcasters"),
+        "numberOfMessages":
+            MessageLookupByLibrary.simpleMessage("Number of messages"),
         "offers": MessageLookupByLibrary.simpleMessage("Offers"),
         "oldOrders": MessageLookupByLibrary.simpleMessage("Old orders"),
         "or": MessageLookupByLibrary.simpleMessage("or"),
+        "order": MessageLookupByLibrary.simpleMessage("Order"),
         "orderDate": MessageLookupByLibrary.simpleMessage("Order date"),
+        "orderDetails": MessageLookupByLibrary.simpleMessage("Order Details"),
         "orderNumber": MessageLookupByLibrary.simpleMessage("Order number"),
         "orderPrice": MessageLookupByLibrary.simpleMessage("Order price"),
         "orderStatus": MessageLookupByLibrary.simpleMessage("Order status"),
         "orders": MessageLookupByLibrary.simpleMessage("Orders"),
+        "pageName": MessageLookupByLibrary.simpleMessage("Page name"),
         "panel": MessageLookupByLibrary.simpleMessage("Panel"),
+        "paragraphName": MessageLookupByLibrary.simpleMessage("Paragraph name"),
         "password": MessageLookupByLibrary.simpleMessage("Password"),
         "paymentMethod": MessageLookupByLibrary.simpleMessage("Payment method"),
         "phoneNumber": MessageLookupByLibrary.simpleMessage("Phone Number"),
@@ -126,23 +151,36 @@ class MessageLookup extends MessageLookupByLibrary {
                 "Please enter the following information"),
         "pleaseEnterYourPhoneNumber": MessageLookupByLibrary.simpleMessage(
             "Please enter your phone number"),
+        "presenters": MessageLookupByLibrary.simpleMessage("Presenters"),
         "price": MessageLookupByLibrary.simpleMessage("Price"),
         "printPrice": MessageLookupByLibrary.simpleMessage("Print price"),
         "programName": MessageLookupByLibrary.simpleMessage("Program name"),
+        "publicationDuration":
+            MessageLookupByLibrary.simpleMessage("Publication duration"),
         "radio": MessageLookupByLibrary.simpleMessage("Radio"),
         "radioName": MessageLookupByLibrary.simpleMessage("Radio name"),
+        "recordingType": MessageLookupByLibrary.simpleMessage("Recording type"),
         "register": MessageLookupByLibrary.simpleMessage("Register"),
         "registerANewAccount":
             MessageLookupByLibrary.simpleMessage("Register a new account"),
         "resend": MessageLookupByLibrary.simpleMessage("ٌResend"),
         "road": MessageLookupByLibrary.simpleMessage("Road"),
         "save": MessageLookupByLibrary.simpleMessage("Save"),
+        "segment": MessageLookupByLibrary.simpleMessage("Segment"),
+        "serviceDate": MessageLookupByLibrary.simpleMessage("Service date"),
         "servicePrice": MessageLookupByLibrary.simpleMessage("Service price"),
         "servicePriceBeforeDiscount": MessageLookupByLibrary.simpleMessage(
             "Service price before discount"),
         "settings": MessageLookupByLibrary.simpleMessage("Setting"),
         "show": MessageLookupByLibrary.simpleMessage("Show"),
+        "singleCar": MessageLookupByLibrary.simpleMessage("Single - car"),
         "singlePanel": MessageLookupByLibrary.simpleMessage("Single - Panel"),
+        "sms": MessageLookupByLibrary.simpleMessage("SMS"),
+        "sponsorDate": MessageLookupByLibrary.simpleMessage("Sponsor date"),
+        "sponsorDuration":
+            MessageLookupByLibrary.simpleMessage("Sponsor duration"),
+        "sponsoringAParagraph":
+            MessageLookupByLibrary.simpleMessage("Sponsoring a paragraph"),
         "startDate": MessageLookupByLibrary.simpleMessage("Start date"),
         "submit": MessageLookupByLibrary.simpleMessage("Submit"),
         "tapAgainToLeave":
@@ -156,7 +194,11 @@ class MessageLookup extends MessageLookupByLibrary {
         "theRequestHasBeenSuccessfullyInstalled":
             MessageLookupByLibrary.simpleMessage(
                 "The request has been successfully installed"),
+        "totalBeforeTax":
+            MessageLookupByLibrary.simpleMessage("Total before tax"),
         "totalServices": MessageLookupByLibrary.simpleMessage("Total services"),
+        "transferDuration":
+            MessageLookupByLibrary.simpleMessage("Transfer duration"),
         "typeOfService":
             MessageLookupByLibrary.simpleMessage("Type of service"),
         "typesOfServices":
@@ -164,6 +206,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "usagePolicy": MessageLookupByLibrary.simpleMessage("Usage policy"),
         "verificationCode":
             MessageLookupByLibrary.simpleMessage("verification code"),
+        "webSiteName": MessageLookupByLibrary.simpleMessage("Web site name"),
         "youHaveInCart":
             MessageLookupByLibrary.simpleMessage("You have in cart")
       };

@@ -26,6 +26,9 @@ class MessageLookup extends MessageLookupByLibrary {
         "aboutTheApp": MessageLookupByLibrary.simpleMessage("حول التطبيق"),
         "aboutTheCompany":
             MessageLookupByLibrary.simpleMessage("معلومات عن الشركة"),
+        "adPlaces": MessageLookupByLibrary.simpleMessage("أماكن الإعلانات"),
+        "adRecording": MessageLookupByLibrary.simpleMessage("تسجيل إعلاني"),
+        "adType": MessageLookupByLibrary.simpleMessage("نوع الإعلان"),
         "additionalDetails":
             MessageLookupByLibrary.simpleMessage("تفاصيل إضافية"),
         "advertisingPlan":
@@ -34,6 +37,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "anotherRequest": MessageLookupByLibrary.simpleMessage("طلب آخر"),
         "backToMain": MessageLookupByLibrary.simpleMessage("عودة إلى الرئيسية"),
         "bill": MessageLookupByLibrary.simpleMessage("فاتورة"),
+        "billDetails": MessageLookupByLibrary.simpleMessage("تفاصيل الفاتورة"),
         "campaign": MessageLookupByLibrary.simpleMessage("الحملة"),
         "campaignDuration": MessageLookupByLibrary.simpleMessage("مدة الحملة"),
         "cart": MessageLookupByLibrary.simpleMessage("سلة المشتريات"),
@@ -53,6 +57,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "contactUsVia": MessageLookupByLibrary.simpleMessage("تواصل معنا عبر"),
         "currentOrders":
             MessageLookupByLibrary.simpleMessage("الطلبات الحالية"),
+        "dateOfPublication":
+            MessageLookupByLibrary.simpleMessage("تاريخ النشر"),
         "describe": MessageLookupByLibrary.simpleMessage("وصف"),
         "details": MessageLookupByLibrary.simpleMessage("التفاصيل"),
         "didNotGetAMessage":
@@ -61,6 +67,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
         "doYouHaveAnAccount":
             MessageLookupByLibrary.simpleMessage("لديك حساب؟"),
+        "e_marketing": MessageLookupByLibrary.simpleMessage("تسويق الكتروني"),
         "email": MessageLookupByLibrary.simpleMessage("البريد الإلكتروني"),
         "endDate": MessageLookupByLibrary.simpleMessage("تاريخ النهاية"),
         "enterTheNewPassword":
@@ -79,17 +86,22 @@ class MessageLookup extends MessageLookupByLibrary {
             "كلمة المرور يجب ان تتكون من 8 محارف وعلى الاقل حرف و رقم"),
         "errorInPhoneNumberInput": MessageLookupByLibrary.simpleMessage(
             "الرجاء التأكد أن رقم الجوال المدخل صالح"),
+        "externalTransfer": MessageLookupByLibrary.simpleMessage("نقل خارجي"),
+        "facebook": MessageLookupByLibrary.simpleMessage("فيس بوك"),
+        "facebookAd": MessageLookupByLibrary.simpleMessage("إعلان فيسبوك"),
         "finalTotal": MessageLookupByLibrary.simpleMessage("المجموع النهائي"),
         "forgotPassword":
             MessageLookupByLibrary.simpleMessage("نسيت كلمة المرور"),
         "fullName": MessageLookupByLibrary.simpleMessage("الاسم الكامل"),
         "goPublicDiscount":
             MessageLookupByLibrary.simpleMessage("Go Public خصم (10%)"),
+        "grid": MessageLookupByLibrary.simpleMessage("شبكة"),
         "hello": MessageLookupByLibrary.simpleMessage("مرحبا بك"),
         "helperPhoneNumber":
             MessageLookupByLibrary.simpleMessage("999 999 993 963+"),
         "home": MessageLookupByLibrary.simpleMessage("Home"),
         "hosting": MessageLookupByLibrary.simpleMessage("استضافة"),
+        "instagram": MessageLookupByLibrary.simpleMessage("انستغرام"),
         "interviewDate": MessageLookupByLibrary.simpleMessage("تاريخ المقابلة"),
         "interviewDuration":
             MessageLookupByLibrary.simpleMessage("مدة المقابلة"),
@@ -97,6 +109,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "login": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
         "logout": MessageLookupByLibrary.simpleMessage("تسجيل الخروج"),
         "main": MessageLookupByLibrary.simpleMessage("الرئيسية"),
+        "messagePackage": MessageLookupByLibrary.simpleMessage("باقة رسائل"),
+        "myCampaigns": MessageLookupByLibrary.simpleMessage("حملاتي"),
         "myProfile": MessageLookupByLibrary.simpleMessage("الملف الشخصي"),
         "newscast": MessageLookupByLibrary.simpleMessage("نشرة"),
         "newscastDuration": MessageLookupByLibrary.simpleMessage("مدة النشرة"),
@@ -104,16 +118,24 @@ class MessageLookup extends MessageLookupByLibrary {
         "next": MessageLookupByLibrary.simpleMessage("التالي"),
         "notes": MessageLookupByLibrary.simpleMessage("ملاحظات"),
         "notifications": MessageLookupByLibrary.simpleMessage("الإشعارات"),
+        "num": MessageLookupByLibrary.simpleMessage("رقم"),
         "number": MessageLookupByLibrary.simpleMessage("عدد"),
+        "numberOfBroadcasters":
+            MessageLookupByLibrary.simpleMessage("عدد المذيعين"),
+        "numberOfMessages": MessageLookupByLibrary.simpleMessage("عدد الرسائل"),
         "offers": MessageLookupByLibrary.simpleMessage("العروض"),
         "oldOrders": MessageLookupByLibrary.simpleMessage("الطلبات السابقة"),
         "or": MessageLookupByLibrary.simpleMessage("أو"),
+        "order": MessageLookupByLibrary.simpleMessage("الطلب"),
         "orderDate": MessageLookupByLibrary.simpleMessage("تاريخ الطلب"),
+        "orderDetails": MessageLookupByLibrary.simpleMessage("تفاصيل الطلب"),
         "orderNumber": MessageLookupByLibrary.simpleMessage("رقم الطلب"),
         "orderPrice": MessageLookupByLibrary.simpleMessage("سعر الطلب"),
         "orderStatus": MessageLookupByLibrary.simpleMessage("حالة الطلب"),
         "orders": MessageLookupByLibrary.simpleMessage("الطلبات"),
+        "pageName": MessageLookupByLibrary.simpleMessage("اسم الصفحة"),
         "panel": MessageLookupByLibrary.simpleMessage("لوحة"),
+        "paragraphName": MessageLookupByLibrary.simpleMessage("اسم الفقرة"),
         "password": MessageLookupByLibrary.simpleMessage("كلمة المرور"),
         "paymentMethod": MessageLookupByLibrary.simpleMessage("طريقة الدفع"),
         "phoneNumber": MessageLookupByLibrary.simpleMessage("رقم الجوال"),
@@ -123,23 +145,35 @@ class MessageLookup extends MessageLookupByLibrary {
                 "يرجى إدخال المعلومات التالية"),
         "pleaseEnterYourPhoneNumber":
             MessageLookupByLibrary.simpleMessage("يرجى إدخال رقم الجوال"),
+        "presenters": MessageLookupByLibrary.simpleMessage("المقدمين"),
         "price": MessageLookupByLibrary.simpleMessage("سعر"),
         "printPrice": MessageLookupByLibrary.simpleMessage("سعر الطباعة"),
         "programName": MessageLookupByLibrary.simpleMessage("اسم البرنامج"),
+        "publicationDuration":
+            MessageLookupByLibrary.simpleMessage("مدة النشر"),
         "radio": MessageLookupByLibrary.simpleMessage("راديو"),
         "radioName": MessageLookupByLibrary.simpleMessage("اسم الإذاعة"),
+        "recordingType": MessageLookupByLibrary.simpleMessage("نوع التسجيل"),
         "register": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
         "registerANewAccount":
             MessageLookupByLibrary.simpleMessage("إنشاء حساب جديد"),
         "resend": MessageLookupByLibrary.simpleMessage("أرسل مرة أخرى"),
         "road": MessageLookupByLibrary.simpleMessage("طرقي"),
         "save": MessageLookupByLibrary.simpleMessage("حفظ"),
+        "segment": MessageLookupByLibrary.simpleMessage("الشريحة"),
+        "serviceDate": MessageLookupByLibrary.simpleMessage("تاريخ الخدمة"),
         "servicePrice": MessageLookupByLibrary.simpleMessage("سعر الخدمة"),
         "servicePriceBeforeDiscount":
             MessageLookupByLibrary.simpleMessage("سعر الخدمة قبل الحسم"),
         "settings": MessageLookupByLibrary.simpleMessage("الإعدادات"),
         "show": MessageLookupByLibrary.simpleMessage("عرض"),
+        "singleCar": MessageLookupByLibrary.simpleMessage("إفرادي - سيارة"),
         "singlePanel": MessageLookupByLibrary.simpleMessage("إفرادي - لوحة"),
+        "sms": MessageLookupByLibrary.simpleMessage("رسائل نصية قصيرة"),
+        "sponsorDate": MessageLookupByLibrary.simpleMessage("تاريخ الرعاية"),
+        "sponsorDuration": MessageLookupByLibrary.simpleMessage("مدة الرعاية"),
+        "sponsoringAParagraph":
+            MessageLookupByLibrary.simpleMessage("رعاية فقرة"),
         "startDate": MessageLookupByLibrary.simpleMessage("تاريخ البداية"),
         "submit": MessageLookupByLibrary.simpleMessage("إرسال"),
         "tapAgainToLeave":
@@ -152,12 +186,16 @@ class MessageLookup extends MessageLookupByLibrary {
         "thePrice": MessageLookupByLibrary.simpleMessage("السعر"),
         "theRequestHasBeenSuccessfullyInstalled":
             MessageLookupByLibrary.simpleMessage("تم تثبيت الطلب  بنجاح"),
+        "totalBeforeTax":
+            MessageLookupByLibrary.simpleMessage("المجموع قبل الضريبة"),
         "totalServices": MessageLookupByLibrary.simpleMessage("مجموع الخدمات"),
+        "transferDuration": MessageLookupByLibrary.simpleMessage("مدة النقل"),
         "typeOfService": MessageLookupByLibrary.simpleMessage("نوع الخدمة"),
         "typesOfServices":
             MessageLookupByLibrary.simpleMessage("أنواع الخدمات"),
         "usagePolicy": MessageLookupByLibrary.simpleMessage("سياسة الاستخدام"),
         "verificationCode": MessageLookupByLibrary.simpleMessage("رمز التحقق"),
+        "webSiteName": MessageLookupByLibrary.simpleMessage("اسم الموقع"),
         "youHaveInCart": MessageLookupByLibrary.simpleMessage("لديك في السلة")
       };
 }

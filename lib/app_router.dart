@@ -21,7 +21,8 @@ class AppRouter {
   /// settingsScreen
   final _settingsScreenBloc = SettingsBloc();
 
-  Route? onGenerateRoute(RouteSettings settings) {
+  Route onGenerateRoute(RouteSettings settings) {
+    final args = settings.arguments;
     switch (settings.name) {
       case '/':
         return MaterialPageRoute(
@@ -72,6 +73,10 @@ class AppRouter {
             child: HomePage(),
           ),
         );
+      case '/advertisingPlanScreen':
+        return MaterialPageRoute(
+          builder: (_) => const AdvertisingPlanScreen(),
+        );
       case '/notificationsScreen':
         return MaterialPageRoute(
           builder: (_) => BlocProvider.value(
@@ -94,8 +99,22 @@ class AppRouter {
         return MaterialPageRoute(
           builder: (_) => const UsagePolicyScreen(),
         );
+      case '/orderDetailsScreen':
+        return MaterialPageRoute(
+          builder: (_) => OrderDetailsScreen(
+            orderNumber: args as int,
+          ),
+        );
       default:
-        return null;
+        return MaterialPageRoute(
+          builder: (_) => const Scaffold(
+            body: SafeArea(
+              child: Center(
+                child: Text('Route Error'),
+              ),
+            ),
+          ),
+        );
     }
   }
 

@@ -1,10 +1,13 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:flutter_switch/flutter_switch.dart';
 
-import '../../../../generated/l10n.dart';
-import '../../../utils/utils.dart';
+import '../../../../../generated/l10n.dart';
+import '../../../../utils/utils.dart';
+import '../settings_screen.dart';
 
-class AboutUsScreen extends StatelessWidget {
-  const AboutUsScreen({Key? key}) : super(key: key);
+class SettingsScreen extends StatelessWidget {
+  const SettingsScreen({Key? key}) : super(key: key);
 
   @override
   Widget build(BuildContext context) {
@@ -12,7 +15,7 @@ class AboutUsScreen extends StatelessWidget {
     return SafeArea(
       child: Scaffold(
         appBar: AppBar(
-          title: Text(S.of(context).aboutTheCompany),
+          title: Text(S.of(context).settings),
           leading: IconButton(
             icon: Image.asset(
               'assets/icons/home.png',
@@ -57,30 +60,38 @@ class AboutUsScreen extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.start,
               mainAxisSize: MainAxisSize.min,
               children: [
-                Center(
-                  child: Image.asset(
-                    'assets/img/logo.png',
-                    height: deviceData.screenHeight * 0.15,
-                  ),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  crossAxisAlignment: CrossAxisAlignment.center,
+                  children: [
+                    Text(
+                      S.of(context).notifications,
+                      style: Theme.of(context).textTheme.headline4,
+                    ),
+                    BlocBuilder<SettingsBloc, SettingsState>(
+                      builder: (context, settingsState) {
+                        return FlutterSwitch(
+                          activeColor: Theme.of(context).hoverColor,
+                          width: 40,
+                          height: 20,
+                          toggleSize: 20,
+                          value: true,
+                          padding: 2.0,
+                          onToggle: (val) {},
+                        );
+                      },
+                    ),
+                  ],
                 ),
-                Container(
-                  padding: const EdgeInsets.only(top: 10, bottom: 10),
+                const SizedBox(height: 5),
+                const Divider(height: 1, color: Colors.white),
+                const SizedBox(height: 20),
+                InkWell(
                   child: Text(
-                    'معلومات عن الشركة:',
-                    style: Theme.of(context).textTheme.headline3,
+                    S.of(context).changePassword,
+                    style: Theme.of(context).textTheme.headline4,
                   ),
-                ),
-                Text(
-                  'تقدم شركة غو ببليك خدمات اعلانية أينما كنت وبأسعار منافسة للغاية'
-                  '\n'
-                  'تقدم شركة غو ببليك خدمات اعلانية أينما كنت وبأسعار منافسة للغاية'
-                  '\n'
-                  'تقدم شركة غو ببليك خدمات اعلانية أينما كنت وبأسعار منافسة للغاية'
-                  '\n'
-                  'تقدم شركة غو ببليك خدمات اعلانية أينما كنت وبأسعار منافسة للغاية'
-                  '\n'
-                  'تقدم شركة غو ببليك خدمات اعلانية أينما كنت وبأسعار منافسة للغاية',
-                  style: Theme.of(context).primaryTextTheme.headline4,
+                  onTap: () {},
                 ),
               ],
             ),

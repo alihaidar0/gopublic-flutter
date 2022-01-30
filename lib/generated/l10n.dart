@@ -80,6 +80,36 @@ class S {
     );
   }
 
+  /// `Ad places`
+  String get adPlaces {
+    return Intl.message(
+      'Ad places',
+      name: 'adPlaces',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Ad recording`
+  String get adRecording {
+    return Intl.message(
+      'Ad recording',
+      name: 'adRecording',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Ad type`
+  String get adType {
+    return Intl.message(
+      'Ad type',
+      name: 'adType',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Additional details`
   String get additionalDetails {
     return Intl.message(
@@ -140,6 +170,16 @@ class S {
     );
   }
 
+  /// `Bill details`
+  String get billDetails {
+    return Intl.message(
+      'Bill details',
+      name: 'billDetails',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Campaign`
   String get campaign {
     return Intl.message(
@@ -170,21 +210,21 @@ class S {
     );
   }
 
-  /// `Categories`
-  String get categories {
-    return Intl.message(
-      'Categories',
-      name: 'categories',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `Cash`
   String get cash {
     return Intl.message(
       'Cash',
       name: 'cash',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Categories`
+  String get categories {
+    return Intl.message(
+      'Categories',
+      name: 'categories',
       desc: '',
       args: [],
     );
@@ -205,16 +245,6 @@ class S {
     return Intl.message(
       'Choose a payment method',
       name: 'chooseAPaymentMethod',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Confirmation`
-  String get confirmation {
-    return Intl.message(
-      'Confirmation',
-      name: 'confirmation',
       desc: '',
       args: [],
     );
@@ -250,6 +280,16 @@ class S {
     );
   }
 
+  /// `Confirmation`
+  String get confirmation {
+    return Intl.message(
+      'Confirmation',
+      name: 'confirmation',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Contact us`
   String get contactUs {
     return Intl.message(
@@ -275,6 +315,16 @@ class S {
     return Intl.message(
       'Current orders',
       name: 'currentOrders',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Date of publication`
+  String get dateOfPublication {
+    return Intl.message(
+      'Date of publication',
+      name: 'dateOfPublication',
       desc: '',
       args: [],
     );
@@ -325,6 +375,16 @@ class S {
     return Intl.message(
       'Do you\'ve an account',
       name: 'doYouHaveAnAccount',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `E-Marketing`
+  String get e_marketing {
+    return Intl.message(
+      'E-Marketing',
+      name: 'e_marketing',
       desc: '',
       args: [],
     );
@@ -430,6 +490,36 @@ class S {
     );
   }
 
+  /// `External transfer`
+  String get externalTransfer {
+    return Intl.message(
+      'External transfer',
+      name: 'externalTransfer',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Facebook`
+  String get facebook {
+    return Intl.message(
+      'Facebook',
+      name: 'facebook',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Facebook ad`
+  String get facebookAd {
+    return Intl.message(
+      'Facebook ad',
+      name: 'facebookAd',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Final total`
   String get finalTotal {
     return Intl.message(
@@ -470,6 +560,16 @@ class S {
     );
   }
 
+  /// `Grid`
+  String get grid {
+    return Intl.message(
+      'Grid',
+      name: 'grid',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Hello`
   String get hello {
     return Intl.message(
@@ -505,6 +605,16 @@ class S {
     return Intl.message(
       'Hosting',
       name: 'hosting',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Instagram`
+  String get instagram {
+    return Intl.message(
+      'Instagram',
+      name: 'instagram',
       desc: '',
       args: [],
     );
@@ -565,6 +675,26 @@ class S {
     return Intl.message(
       'Main',
       name: 'main',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `message Package`
+  String get messagePackage {
+    return Intl.message(
+      'message Package',
+      name: 'messagePackage',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `My campaigns`
+  String get myCampaigns {
+    return Intl.message(
+      'My campaigns',
+      name: 'myCampaigns',
       desc: '',
       args: [],
     );
@@ -640,11 +770,41 @@ class S {
     );
   }
 
+  /// `number`
+  String get num {
+    return Intl.message(
+      'number',
+      name: 'num',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Number`
   String get number {
     return Intl.message(
       'Number',
       name: 'number',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Number of broadcasters`
+  String get numberOfBroadcasters {
+    return Intl.message(
+      'Number of broadcasters',
+      name: 'numberOfBroadcasters',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Number of messages`
+  String get numberOfMessages {
+    return Intl.message(
+      'Number of messages',
+      name: 'numberOfMessages',
       desc: '',
       args: [],
     );
@@ -680,11 +840,31 @@ class S {
     );
   }
 
+  /// `Order`
+  String get order {
+    return Intl.message(
+      'Order',
+      name: 'order',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Order date`
   String get orderDate {
     return Intl.message(
       'Order date',
       name: 'orderDate',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Order Details`
+  String get orderDetails {
+    return Intl.message(
+      'Order Details',
+      name: 'orderDetails',
       desc: '',
       args: [],
     );
@@ -730,11 +910,31 @@ class S {
     );
   }
 
+  /// `Page name`
+  String get pageName {
+    return Intl.message(
+      'Page name',
+      name: 'pageName',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Panel`
   String get panel {
     return Intl.message(
       'Panel',
       name: 'panel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Paragraph name`
+  String get paragraphName {
+    return Intl.message(
+      'Paragraph name',
+      name: 'paragraphName',
       desc: '',
       args: [],
     );
@@ -800,11 +1000,11 @@ class S {
     );
   }
 
-  /// `Print price`
-  String get printPrice {
+  /// `Presenters`
+  String get presenters {
     return Intl.message(
-      'Print price',
-      name: 'printPrice',
+      'Presenters',
+      name: 'presenters',
       desc: '',
       args: [],
     );
@@ -820,11 +1020,31 @@ class S {
     );
   }
 
+  /// `Print price`
+  String get printPrice {
+    return Intl.message(
+      'Print price',
+      name: 'printPrice',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Program name`
   String get programName {
     return Intl.message(
       'Program name',
       name: 'programName',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Publication duration`
+  String get publicationDuration {
+    return Intl.message(
+      'Publication duration',
+      name: 'publicationDuration',
       desc: '',
       args: [],
     );
@@ -845,6 +1065,16 @@ class S {
     return Intl.message(
       'Radio name',
       name: 'radioName',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Recording type`
+  String get recordingType {
+    return Intl.message(
+      'Recording type',
+      name: 'recordingType',
       desc: '',
       args: [],
     );
@@ -900,6 +1130,26 @@ class S {
     );
   }
 
+  /// `Segment`
+  String get segment {
+    return Intl.message(
+      'Segment',
+      name: 'segment',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Service date`
+  String get serviceDate {
+    return Intl.message(
+      'Service date',
+      name: 'serviceDate',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Service price`
   String get servicePrice {
     return Intl.message(
@@ -940,11 +1190,61 @@ class S {
     );
   }
 
+  /// `Single - car`
+  String get singleCar {
+    return Intl.message(
+      'Single - car',
+      name: 'singleCar',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Single - Panel`
   String get singlePanel {
     return Intl.message(
       'Single - Panel',
       name: 'singlePanel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `SMS`
+  String get sms {
+    return Intl.message(
+      'SMS',
+      name: 'sms',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Sponsor date`
+  String get sponsorDate {
+    return Intl.message(
+      'Sponsor date',
+      name: 'sponsorDate',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Sponsor duration`
+  String get sponsorDuration {
+    return Intl.message(
+      'Sponsor duration',
+      name: 'sponsorDuration',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Sponsoring a paragraph`
+  String get sponsoringAParagraph {
+    return Intl.message(
+      'Sponsoring a paragraph',
+      name: 'sponsoringAParagraph',
       desc: '',
       args: [],
     );
@@ -1030,11 +1330,31 @@ class S {
     );
   }
 
+  /// `Total before tax`
+  String get totalBeforeTax {
+    return Intl.message(
+      'Total before tax',
+      name: 'totalBeforeTax',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Total services`
   String get totalServices {
     return Intl.message(
       'Total services',
       name: 'totalServices',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Transfer duration`
+  String get transferDuration {
+    return Intl.message(
+      'Transfer duration',
+      name: 'transferDuration',
       desc: '',
       args: [],
     );
@@ -1075,6 +1395,16 @@ class S {
     return Intl.message(
       'verification code',
       name: 'verificationCode',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Web site name`
+  String get webSiteName {
+    return Intl.message(
+      'Web site name',
+      name: 'webSiteName',
       desc: '',
       args: [],
     );

@@ -70,7 +70,9 @@ class DrawerWidget extends StatelessWidget {
           const Divider(height: 1),
           ListTile(
             visualDensity: const VisualDensity(vertical: -4),
-            onTap: () {},
+            onTap: () {
+              Navigator.of(context).pushNamed('/advertisingPlanScreen');
+            },
             leading: Image.asset(
               'assets/icons/calendar.png',
               color: const Color(0xFFFBBB33),

@@ -1,13 +1,15 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:flutter_switch/flutter_switch.dart';
 
-import '../../../../generated/l10n.dart';
-import '../../../utils/utils.dart';
-import '../settings_screen.dart';
+import '../../../../../../generated/l10n.dart';
+import '../../../../../src.dart';
 
-class SettingsScreen extends StatelessWidget {
-  const SettingsScreen({Key? key}) : super(key: key);
+class OrderDetailsScreen extends StatelessWidget {
+  final int orderNumber;
+
+  const OrderDetailsScreen({
+    Key? key,
+    required this.orderNumber,
+  }) : super(key: key);
 
   @override
   Widget build(BuildContext context) {
@@ -15,7 +17,9 @@ class SettingsScreen extends StatelessWidget {
     return SafeArea(
       child: Scaffold(
         appBar: AppBar(
-          title: Text(S.of(context).settings),
+          title: Text(
+            S.of(context).order + ' ' + S.of(context).num + ' ' + '$orderNumber',
+          ),
           leading: IconButton(
             icon: Image.asset(
               'assets/icons/home.png',
@@ -58,40 +62,33 @@ class SettingsScreen extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               mainAxisAlignment: MainAxisAlignment.start,
-              mainAxisSize: MainAxisSize.min,
               children: [
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  crossAxisAlignment: CrossAxisAlignment.center,
-                  children: [
-                    Text(
-                      S.of(context).notifications,
-                      style: Theme.of(context).textTheme.headline4,
-                    ),
-                    BlocBuilder<SettingsBloc, SettingsState>(
-                      builder: (context, settingsState) {
-                        return FlutterSwitch(
-                          activeColor: Theme.of(context).hoverColor,
-                          width: 40,
-                          height: 20,
-                          toggleSize: 20,
-                          value: true,
-                          padding: 2.0,
-                          onToggle: (val) {},
-                        );
-                      },
-                    ),
-                  ],
+                Text(
+                  S.of(context).orderDetails + ":",
+                  style: Theme.of(context).primaryTextTheme.headline2,
                 ),
-                const SizedBox(height: 5),
-                const Divider(height: 1, color: Colors.white),
-                const SizedBox(height: 20),
-                InkWell(
-                  child: Text(
-                    S.of(context).changePassword,
-                    style: Theme.of(context).textTheme.headline4,
-                  ),
-                  onTap: () {},
+                const RadioOrderWidget(
+                  number: 3,
+                  price: 9000,
+                ),
+                const RoadOrderWidget(
+                  number: 3,
+                  price: 9000,
+                ),
+                const SmsOrderWidget(
+                  number: 1,
+                  price: 500,
+                ),
+                const EMarketingOrderWidget(
+                  number: 3,
+                  price: 500,
+                ),
+                const SizedBox(height: 10),
+                const OrderBillDetailsWidget(
+                  totalServices: 1500,
+                  goPublicDiscount: 150,
+                  totalBeforeTax: 1350,
+                  finalTotal: 1309.5,
                 ),
               ],
             ),

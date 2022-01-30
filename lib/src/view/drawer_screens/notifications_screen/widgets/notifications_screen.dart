@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-import '../../../../generated/l10n.dart';
-import '../../../utils/utils.dart';
+import '../../../../../generated/l10n.dart';
+import '../../../../utils/utils.dart';
 import '../notifications_screen.dart';
 
 class NotificationsScreen extends StatelessWidget {

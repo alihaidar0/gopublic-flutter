@@ -140,7 +140,9 @@ class OrderWidget extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
                   SubmitButton(
-                    onPressed: () {},
+                    onPressed: () {
+                      Navigator.of(context).pushNamed('/orderDetailsScreen',arguments: orderNumber);
+                    },
                     text: S.of(context).show,
                     style: const TextStyle(
                       fontFamily: 'AwanZaman',
