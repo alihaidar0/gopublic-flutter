@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import '../../../../../src.dart';
-import '../../../../../../generated/l10n.dart';
 
-class RadioOrderSingleCarWidget extends StatelessWidget {
-  const RadioOrderSingleCarWidget({Key? key}) : super(key: key);
+import '../../../../../../generated/l10n.dart';
+import '../../../../../src.dart';
+
+class OutdoorOrderSinglePanelWidget extends StatelessWidget {
+  const OutdoorOrderSinglePanelWidget({Key? key}) : super(key: key);
 
   @override
   Widget build(BuildContext context) {
@@ -21,12 +22,12 @@ class RadioOrderSingleCarWidget extends StatelessWidget {
                   style: Theme.of(context).primaryTextTheme.headline4,
                 ),
                 Text(
-                  S.of(context).singleCar,
+                  S.of(context).singlePanel,
                   style: Theme.of(context).primaryTextTheme.headline4?.merge(
-                    TextStyle(
-                      color: Theme.of(context).hoverColor,
-                    ),
-                  ),
+                        TextStyle(
+                          color: Theme.of(context).hoverColor,
+                        ),
+                      ),
                 ),
               ],
             ),
@@ -42,7 +43,7 @@ class RadioOrderSingleCarWidget extends StatelessWidget {
               style: Theme.of(context).primaryTextTheme.headline4,
             ),
             Text(
-              'خط سير جرمانا',
+              'لوحة 6X3',
               style: Theme.of(context).textTheme.headline4,
             ),
           ],
@@ -100,7 +101,7 @@ class RadioOrderSingleCarWidget extends StatelessWidget {
             Expanded(
               child: Text(
                 ' أرجو اعلامي بالترتيبات اللازمة للمقابلة مع العلم اني'
-                    'متاح في أيام العطل للتواصل',
+                'متاح في أيام العطل للتواصل',
                 style: Theme.of(context).textTheme.headline4,
               ),
             ),

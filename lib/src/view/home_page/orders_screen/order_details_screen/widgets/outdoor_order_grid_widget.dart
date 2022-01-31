@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import '../../../../../src.dart';
-import '../../../../../../generated/l10n.dart';
 
-class RadioOrderSinglePanelWidget extends StatelessWidget {
-  const RadioOrderSinglePanelWidget({Key? key}) : super(key: key);
+import '../../../../../../generated/l10n.dart';
+import '../../../../../src.dart';
+
+class OutdoorOrderGridWidget extends StatelessWidget {
+  const OutdoorOrderGridWidget({Key? key}) : super(key: key);
 
   @override
   Widget build(BuildContext context) {
@@ -21,12 +22,12 @@ class RadioOrderSinglePanelWidget extends StatelessWidget {
                   style: Theme.of(context).primaryTextTheme.headline4,
                 ),
                 Text(
-                  S.of(context).singlePanel,
+                  S.of(context).grid,
                   style: Theme.of(context).primaryTextTheme.headline4?.merge(
-                    TextStyle(
-                      color: Theme.of(context).hoverColor,
-                    ),
-                  ),
+                        TextStyle(
+                          color: Theme.of(context).hoverColor,
+                        ),
+                      ),
                 ),
               ],
             ),
@@ -42,7 +43,7 @@ class RadioOrderSinglePanelWidget extends StatelessWidget {
               style: Theme.of(context).primaryTextTheme.headline4,
             ),
             Text(
-              'لوحة 6X3',
+              'شبكة رقم 1',
               style: Theme.of(context).textTheme.headline4,
             ),
           ],
@@ -84,7 +85,7 @@ class RadioOrderSinglePanelWidget extends StatelessWidget {
               style: Theme.of(context).primaryTextTheme.headline4,
             ),
             Text(
-              'ريف دمشق- جرمانا',
+              'ريف دمشق',
               style: Theme.of(context).textTheme.headline4,
             ),
           ],
@@ -100,7 +101,7 @@ class RadioOrderSinglePanelWidget extends StatelessWidget {
             Expanded(
               child: Text(
                 ' أرجو اعلامي بالترتيبات اللازمة للمقابلة مع العلم اني'
-                    'متاح في أيام العطل للتواصل',
+                'متاح في أيام العطل للتواصل',
                 style: Theme.of(context).textTheme.headline4,
               ),
             ),

@@ -24,10 +24,10 @@ class RadioOrderNewscastWidget extends StatelessWidget {
                 Text(
                   S.of(context).newscast,
                   style: Theme.of(context).primaryTextTheme.headline4?.merge(
-                    TextStyle(
-                      color: Theme.of(context).hoverColor,
-                    ),
-                  ),
+                        TextStyle(
+                          color: Theme.of(context).hoverColor,
+                        ),
+                      ),
                 ),
               ],
             ),
@@ -105,22 +105,21 @@ class RadioOrderNewscastWidget extends StatelessWidget {
                 children: List<Widget>.generate(4, (int index) {
                   return Container(
                     padding:
-                    const EdgeInsets.symmetric(horizontal: 5, vertical: 0),
+                        const EdgeInsets.symmetric(horizontal: 5, vertical: 0),
                     margin:
-                    const EdgeInsets.symmetric(horizontal: 0, vertical: 5),
+                        const EdgeInsets.symmetric(horizontal: 0, vertical: 5),
                     decoration: BoxDecoration(
-                      borderRadius:
-                      const BorderRadius.all(Radius.circular(10.0)),
-                      border: Border.all(color: Theme.of(context).hoverColor),
-                      color: Colors.white
-                    ),
+                        borderRadius:
+                            const BorderRadius.all(Radius.circular(10.0)),
+                        border: Border.all(color: Theme.of(context).hoverColor),
+                        color: Colors.white),
                     child: Text(
                       DateFormat('hh:mm').format(DateTime.now()),
                       style: Theme.of(context).textTheme.subtitle1?.merge(
-                        const TextStyle(
-                          color: Colors.black,
-                        ),
-                      ),
+                            const TextStyle(
+                              color: Colors.black,
+                            ),
+                          ),
                     ),
                   );
                 }),
@@ -139,7 +138,7 @@ class RadioOrderNewscastWidget extends StatelessWidget {
             Expanded(
               child: Text(
                 'أرجو اعلامي بالترتيبات اللازمة للمقابلة مع العلم اني '
-                    'متاح في أيام العطل للتواصل',
+                'متاح في أيام العطل للتواصل',
                 style: Theme.of(context).textTheme.headline4,
               ),
             ),

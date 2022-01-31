@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 
-import '../../../../../../generated/l10n.dart';
-import '../../../../../src.dart';
+import '../../../../../generated/l10n.dart';
+import '../../../../src.dart';
 
-class RoadOrderWidget extends StatelessWidget {
+class OutdoorCartWidget extends StatelessWidget {
   final int number;
   final double price;
 
-  const RoadOrderWidget({
+  const OutdoorCartWidget({
     Key? key,
     required this.number,
     required this.price,
@@ -23,7 +23,7 @@ class RoadOrderWidget extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.center,
         children: [
           Text(
-            S.of(context).road + ":",
+            S.of(context).outdoor + ":",
             style: Theme.of(context).textTheme.headline3,
           ),
           const SizedBox(width: 5),
@@ -56,11 +56,7 @@ class RoadOrderWidget extends StatelessWidget {
         ],
       ),
       children: const [
-        RadioOrderSinglePanelWidget(),
-        SizedBox(height: 10),
-        RadioOrderSingleCarWidget(),
-        SizedBox(height: 10),
-        RadioOrderGridWidget(),
+        OutdoorCartSinglePanelWidget(),
         SizedBox(height: 10),
       ],
     );

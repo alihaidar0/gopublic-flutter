@@ -1,16 +1,19 @@
 import 'package:flutter/material.dart';
 
-import '../../../../../generated/l10n.dart';
 import '../../src.dart';
 
 class DialogWidget extends StatelessWidget {
-  final VoidCallback? onPressedFirstButton;
-  final VoidCallback? onPressedSecondButton;
+  final String? title;
+  final String? subTitle;
+  final String textFirstButton;
+  final String textSecondButton;
 
   const DialogWidget({
     Key? key,
-    this.onPressedFirstButton,
-    this.onPressedSecondButton,
+    this.title,
+    this.subTitle,
+    required this.textFirstButton,
+    required this.textSecondButton,
   }) : super(key: key);
 
   @override
@@ -47,12 +50,12 @@ class DialogWidget extends StatelessWidget {
                   size: 120,
                 ),
                 Text(
-                  S.of(context).theRequestHasBeenSuccessfullyInstalled,
+                  title != null ? title.toString() : '',
                   style: Theme.of(context).primaryTextTheme.headline1,
                   textAlign: TextAlign.center,
                 ),
                 Text(
-                  'يرجى تسديد دفعة 50% خلال 24 ساعة ليتم حجز  كافة تفاصيل الحملة',
+                  subTitle != null ? subTitle.toString() : '',
                   style: Theme.of(context).textTheme.headline4,
                   textAlign: TextAlign.center,
                 ),
@@ -62,12 +65,16 @@ class DialogWidget extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.center,
                   children: [
                     SubmitButton(
-                      onPressed: (){Navigator.of(context).pop();},
-                      text: S.of(context).backToMain,
+                      onPressed: () {
+                        Navigator.of(context).pop('firstButton');
+                      },
+                      text: textFirstButton,
                     ),
                     SubmitButton(
-                      onPressed: (){Navigator.of(context).pop();},
-                      text: S.of(context).anotherRequest,
+                      onPressed: () {
+                        Navigator.of(context).pop('secondButton');
+                      },
+                      text: textSecondButton,
                     ),
                   ],
                 ),

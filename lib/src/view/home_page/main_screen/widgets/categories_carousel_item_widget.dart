@@ -15,7 +15,9 @@ class CategoriesCarouselItemWidget extends StatelessWidget {
     return InkWell(
       splashColor: Theme.of(context).colorScheme.secondary.withOpacity(0.08),
       highlightColor: Colors.transparent,
-      onTap: () {},
+      onTap: () {
+        onTap(category);
+      },
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.center,
         children: <Widget>[

@@ -24,7 +24,8 @@ class AppRouter {
   Route onGenerateRoute(RouteSettings settings) {
     final args = settings.arguments;
     switch (settings.name) {
-      case '/':
+      // case '/':
+      case '/splashScreen':
         return MaterialPageRoute(
           builder: (_) => BlocProvider.value(
             value: _splashScreenBloc,
@@ -66,7 +67,8 @@ class AppRouter {
             child: const ResetPasswordScreen(),
           ),
         );
-      case '/homePage':
+      // case '/homePage':
+      case '/':
         return MaterialPageRoute(
           builder: (_) => BlocProvider.value(
             value: _homePageBloc,
@@ -104,6 +106,18 @@ class AppRouter {
           builder: (_) => OrderDetailsScreen(
             orderNumber: args as int,
           ),
+        );
+      case '/offersScreen':
+        return MaterialPageRoute(
+          builder: (_) => const OffersScreen(),
+        );
+      case '/categoriesScreen':
+        return MaterialPageRoute(
+          builder: (_) => const CategoriesScreen(),
+        );
+      case '/outdoorWizardScreen':
+        return MaterialPageRoute(
+          builder: (_) => const OutdoorWizardScreen(),
         );
       default:
         return MaterialPageRoute(

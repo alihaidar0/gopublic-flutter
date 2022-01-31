@@ -36,7 +36,7 @@ class CartScreen extends StatelessWidget {
                   number: 3,
                   price: 9000,
                 ),
-                const RoadCartWidget(
+                const OutdoorCartWidget(
                   number: 3,
                   price: 9000,
                 ),
@@ -53,8 +53,17 @@ class CartScreen extends StatelessWidget {
                   child: SubmitButton(
                     onPressed: () {
                       showDialog(
-                          context: context,
-                          builder: (_) => const DialogWidget());
+                        context: context,
+                        builder: (_) => DialogWidget(
+                          title: S
+                              .of(context)
+                              .theRequestHasBeenSuccessfullyInstalled,
+                          subTitle:
+                              'يرجى تسديد دفعة 50% خلال 24 ساعة ليتم حجز  كافة تفاصيل الحملة',
+                          textFirstButton: S.of(context).backToMain,
+                          textSecondButton: S.of(context).anotherRequest,
+                        ),
+                      );
                     },
                     text: S.of(context).confirmation,
                   ),

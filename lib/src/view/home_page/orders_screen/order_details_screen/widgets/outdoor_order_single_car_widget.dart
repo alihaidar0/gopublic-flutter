@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import '../../../../../src.dart';
-import '../../../../../../generated/l10n.dart';
 
-class RadioOrderGridWidget extends StatelessWidget {
-  const RadioOrderGridWidget({Key? key}) : super(key: key);
+import '../../../../../../generated/l10n.dart';
+import '../../../../../src.dart';
+
+class OutdoorOrderSingleCarWidget extends StatelessWidget {
+  const OutdoorOrderSingleCarWidget({Key? key}) : super(key: key);
 
   @override
   Widget build(BuildContext context) {
@@ -21,12 +22,12 @@ class RadioOrderGridWidget extends StatelessWidget {
                   style: Theme.of(context).primaryTextTheme.headline4,
                 ),
                 Text(
-                  S.of(context).grid,
+                  S.of(context).singleCar,
                   style: Theme.of(context).primaryTextTheme.headline4?.merge(
-                    TextStyle(
-                      color: Theme.of(context).hoverColor,
-                    ),
-                  ),
+                        TextStyle(
+                          color: Theme.of(context).hoverColor,
+                        ),
+                      ),
                 ),
               ],
             ),
@@ -42,7 +43,7 @@ class RadioOrderGridWidget extends StatelessWidget {
               style: Theme.of(context).primaryTextTheme.headline4,
             ),
             Text(
-              'شبكة رقم 1',
+              'خط سير جرمانا',
               style: Theme.of(context).textTheme.headline4,
             ),
           ],
@@ -84,7 +85,7 @@ class RadioOrderGridWidget extends StatelessWidget {
               style: Theme.of(context).primaryTextTheme.headline4,
             ),
             Text(
-              'ريف دمشق',
+              'ريف دمشق- جرمانا',
               style: Theme.of(context).textTheme.headline4,
             ),
           ],
@@ -100,7 +101,7 @@ class RadioOrderGridWidget extends StatelessWidget {
             Expanded(
               child: Text(
                 ' أرجو اعلامي بالترتيبات اللازمة للمقابلة مع العلم اني'
-                    'متاح في أيام العطل للتواصل',
+                'متاح في أيام العطل للتواصل',
                 style: Theme.of(context).textTheme.headline4,
               ),
             ),

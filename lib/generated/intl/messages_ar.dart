@@ -21,6 +21,7 @@ class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'ar';
 
   final messages = _notInlinedMessages(_notInlinedMessages);
+
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
         "about": MessageLookupByLibrary.simpleMessage("حول"),
         "aboutTheApp": MessageLookupByLibrary.simpleMessage("حول التطبيق"),
@@ -31,6 +32,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "adType": MessageLookupByLibrary.simpleMessage("نوع الإعلان"),
         "additionalDetails":
             MessageLookupByLibrary.simpleMessage("تفاصيل إضافية"),
+        "ads": MessageLookupByLibrary.simpleMessage("الإعلانات"),
         "advertisingPlan":
             MessageLookupByLibrary.simpleMessage("الخطة الإعلانية"),
         "amountDetails": MessageLookupByLibrary.simpleMessage("تفاصيل المبلغ"),
@@ -40,13 +42,21 @@ class MessageLookup extends MessageLookupByLibrary {
         "billDetails": MessageLookupByLibrary.simpleMessage("تفاصيل الفاتورة"),
         "campaign": MessageLookupByLibrary.simpleMessage("الحملة"),
         "campaignDuration": MessageLookupByLibrary.simpleMessage("مدة الحملة"),
+        "campaignLocations":
+            MessageLookupByLibrary.simpleMessage("أماكن الحملة"),
+        "campaignStartDate":
+            MessageLookupByLibrary.simpleMessage("تاريخ بداية الحملة"),
+        "campaignType": MessageLookupByLibrary.simpleMessage("نوع الحملة"),
         "cart": MessageLookupByLibrary.simpleMessage("سلة المشتريات"),
+        "cartReview": MessageLookupByLibrary.simpleMessage("استعراض السلة"),
         "cash": MessageLookupByLibrary.simpleMessage("نقدي"),
-        "categories": MessageLookupByLibrary.simpleMessage("تصنيفات"),
+        "categories": MessageLookupByLibrary.simpleMessage("التصنيفات"),
         "changePassword":
             MessageLookupByLibrary.simpleMessage("تغيير كلمة المرور"),
         "chooseAPaymentMethod":
             MessageLookupByLibrary.simpleMessage("اختر طريقة الدفع"),
+        "chooseTheTypeOfAdvertisement":
+            MessageLookupByLibrary.simpleMessage("اختر نوع الإعلان"),
         "confirmIdentity": MessageLookupByLibrary.simpleMessage("تأكيد الهوية"),
         "confirmPassword":
             MessageLookupByLibrary.simpleMessage("تأكيد كلمة المرور"),
@@ -89,6 +99,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "externalTransfer": MessageLookupByLibrary.simpleMessage("نقل خارجي"),
         "facebook": MessageLookupByLibrary.simpleMessage("فيس بوك"),
         "facebookAd": MessageLookupByLibrary.simpleMessage("إعلان فيسبوك"),
+        "features": MessageLookupByLibrary.simpleMessage("الميزات"),
         "finalTotal": MessageLookupByLibrary.simpleMessage("المجموع النهائي"),
         "forgotPassword":
             MessageLookupByLibrary.simpleMessage("نسيت كلمة المرور"),
@@ -101,6 +112,9 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("999 999 993 963+"),
         "home": MessageLookupByLibrary.simpleMessage("Home"),
         "hosting": MessageLookupByLibrary.simpleMessage("استضافة"),
+        "indoorAds": MessageLookupByLibrary.simpleMessage("إعلانات داخلية"),
+        "innovativeDesigns":
+            MessageLookupByLibrary.simpleMessage("تصاميم مبتكرة"),
         "instagram": MessageLookupByLibrary.simpleMessage("انستغرام"),
         "interviewDate": MessageLookupByLibrary.simpleMessage("تاريخ المقابلة"),
         "interviewDuration":
@@ -133,6 +147,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "orderPrice": MessageLookupByLibrary.simpleMessage("سعر الطلب"),
         "orderStatus": MessageLookupByLibrary.simpleMessage("حالة الطلب"),
         "orders": MessageLookupByLibrary.simpleMessage("الطلبات"),
+        "outdoor": MessageLookupByLibrary.simpleMessage("طرقي"),
+        "outdoorAds": MessageLookupByLibrary.simpleMessage("إعلانات طرقية"),
         "pageName": MessageLookupByLibrary.simpleMessage("اسم الصفحة"),
         "panel": MessageLookupByLibrary.simpleMessage("لوحة"),
         "paragraphName": MessageLookupByLibrary.simpleMessage("اسم الفقرة"),
@@ -152,15 +168,19 @@ class MessageLookup extends MessageLookupByLibrary {
         "publicationDuration":
             MessageLookupByLibrary.simpleMessage("مدة النشر"),
         "radio": MessageLookupByLibrary.simpleMessage("راديو"),
+        "radioAds": MessageLookupByLibrary.simpleMessage("إعلانات راديو"),
         "radioName": MessageLookupByLibrary.simpleMessage("اسم الإذاعة"),
         "recordingType": MessageLookupByLibrary.simpleMessage("نوع التسجيل"),
         "register": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
         "registerANewAccount":
             MessageLookupByLibrary.simpleMessage("إنشاء حساب جديد"),
+        "requestTheOfferNow":
+            MessageLookupByLibrary.simpleMessage("اطلب العرض الآن"),
         "resend": MessageLookupByLibrary.simpleMessage("أرسل مرة أخرى"),
-        "road": MessageLookupByLibrary.simpleMessage("طرقي"),
         "save": MessageLookupByLibrary.simpleMessage("حفظ"),
         "segment": MessageLookupByLibrary.simpleMessage("الشريحة"),
+        "selectTheTypeOfOutdoorAdvertising":
+            MessageLookupByLibrary.simpleMessage("حدد نوع الإعلان الطرقي"),
         "serviceDate": MessageLookupByLibrary.simpleMessage("تاريخ الخدمة"),
         "servicePrice": MessageLookupByLibrary.simpleMessage("سعر الخدمة"),
         "servicePriceBeforeDiscount":
@@ -170,12 +190,15 @@ class MessageLookup extends MessageLookupByLibrary {
         "singleCar": MessageLookupByLibrary.simpleMessage("إفرادي - سيارة"),
         "singlePanel": MessageLookupByLibrary.simpleMessage("إفرادي - لوحة"),
         "sms": MessageLookupByLibrary.simpleMessage("رسائل نصية قصيرة"),
+        "socialMedia": MessageLookupByLibrary.simpleMessage("سوشال ميديا"),
         "sponsorDate": MessageLookupByLibrary.simpleMessage("تاريخ الرعاية"),
         "sponsorDuration": MessageLookupByLibrary.simpleMessage("مدة الرعاية"),
         "sponsoringAParagraph":
             MessageLookupByLibrary.simpleMessage("رعاية فقرة"),
         "startDate": MessageLookupByLibrary.simpleMessage("تاريخ البداية"),
         "submit": MessageLookupByLibrary.simpleMessage("إرسال"),
+        "successfullyAddedToCart": MessageLookupByLibrary.simpleMessage(
+            "تمت الإضافة إلى سلة الطلبات بنجاح"),
         "tapAgainToLeave":
             MessageLookupByLibrary.simpleMessage("أنقر مرة أخرى للمغادرة"),
         "termsAndConditions":
@@ -190,12 +213,16 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("المجموع قبل الضريبة"),
         "totalServices": MessageLookupByLibrary.simpleMessage("مجموع الخدمات"),
         "transferDuration": MessageLookupByLibrary.simpleMessage("مدة النقل"),
+        "tvAds": MessageLookupByLibrary.simpleMessage("إعلانات تلفزيونية"),
         "typeOfService": MessageLookupByLibrary.simpleMessage("نوع الخدمة"),
         "typesOfServices":
             MessageLookupByLibrary.simpleMessage("أنواع الخدمات"),
         "usagePolicy": MessageLookupByLibrary.simpleMessage("سياسة الاستخدام"),
         "verificationCode": MessageLookupByLibrary.simpleMessage("رمز التحقق"),
         "webSiteName": MessageLookupByLibrary.simpleMessage("اسم الموقع"),
+        "youCanChooseASinglePanelOrAGridOfPredefinedPanels":
+            MessageLookupByLibrary.simpleMessage(
+                "يمكنك اختيار لوحة طرقية واحدة أو شبكة من اللوحات الطرقية المعرفة مسبقا"),
         "youHaveInCart": MessageLookupByLibrary.simpleMessage("لديك في السلة")
       };
 }

@@ -1,6 +1,7 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+
 import 'intl/messages_all.dart';
 
 // **************************************************************************
@@ -120,6 +121,16 @@ class S {
     );
   }
 
+  /// `Ads`
+  String get ads {
+    return Intl.message(
+      'Ads',
+      name: 'ads',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Advertising plan`
   String get advertisingPlan {
     return Intl.message(
@@ -200,11 +211,51 @@ class S {
     );
   }
 
+  /// `Campaign locations`
+  String get campaignLocations {
+    return Intl.message(
+      'Campaign locations',
+      name: 'campaignLocations',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Campaign start date`
+  String get campaignStartDate {
+    return Intl.message(
+      'Campaign start date',
+      name: 'campaignStartDate',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Campaign type`
+  String get campaignType {
+    return Intl.message(
+      'Campaign type',
+      name: 'campaignType',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Cart`
   String get cart {
     return Intl.message(
       'Cart',
       name: 'cart',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Cart review`
+  String get cartReview {
+    return Intl.message(
+      'Cart review',
+      name: 'cartReview',
       desc: '',
       args: [],
     );
@@ -245,6 +296,16 @@ class S {
     return Intl.message(
       'Choose a payment method',
       name: 'chooseAPaymentMethod',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Choose the type of advertisement`
+  String get chooseTheTypeOfAdvertisement {
+    return Intl.message(
+      'Choose the type of advertisement',
+      name: 'chooseTheTypeOfAdvertisement',
       desc: '',
       args: [],
     );
@@ -520,6 +581,16 @@ class S {
     );
   }
 
+  /// `Features`
+  String get features {
+    return Intl.message(
+      'Features',
+      name: 'features',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Final total`
   String get finalTotal {
     return Intl.message(
@@ -605,6 +676,26 @@ class S {
     return Intl.message(
       'Hosting',
       name: 'hosting',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Indoor Ads`
+  String get indoorAds {
+    return Intl.message(
+      'Indoor Ads',
+      name: 'indoorAds',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Innovative designs`
+  String get innovativeDesigns {
+    return Intl.message(
+      'Innovative designs',
+      name: 'innovativeDesigns',
       desc: '',
       args: [],
     );
@@ -910,6 +1001,26 @@ class S {
     );
   }
 
+  /// `Outdoor`
+  String get outdoor {
+    return Intl.message(
+      'Outdoor',
+      name: 'outdoor',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Outdoor Ads`
+  String get outdoorAds {
+    return Intl.message(
+      'Outdoor Ads',
+      name: 'outdoorAds',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Page name`
   String get pageName {
     return Intl.message(
@@ -1060,6 +1171,16 @@ class S {
     );
   }
 
+  /// `Radio Ads`
+  String get radioAds {
+    return Intl.message(
+      'Radio Ads',
+      name: 'radioAds',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Radio name`
   String get radioName {
     return Intl.message(
@@ -1100,21 +1221,21 @@ class S {
     );
   }
 
-  /// `ٌResend`
-  String get resend {
+  /// `Request the offer now`
+  String get requestTheOfferNow {
     return Intl.message(
-      'ٌResend',
-      name: 'resend',
+      'Request the offer now',
+      name: 'requestTheOfferNow',
       desc: '',
       args: [],
     );
   }
 
-  /// `Road`
-  String get road {
+  /// `ٌResend`
+  String get resend {
     return Intl.message(
-      'Road',
-      name: 'road',
+      'ٌResend',
+      name: 'resend',
       desc: '',
       args: [],
     );
@@ -1135,6 +1256,16 @@ class S {
     return Intl.message(
       'Segment',
       name: 'segment',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Select the type of outdoor advertising`
+  String get selectTheTypeOfOutdoorAdvertising {
+    return Intl.message(
+      'Select the type of outdoor advertising',
+      name: 'selectTheTypeOfOutdoorAdvertising',
       desc: '',
       args: [],
     );
@@ -1220,6 +1351,16 @@ class S {
     );
   }
 
+  /// `Social media`
+  String get socialMedia {
+    return Intl.message(
+      'Social media',
+      name: 'socialMedia',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Sponsor date`
   String get sponsorDate {
     return Intl.message(
@@ -1265,6 +1406,16 @@ class S {
     return Intl.message(
       'Submit',
       name: 'submit',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Successfully added to cart`
+  String get successfullyAddedToCart {
+    return Intl.message(
+      'Successfully added to cart',
+      name: 'successfullyAddedToCart',
       desc: '',
       args: [],
     );
@@ -1360,6 +1511,16 @@ class S {
     );
   }
 
+  /// `TV Ads`
+  String get tvAds {
+    return Intl.message(
+      'TV Ads',
+      name: 'tvAds',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Type of service`
   String get typeOfService {
     return Intl.message(
@@ -1410,6 +1571,16 @@ class S {
     );
   }
 
+  /// `You can choose a single panel or a grid of predefined panels`
+  String get youCanChooseASinglePanelOrAGridOfPredefinedPanels {
+    return Intl.message(
+      'You can choose a single panel or a grid of predefined panels',
+      name: 'youCanChooseASinglePanelOrAGridOfPredefinedPanels',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `You have in cart`
   String get youHaveInCart {
     return Intl.message(
@@ -1433,8 +1604,10 @@ class AppLocalizationDelegate extends LocalizationsDelegate<S> {
 
   @override
   bool isSupported(Locale locale) => _isSupported(locale);
+
   @override
   Future<S> load(Locale locale) => S.load(locale);
+
   @override
   bool shouldReload(AppLocalizationDelegate old) => false;
 

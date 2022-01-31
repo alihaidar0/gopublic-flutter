@@ -6,9 +6,11 @@ class CategoriesCarouselWidget extends StatelessWidget {
   final List<String> categories;
   final Function(String) onPressed;
 
-  const CategoriesCarouselWidget(
-      {Key? key, required this.categories, required this.onPressed})
-      : super(key: key);
+  const CategoriesCarouselWidget({
+    Key? key,
+    required this.categories,
+    required this.onPressed,
+  }) : super(key: key);
 
   @override
   Widget build(BuildContext context) {

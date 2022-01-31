@@ -141,7 +141,8 @@ class OrderWidget extends StatelessWidget {
                 children: [
                   SubmitButton(
                     onPressed: () {
-                      Navigator.of(context).pushNamed('/orderDetailsScreen',arguments: orderNumber);
+                      Navigator.of(context).pushNamed('/orderDetailsScreen',
+                          arguments: orderNumber);
                     },
                     text: S.of(context).show,
                     style: const TextStyle(

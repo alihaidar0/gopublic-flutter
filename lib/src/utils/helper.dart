@@ -14,8 +14,12 @@ class Helper {
     context = _context;
   }
 
-  static Widget getPrice(double myPrice, BuildContext context,
-      {String zeroPlaceholder = '-', TextStyle? style, }) {
+  static Widget getPrice(
+    double myPrice,
+    BuildContext context, {
+    String zeroPlaceholder = '-',
+    TextStyle? style,
+  }) {
     try {
       if (myPrice == 0) {
         return Text(
@@ -33,17 +37,19 @@ class Helper {
         maxLines: 1,
         text: TextSpan(
           text: myPrice.toStringAsFixed(2),
-          style: style ?? Theme.of(context).textTheme.headline5?.merge(
-                TextStyle(
-                  color: Theme.of(context).hoverColor,
-                ),
-              ),
+          style: style ??
+              Theme.of(context).textTheme.headline5?.merge(
+                    TextStyle(
+                      color: Theme.of(context).hoverColor,
+                    ),
+                  ),
           children: <TextSpan>[
             TextSpan(
               text: ' ل.س ',
-              style: style ?? Theme.of(context).textTheme.headline5?.merge(
-                    TextStyle(color: Theme.of(context).hoverColor),
-                  ),
+              style: style ??
+                  Theme.of(context).textTheme.headline5?.merge(
+                        TextStyle(color: Theme.of(context).hoverColor),
+                      ),
             ),
           ],
         ),

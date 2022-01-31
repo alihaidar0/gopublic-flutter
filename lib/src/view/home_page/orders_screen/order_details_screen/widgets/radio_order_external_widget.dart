@@ -24,10 +24,10 @@ class RadioOrderExternalWidget extends StatelessWidget {
                 Text(
                   S.of(context).externalTransfer,
                   style: Theme.of(context).primaryTextTheme.headline4?.merge(
-                    TextStyle(
-                      color: Theme.of(context).hoverColor,
-                    ),
-                  ),
+                        TextStyle(
+                          color: Theme.of(context).hoverColor,
+                        ),
+                      ),
                 ),
               ],
             ),
@@ -101,7 +101,7 @@ class RadioOrderExternalWidget extends StatelessWidget {
             Expanded(
               child: Text(
                 'أرجو اعلامي بالترتيبات اللازمة للمقابلة مع العلم اني '
-                    'متاح في أيام العطل للتواصل',
+                'متاح في أيام العطل للتواصل',
                 style: Theme.of(context).textTheme.headline4,
               ),
             ),

@@ -58,7 +58,9 @@ class OffersCarouselItemWidget extends StatelessWidget {
                         ),
                       ),
                       InkWell(
-                        onTap: () {},
+                        onTap: () {
+                          onTap(category);
+                        },
                         child: Text(
                           S.of(context).details,
                           style: Theme.of(context)

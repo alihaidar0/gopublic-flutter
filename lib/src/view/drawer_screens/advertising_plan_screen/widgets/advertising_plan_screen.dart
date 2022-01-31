@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:table_calendar/table_calendar.dart';
+
 import '../../../../../generated/l10n.dart';
 import '../../../../utils/utils.dart';
-import 'package:table_calendar/table_calendar.dart';
 
 class AdvertisingPlanScreen extends StatelessWidget {
   const AdvertisingPlanScreen({Key? key}) : super(key: key);
@@ -55,8 +56,10 @@ class AdvertisingPlanScreen extends StatelessWidget {
             child: Column(
               children: [
                 TableCalendar<int>(
-                  firstDay: DateTime(DateTime.now().year, DateTime.now().month - 3, DateTime.now().day),
-                  lastDay: DateTime(DateTime.now().year, DateTime.now().month + 3, DateTime.now().day),
+                  firstDay: DateTime(DateTime.now().year,
+                      DateTime.now().month - 3, DateTime.now().day),
+                  lastDay: DateTime(DateTime.now().year,
+                      DateTime.now().month + 3, DateTime.now().day),
                   focusedDay: DateTime.now(),
                   // selectedDayPredicate: (day) => isSameDay(_selectedDay, day),
                   // rangeStartDay: _rangeStart,
@@ -66,8 +69,8 @@ class AdvertisingPlanScreen extends StatelessWidget {
                   // eventLoader: _getEventsForDay,
                   // startingDayOfWeek: StartingDayOfWeek.monday,
                   // calendarStyle: const CalendarStyle(
-                    // Use `CalendarStyle` to customize the UI
-                    // outsideDaysVisible: false,
+                  // Use `CalendarStyle` to customize the UI
+                  // outsideDaysVisible: false,
                   // ),
                   // onDaySelected: (){},
                   // onRangeSelected: _onRangeSelected,

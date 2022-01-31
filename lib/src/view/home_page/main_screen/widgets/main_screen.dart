@@ -59,7 +59,9 @@ class MainScreen extends StatelessWidget {
                 ),
                 CategoriesCarouselWidget(
                   categories: categories,
-                  onPressed: (String category) {},
+                  onPressed: (String category) {
+                    Navigator.of(context).pushNamed('/categoriesScreen');
+                  },
                 ),
                 ListTile(
                   dense: true,
@@ -71,7 +73,9 @@ class MainScreen extends StatelessWidget {
                 ),
                 OffersCarouselWidget(
                   offers: offers,
-                  onPressed: (String offer) {},
+                  onPressed: (String offer) {
+                    Navigator.of(context).pushNamed('/offersScreen');
+                  },
                 )
               ],
             ),

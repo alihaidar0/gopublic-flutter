@@ -18,7 +18,11 @@ class OrderDetailsScreen extends StatelessWidget {
       child: Scaffold(
         appBar: AppBar(
           title: Text(
-            S.of(context).order + ' ' + S.of(context).num + ' ' + '$orderNumber',
+            S.of(context).order +
+                ' ' +
+                S.of(context).num +
+                ' ' +
+                '$orderNumber',
           ),
           leading: IconButton(
             icon: Image.asset(
@@ -71,7 +75,7 @@ class OrderDetailsScreen extends StatelessWidget {
                   number: 3,
                   price: 9000,
                 ),
-                const RoadOrderWidget(
+                const OutdoorOrderWidget(
                   number: 3,
                   price: 9000,
                 ),

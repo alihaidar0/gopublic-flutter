@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import '../../../../../src.dart';
+
 import '../../../../../../generated/l10n.dart';
+import '../../../../../src.dart';
 
 class EMarketingOrderWebWidget extends StatelessWidget {
   const EMarketingOrderWebWidget({Key? key}) : super(key: key);
@@ -23,10 +24,10 @@ class EMarketingOrderWebWidget extends StatelessWidget {
                 Text(
                   S.of(context).webSiteName,
                   style: Theme.of(context).primaryTextTheme.headline4?.merge(
-                    TextStyle(
-                      color: Theme.of(context).hoverColor,
-                    ),
-                  ),
+                        TextStyle(
+                          color: Theme.of(context).hoverColor,
+                        ),
+                      ),
                 ),
               ],
             ),
@@ -62,22 +63,21 @@ class EMarketingOrderWebWidget extends StatelessWidget {
                 children: List<Widget>.generate(4, (int index) {
                   return Container(
                     padding:
-                    const EdgeInsets.symmetric(horizontal: 5, vertical: 0),
+                        const EdgeInsets.symmetric(horizontal: 5, vertical: 0),
                     margin:
-                    const EdgeInsets.symmetric(horizontal: 0, vertical: 5),
+                        const EdgeInsets.symmetric(horizontal: 0, vertical: 5),
                     decoration: BoxDecoration(
                         borderRadius:
-                        const BorderRadius.all(Radius.circular(10.0)),
+                            const BorderRadius.all(Radius.circular(10.0)),
                         border: Border.all(color: Theme.of(context).hoverColor),
-                        color: Colors.white
-                    ),
+                        color: Colors.white),
                     child: Text(
                       'A',
                       style: Theme.of(context).textTheme.subtitle1?.merge(
-                        const TextStyle(
-                          color: Colors.black,
-                        ),
-                      ),
+                            const TextStyle(
+                              color: Colors.black,
+                            ),
+                          ),
                     ),
                   );
                 }),
@@ -124,7 +124,7 @@ class EMarketingOrderWebWidget extends StatelessWidget {
             Expanded(
               child: Text(
                 ' أرجو اعلامي بالترتيبات اللازمة للمقابلة مع العلم اني'
-                    'متاح في أيام العطل للتواصل',
+                'متاح في أيام العطل للتواصل',
                 style: Theme.of(context).textTheme.headline4,
               ),
             ),

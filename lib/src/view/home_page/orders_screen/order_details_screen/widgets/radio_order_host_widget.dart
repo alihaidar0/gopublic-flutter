@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import '../../../../../src.dart';
+
 import '../../../../../../generated/l10n.dart';
+import '../../../../../src.dart';
 
 class RadioOrderHostWidget extends StatelessWidget {
   const RadioOrderHostWidget({Key? key}) : super(key: key);
@@ -23,10 +24,10 @@ class RadioOrderHostWidget extends StatelessWidget {
                 Text(
                   S.of(context).hosting,
                   style: Theme.of(context).primaryTextTheme.headline4?.merge(
-                    TextStyle(
-                      color: Theme.of(context).hoverColor,
-                    ),
-                  ),
+                        TextStyle(
+                          color: Theme.of(context).hoverColor,
+                        ),
+                      ),
                 ),
               ],
             ),
@@ -100,7 +101,7 @@ class RadioOrderHostWidget extends StatelessWidget {
             Expanded(
               child: Text(
                 ' أرجو اعلامي بالترتيبات اللازمة للمقابلة مع العلم اني '
-                    'متاح في أيام العطل للتواصل',
+                'متاح في أيام العطل للتواصل',
                 style: Theme.of(context).textTheme.headline4,
               ),
             ),
