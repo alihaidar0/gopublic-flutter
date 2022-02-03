@@ -21,7 +21,6 @@ class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'en';
 
   final messages = _notInlinedMessages(_notInlinedMessages);
-
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
         "about": MessageLookupByLibrary.simpleMessage("About"),
         "aboutTheApp": MessageLookupByLibrary.simpleMessage("About the app"),
@@ -59,6 +58,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("Choose a payment method"),
         "chooseTheTypeOfAdvertisement": MessageLookupByLibrary.simpleMessage(
             "Choose the type of advertisement"),
+        "confirm": MessageLookupByLibrary.simpleMessage("Confirm"),
         "confirmIdentity":
             MessageLookupByLibrary.simpleMessage("confirm identity"),
         "confirmPassword":
@@ -185,6 +185,9 @@ class MessageLookup extends MessageLookupByLibrary {
         "resend": MessageLookupByLibrary.simpleMessage("ٌResend"),
         "save": MessageLookupByLibrary.simpleMessage("Save"),
         "segment": MessageLookupByLibrary.simpleMessage("Segment"),
+        "selectTheStartDateOfTheAdvertisingCampaign":
+            MessageLookupByLibrary.simpleMessage(
+                "Select the start date of the advertising campaign"),
         "selectTheTypeOfOutdoorAdvertising":
             MessageLookupByLibrary.simpleMessage(
                 "Select the type of outdoor advertising"),

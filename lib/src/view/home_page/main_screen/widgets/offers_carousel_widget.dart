@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../main_screen.dart';
-
+import 'offers_carousel_item_widget.dart';
 class OffersCarouselWidget extends StatelessWidget {
   final List<String> offers;
   final Function(String) onPressed;

@@ -1,8 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../generated/l10n.dart';
-import '../home_page.dart';
+import '../bloc/home_page_bloc.dart';
+import '../cart_screen/widgets/cart_screen.dart';
+import '../main_screen/widgets/main_screen.dart';
+import '../my_profile_screen/widgets/my_profile_screen.dart';
+import '../orders_screen/widgets/orders_screen.dart';
+import 'drawer_widget.dart';
 
 class HomePage extends StatelessWidget {
   HomePage({Key? key}) : super(key: key);
@@ -20,9 +26,9 @@ class HomePage extends StatelessWidget {
             drawer: const DrawerWidget(),
             appBar: AppBar(
               title: homePageState is HomePageMain
-                  ? Image.asset(
-                      'assets/img/logo.png',
-                      height: 50,
+                  ? SvgPicture.asset(
+                      'assets/img/logo.svg',
+                      height: 40,
                     )
                   : homePageState is HomePageMyCart
                       ? Text(S.of(context).cart)
@@ -32,14 +38,17 @@ class HomePage extends StatelessWidget {
                               ? Text(S.of(context).orders)
                               : Container(),
               leading: IconButton(
-                icon: const Icon(Icons.menu, size: 25),
+                icon: const Icon(Icons.menu, size: 23),
                 onPressed: () {
                   homePageScaffoldKey.currentState?.openDrawer();
                 },
               ),
               actions: [
                 IconButton(
-                  icon: const Icon(Icons.notifications, size: 25),
+                  icon: SvgPicture.asset(
+                    'assets/img/notifications.svg',
+                    height: 20,
+                  ),
                   onPressed: () {
                     Navigator.of(context).pushNamed('/notificationsScreen');
                   },
@@ -52,10 +61,8 @@ class HomePage extends StatelessWidget {
                 FloatingActionButtonLocation.centerDocked,
             floatingActionButton: Visibility(
               visible: MediaQuery.of(context).viewInsets.bottom == 0.0,
-              child: Image.asset(
-                'assets/img/navigation-bar/middle.png',
-                height: 70,
-                width: 70,
+              child: SvgPicture.asset(
+                'assets/icons/navigation-bar/middle.svg',
               ),
             ),
             bottomNavigationBar: BottomNavigationBar(
@@ -83,50 +90,110 @@ class HomePage extends StatelessWidget {
               items: <BottomNavigationBarItem>[
                 BottomNavigationBarItem(
                   icon: homePageState is HomePageMain
-                      ? Image.asset(
-                          'assets/img/navigation-bar/home-selected.png',
-                          height: 40,
+                      ? Container(
+                          padding: const EdgeInsets.only(bottom: 10),
+                          decoration: const BoxDecoration(
+                            boxShadow: [
+                              BoxShadow(
+                                color: Colors.white,
+                                spreadRadius: -8.0,
+                                blurRadius: 10.0,
+                              ),
+                            ],
+                          ),
+                          child: SvgPicture.asset(
+                            'assets/icons/navigation-bar/home.svg',
+                            height: 23,
+                          ),
                         )
-                      : Image.asset(
-                          'assets/img/navigation-bar/home-unselected.png',
-                          height: 40,
+                      : Container(
+                          padding: const EdgeInsets.only(bottom: 10),
+                          child: SvgPicture.asset(
+                            'assets/icons/navigation-bar/home.svg',
+                            height: 23,
+                          ),
                         ),
                   label: S.of(context).main,
                 ),
                 BottomNavigationBarItem(
                   icon: homePageState is HomePageMyCart
-                      ? Image.asset(
-                          'assets/img/navigation-bar/my-cart-selected.png',
-                          height: 40,
+                      ? Container(
+                          padding: const EdgeInsets.only(bottom: 10),
+                          decoration: const BoxDecoration(
+                            boxShadow: [
+                              BoxShadow(
+                                color: Colors.white,
+                                spreadRadius: -8.0,
+                                blurRadius: 10.0,
+                              ),
+                            ],
+                          ),
+                          child: SvgPicture.asset(
+                            'assets/icons/navigation-bar/my-cart.svg',
+                            height: 23,
+                          ),
                         )
-                      : Image.asset(
-                          'assets/img/navigation-bar/my-cart-unselected.png',
-                          height: 40,
+                      : Container(
+                          padding: const EdgeInsets.only(bottom: 10),
+                          child: SvgPicture.asset(
+                            'assets/icons/navigation-bar/my-cart.svg',
+                            height: 23,
+                          ),
                         ),
                   label: S.of(context).cart,
                 ),
                 BottomNavigationBarItem(icon: Container(), label: ''),
                 BottomNavigationBarItem(
                   icon: homePageState is HomePageMyProfile
-                      ? Image.asset(
-                          'assets/img/navigation-bar/my-profile-selected.png',
-                          height: 40,
+                      ? Container(
+                          padding: const EdgeInsets.only(bottom: 10),
+                          decoration: const BoxDecoration(
+                            boxShadow: [
+                              BoxShadow(
+                                color: Colors.white,
+                                spreadRadius: -8.0,
+                                blurRadius: 10.0,
+                              ),
+                            ],
+                          ),
+                          child: SvgPicture.asset(
+                            'assets/icons/navigation-bar/my-profile.svg',
+                            height: 23,
+                          ),
                         )
-                      : Image.asset(
-                          'assets/img/navigation-bar/my-profile-unselected.png',
-                          height: 40,
+                      : Container(
+                          padding: const EdgeInsets.only(bottom: 10),
+                          child: SvgPicture.asset(
+                            'assets/icons/navigation-bar/my-profile.svg',
+                            height: 23,
+                          ),
                         ),
                   label: S.of(context).myProfile,
                 ),
                 BottomNavigationBarItem(
                   icon: homePageState is HomePageOrders
-                      ? Image.asset(
-                          'assets/img/navigation-bar/orders-selected.png',
-                          height: 40,
+                      ? Container(
+                          padding: const EdgeInsets.only(bottom: 10),
+                          decoration: const BoxDecoration(
+                            boxShadow: [
+                              BoxShadow(
+                                color: Colors.white,
+                                spreadRadius: -8.0,
+                                blurRadius: 10.0,
+                              ),
+                            ],
+                          ),
+                          child: SvgPicture.asset(
+                            'assets/icons/navigation-bar/orders.svg',
+                            height: 23,
+                          ),
                         )
-                      : Image.asset(
-                          'assets/img/navigation-bar/orders-unselected.png',
-                          height: 40,
+                      : Container(
+                          padding: const EdgeInsets.only(bottom: 10),
+                          child: SvgPicture.asset(
+                            'assets/icons/navigation-bar/orders.svg',
+                            height: 23,
+                          ),
                         ),
                   label: S.of(context).orders,
                 ),

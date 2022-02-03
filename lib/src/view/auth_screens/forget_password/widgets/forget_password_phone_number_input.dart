@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../view.dart';
+import '../bloc/forget_password_bloc.dart';
 
 class ForgetPasswordPhoneNumberInput extends StatelessWidget {
   const ForgetPasswordPhoneNumberInput({Key? key}) : super(key: key);
@@ -12,7 +12,7 @@ class ForgetPasswordPhoneNumberInput extends StatelessWidget {
     return BlocBuilder<ForgetPasswordBloc, ForgetPasswordState>(
       builder: (context, state) {
         return TextFormField(
-          style: inputTheme,
+          style: Theme.of(context).textTheme.headline4,
           keyboardType: TextInputType.phone,
           textDirection: TextDirection.ltr,
           decoration: InputDecoration(

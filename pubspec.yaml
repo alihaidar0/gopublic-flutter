@@ -28,6 +28,7 @@ dependencies:
   carousel_slider: ^4.0.0
   flutter_switch: ^0.3.2
   table_calendar: ^3.0.3
+  flutter_svg: ^1.0.3
 
 dev_dependencies:
   flutter_test:
@@ -45,8 +46,11 @@ flutter:
   assets:
     - assets/cfg/
     - assets/icons/
+    - assets/icons/categories/
+    - assets/icons/drawer-icon/
+    - assets/icons/navigation-bar/
+    - assets/icons/stepper/
     - assets/img/
-    - assets/img/navigation-bar/
     - assets/img/main-screen/
 
   fonts:

@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../src.dart';
+import '../../../../utils/device_config.dart';
+import '../../../../utils/helper.dart';
 
 class CartAmountDetailsWidget extends StatelessWidget {
   final double totalServices;

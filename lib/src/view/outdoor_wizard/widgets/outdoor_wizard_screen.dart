@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../generated/l10n.dart';
-import '../../../src.dart';
+import '../../../utils/device_config.dart';
+import '../../widgets/stepper_widget.dart';
+import '../../widgets/submit_button.dart';
 
 class OutdoorWizardScreen extends StatelessWidget {
   const OutdoorWizardScreen({Key? key}) : super(key: key);
@@ -11,14 +14,19 @@ class OutdoorWizardScreen extends StatelessWidget {
     final deviceData = DeviceData.init(context);
     return SafeArea(
       child: Scaffold(
+        backgroundColor: Theme.of(context).colorScheme.background,
         appBar: AppBar(
-          title: Text(S.of(context).outdoorAds),
+          backgroundColor: Theme.of(context).colorScheme.onBackground,
+          title: Text(
+            S.of(context).outdoorAds,
+            style: Theme.of(context).primaryTextTheme.headline1,
+          ),
           leading: IconButton(
-            icon: Image.asset(
-              'assets/icons/home.png',
-              color: Colors.white,
-              height: 30,
-              width: 30,
+            icon: SvgPicture.asset(
+              'assets/icons/home.svg',
+              color: Theme.of(context).colorScheme.onPrimary,
+              height: 25,
+              width: 25,
             ),
             onPressed: () {
               Navigator.of(context).pushNamed('/homePage');
@@ -26,17 +34,24 @@ class OutdoorWizardScreen extends StatelessWidget {
           ),
           actions: [
             IconButton(
-              icon: const Icon(Icons.arrow_forward_ios, size: 20),
+              icon: Icon(
+                Icons.arrow_forward_ios,
+                size: 20,
+                color: Theme.of(context).colorScheme.onPrimary,
+              ),
               onPressed: () {
                 Navigator.of(context).pop();
               },
             ),
           ],
-          bottom: const PreferredSize(
+          bottom: PreferredSize(
             preferredSize: Size.zero,
             child: Padding(
-              padding: EdgeInsets.symmetric(horizontal: 20),
-              child: Divider(height: 1, color: Colors.white),
+              padding: const EdgeInsets.symmetric(horizontal: 20),
+              child: Divider(
+                height: 1,
+                color: Theme.of(context).colorScheme.onPrimary,
+              ),
             ),
           ),
         ),
@@ -68,13 +83,14 @@ class OutdoorWizardScreen extends StatelessWidget {
                   ],
                   width: deviceData.screenWidth - 40,
                 ),
+                const SizedBox(height: 40),
                 Center(
                   child: Text(
                     S.of(context).selectTheTypeOfOutdoorAdvertising,
                     style: Theme.of(context).primaryTextTheme.headline1,
                   ),
                 ),
-                SizedBox(height: deviceData.screenHeight * 0.2),
+                const SizedBox(height: 150),
                 Center(
                   child: Text(
                     S
@@ -84,14 +100,24 @@ class OutdoorWizardScreen extends StatelessWidget {
                     textAlign: TextAlign.center,
                   ),
                 ),
-                SizedBox(height: deviceData.screenHeight * 0.3),
+                const SizedBox(height: 150),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   crossAxisAlignment: CrossAxisAlignment.center,
                   children: [
-                    SubmitButton(onPressed: () {}, text: S.of(context).panel),
+                    SubmitButton(
+                        onPressed: () {
+                          Navigator.of(context)
+                              .pushNamed('/godwCampaignDateScreen');
+                        },
+                        text: S.of(context).panel),
                     SizedBox(width: deviceData.screenWidth * 0.15),
-                    SubmitButton(onPressed: () {}, text: S.of(context).grid)
+                    SubmitButton(
+                        onPressed: () {
+                          Navigator.of(context)
+                              .pushNamed('/podwCampaignDateScreen');
+                        },
+                        text: S.of(context).grid)
                   ],
                 )
               ],

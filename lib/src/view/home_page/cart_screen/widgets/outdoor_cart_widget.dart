@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../src.dart';
+import '../../../../utils/helper.dart';
+import 'outdoor_cart_single_panel_widget.dart';
 
 class OutdoorCartWidget extends StatelessWidget {
   final int number;

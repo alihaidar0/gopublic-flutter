@@ -1,7 +1,7 @@
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
 
-import '../../../../utils/utils.dart';
+import '../../../../utils/device_config.dart';
 
 class HomeBannerSliderWidget extends StatelessWidget {
   final List<String> slides;

@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../main_screen.dart';
-
+import 'categories_carousel_item_widget.dart';
 class CategoriesCarouselWidget extends StatelessWidget {
   final List<String> categories;
   final Function(String) onPressed;

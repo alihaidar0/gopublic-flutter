@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 class CategoryWidget extends StatelessWidget {
   final String category;
@@ -17,41 +18,44 @@ class CategoryWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return InkWell(
-      splashColor: Theme.of(context).colorScheme.secondary.withOpacity(0.08),
+      splashColor: Theme.of(context).colorScheme.secondary,
       highlightColor: Colors.transparent,
       onTap: () {
         onTap();
       },
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.center,
-        children: <Widget>[
-          Container(
-            width: width,
-            height: width,
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.all(Radius.circular(width / 2)),
-              border: Border.all(color: Theme.of(context).hoverColor),
-              color: Theme.of(context).canvasColor,
-            ),
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(width / 2),
-              child: Center(
-                child: Image.asset(
-                  image,
-                  fit: BoxFit.contain,
+      child: SizedBox(
+        width: width,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.center,
+          children: <Widget>[
+            Container(
+              width: width,
+              height: width,
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.all(Radius.circular(width / 2)),
+                border: Border.all(
+                  color: Theme.of(context).colorScheme.secondary,
+                ),
+                color: Theme.of(context).colorScheme.onBackground,
+              ),
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(width / 2),
+                child: Center(
+                  child: SvgPicture.asset(
+                    image,
+                  ),
                 ),
               ),
             ),
-          ),
-          const SizedBox(height: 5),
-          Text(
-            category,
-            maxLines: 2,
-            overflow: TextOverflow.ellipsis,
-            textAlign: TextAlign.center,
-            style: Theme.of(context).textTheme.headline2,
-          ),
-        ],
+            Text(
+              category,
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
+              textAlign: TextAlign.center,
+              style: Theme.of(context).primaryTextTheme.headline1,
+            ),
+          ],
+        ),
       ),
     );
   }

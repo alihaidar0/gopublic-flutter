@@ -17,12 +17,12 @@ ThemeData lightTheme = ThemeData(
   ///  colorScheme, secondaryHeaderColor, textSelectionColor,backgroundColor
   ///  and buttonColor
   primarySwatch: const MaterialColor(
-    0xFFF5E0C3,
+    0xFFFBBB33,
     <int, Color>{
-      50: Color(0x1aF5E0C3),
-      100: Color(0xa1F5E0C3),
-      200: Color(0xaaF5E0C3),
-      300: Color(0xafF5E0C3),
+      50: Color(0xFFFFFFFF),
+      100: Color(0xFFFBBB33),
+      200: Color(0xFFEA9F00),
+      300: Color(0xFF022342),
       400: Color(0xffF5E0C3),
       500: Color(0xffEDD5B3),
       600: Color(0xffDEC29B),
@@ -45,11 +45,11 @@ ThemeData lightTheme = ThemeData(
 
   /// 6
   /// This is a lighter version of primaryColor.
-  primaryColorLight: const Color(0x1aF5E0C3),
+  primaryColorLight: const Color(0xFFFBBB33),
 
   /// 7
   /// This is a darker version of primaryColor.
-  primaryColorDark: const Color(0xff936F3E),
+  primaryColorDark: const Color(0xFFEA9F00),
 
   /// 8
   /// This sets the default fontFamily for any TextStyle.fontFamily that
@@ -204,7 +204,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 30.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
-      height: 1.4,
+      height: 1.0,
     ),
 
     /// Very, very large text.
@@ -213,7 +213,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 26.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
-      height: 1.4,
+      height: 1.0,
     ),
 
     /// Very large text.
@@ -222,7 +222,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 24.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
-      height: 1.3,
+      height: 1.0,
     ),
 
     /// Large text.
@@ -231,7 +231,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 20.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
-      height: 1.3,
+      height: 1.0,
     ),
 
     /// Used for large text in dialogs (e.g., the month and year
@@ -241,7 +241,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 18.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
-      height: 1.3,
+      height: 1.0,
     ),
 
     /// Used for the primary text in app bars and dialogs
@@ -251,7 +251,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 16.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
-      height: 1.3,
+      height: 1.0,
     ),
 
     /// Used for the primary text in lists
@@ -260,7 +260,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 14.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
-      height: 1.2,
+      height: 1.0,
     ),
 
     /// For medium emphasis text that's a little smaller than subtitle1.
@@ -269,7 +269,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 12.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
-      height: 1.2,
+      height: 1.0,
     ),
 
     /// Used for emphasizing text that would otherwise be bodyText2.
@@ -278,7 +278,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 15.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
-      height: 1.3,
+      height: 1.0,
     ),
 
     /// The default text style for Material.
@@ -287,7 +287,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 14.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
-      height: 1.2,
+      height: 1.0,
     ),
 
     /// Used for auxiliary text associated with images.
@@ -296,7 +296,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 10.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
-      height: 1.2,
+      height: 1.0,
     ),
 
     /// Used for text on ElevatedButton, TextButton and OutlinedButton.
@@ -305,7 +305,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 20.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
-      height: 1.4,
+      height: 1.0,
     ),
 
     /// The smallest style.
@@ -314,7 +314,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 17.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
-      height: 1.2,
+      height: 1.0,
     ),
   ),
 
@@ -327,7 +327,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 30.0,
       fontWeight: FontWeight.w700,
       color: Colors.white,
-      height: 1.4,
+      height: 1.0,
     ),
 
     /// Very, very large text.
@@ -336,7 +336,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 26.0,
       fontWeight: FontWeight.w700,
       color: Colors.white,
-      height: 1.4,
+      height: 1.0,
     ),
 
     /// Very large text.
@@ -345,7 +345,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 24.0,
       fontWeight: FontWeight.w700,
       color: Colors.white,
-      height: 1.3,
+      height: 1.0,
     ),
 
     /// Large text.
@@ -354,7 +354,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 20.0,
       fontWeight: FontWeight.w700,
       color: Colors.white,
-      height: 1.3,
+      height: 1.0,
     ),
 
     /// Used for large text in dialogs (e.g., the month and year
@@ -364,7 +364,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 18.0,
       fontWeight: FontWeight.w700,
       color: Colors.white,
-      height: 1.3,
+      height: 1.0,
     ),
 
     /// Used for the primary text in app bars and dialogs
@@ -374,7 +374,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 16.0,
       fontWeight: FontWeight.w700,
       color: Colors.white,
-      height: 1.3,
+      height: 1.0,
     ),
 
     /// Used for the primary text in lists
@@ -383,7 +383,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 14.0,
       fontWeight: FontWeight.w700,
       color: Colors.white,
-      height: 1.2,
+      height: 1.0,
     ),
 
     /// For medium emphasis text that's a little smaller than subtitle1.
@@ -392,7 +392,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 12.0,
       fontWeight: FontWeight.w700,
       color: Colors.white,
-      height: 1.2,
+      height: 1.0,
     ),
 
     /// Used for emphasizing text that would otherwise be bodyText2.
@@ -401,7 +401,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 15.0,
       fontWeight: FontWeight.w700,
       color: Colors.white,
-      height: 1.3,
+      height: 1.0,
     ),
 
     /// The default text style for Material.
@@ -410,7 +410,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 14.0,
       fontWeight: FontWeight.w700,
       color: Colors.white,
-      height: 1.2,
+      height: 1.0,
     ),
 
     /// Used for auxiliary text associated with images.
@@ -419,7 +419,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 10.0,
       fontWeight: FontWeight.w700,
       color: Colors.white,
-      height: 1.2,
+      height: 1.0,
     ),
 
     /// Used for text on ElevatedButton, TextButton and OutlinedButton.
@@ -428,7 +428,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 20.0,
       fontWeight: FontWeight.w700,
       color: Colors.white,
-      height: 1.4,
+      height: 1.0,
     ),
 
     /// The smallest style.
@@ -437,7 +437,7 @@ ThemeData lightTheme = ThemeData(
       fontSize: 17.0,
       fontWeight: FontWeight.w700,
       color: Colors.white,
-      height: 1.2,
+      height: 1.0,
     ),
   ),
 
@@ -646,19 +646,44 @@ ThemeData lightTheme = ThemeData(
   /// A set of thirteen colors that can be used to configure the
   /// properties of most components.
   colorScheme: const ColorScheme(
+    /// Theme.of(context).colorScheme.primary
     primary: Color(0xFFFBBB33),
+
+    /// Theme.of(context).colorScheme.secondary
     secondary: Color(0xFFEA9F00),
-    primaryVariant: Color(0x1aF5E0C3),
-    secondaryVariant: Color(0xaaC9A87C),
+
+    /// Theme.of(context).colorScheme.primaryVariant
+    primaryVariant: Color(0xFF022342),
+
+    /// Theme.of(context).colorScheme.secondaryVariant
+    secondaryVariant: Color(0xFFF9F6EE),
+
+    /// Theme.of(context).colorScheme.brightness
     brightness: Brightness.light,
-    background: Color(0xffB5BFD3),
+
+    /// Theme.of(context).colorScheme.background
+    background: Color(0xFFFAFAFA),
+
+    /// Theme.of(context).colorScheme.error
     error: Colors.red,
-    onBackground: Color(0xffB5BFD3),
+
+    /// Theme.of(context).colorScheme.onBackground
+    onBackground: Color(0xFF022342),
+
+    /// Theme.of(context).colorScheme.onError
     onError: Colors.red,
-    onPrimary: Color(0xffEDD5B3),
-    onSecondary: Color(0xffC9A87C),
-    onSurface: Color(0xff457BE0),
-    surface: Color(0xff457BE0),
+
+    /// Theme.of(context).colorScheme.onPrimary
+    onPrimary: Color(0xFFFFFFFF),
+
+    /// Theme.of(context).colorScheme.onSecondary
+    onSecondary: Color(0xFFF9F6EE),
+
+    /// Theme.of(context).colorScheme.onSurface
+    onSurface: Color(0xFFFFFFFF),
+
+    /// Theme.of(context).colorScheme.surface
+    surface: Color(0xFFF9F6EE),
   ),
 
   /// 51
@@ -667,9 +692,11 @@ ThemeData lightTheme = ThemeData(
 
   /// 52
   /// A theme for customizing shape of Dialog.
-  dialogTheme: DialogTheme(
-    backgroundColor: Colors.white.withOpacity(0.5),
+  dialogTheme: const DialogTheme(
+    backgroundColor: Color(0xFF022342),
     elevation: 0,
+    contentTextStyle: TextStyle(color: Colors.black),
+    titleTextStyle: TextStyle(color: Colors.black),
   ),
 
   /// 53

@@ -1,7 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-
 import 'intl/messages_all.dart';
 
 // **************************************************************************
@@ -346,6 +345,16 @@ class S {
     return Intl.message(
       'Confirmation',
       name: 'confirmation',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Confirm`
+  String get confirm {
+    return Intl.message(
+      'Confirm',
+      name: 'confirm',
       desc: '',
       args: [],
     );
@@ -1590,6 +1599,16 @@ class S {
       args: [],
     );
   }
+
+  /// `Select the start date of the advertising campaign`
+  String get selectTheStartDateOfTheAdvertisingCampaign {
+    return Intl.message(
+      'Select the start date of the advertising campaign',
+      name: 'selectTheStartDateOfTheAdvertisingCampaign',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {
@@ -1604,10 +1623,8 @@ class AppLocalizationDelegate extends LocalizationsDelegate<S> {
 
   @override
   bool isSupported(Locale locale) => _isSupported(locale);
-
   @override
   Future<S> load(Locale locale) => S.load(locale);
-
   @override
   bool shouldReload(AppLocalizationDelegate old) => false;
 

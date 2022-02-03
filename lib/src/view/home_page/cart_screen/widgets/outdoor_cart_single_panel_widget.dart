@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../src.dart';
+import '../../../../utils/helper.dart';
 
 class OutdoorCartSinglePanelWidget extends StatelessWidget {
   const OutdoorCartSinglePanelWidget({Key? key}) : super(key: key);

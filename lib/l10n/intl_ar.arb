@@ -29,6 +29,7 @@
   "confirmPassword": "تأكيد كلمة المرور",
   "confirmVerificationCode": "تأكيد رمز التحقق",
   "confirmation": "تثبيت الطلب",
+  "confirm": "تأكيد",
   "contactUs": "تواصل معنا",
   "contactUsVia": "تواصل معنا عبر",
   "currentOrders": "الطلبات الحالية",
@@ -152,5 +153,6 @@
   "verificationCode": "رمز التحقق",
   "webSiteName": "اسم الموقع",
   "youCanChooseASinglePanelOrAGridOfPredefinedPanels": "يمكنك اختيار لوحة طرقية واحدة أو شبكة من اللوحات الطرقية المعرفة مسبقا",
-  "youHaveInCart": "لديك في السلة"
+  "youHaveInCart": "لديك في السلة",
+  "selectTheStartDateOfTheAdvertisingCampaign": "حدد تاريخ بداية الحملة الاعلانية"
 }

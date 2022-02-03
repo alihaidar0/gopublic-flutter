@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../generated/l10n.dart';
-import '../../../src.dart';
+import '../../../utils/device_config.dart';
+import 'category_widget.dart';
 
 class CategoriesScreen extends StatelessWidget {
   const CategoriesScreen({Key? key}) : super(key: key);
@@ -11,14 +13,19 @@ class CategoriesScreen extends StatelessWidget {
     final deviceData = DeviceData.init(context);
     return SafeArea(
       child: Scaffold(
+        backgroundColor: Theme.of(context).colorScheme.background,
         appBar: AppBar(
-          title: Text(S.of(context).categories),
+          backgroundColor: Theme.of(context).colorScheme.onBackground,
+          title: Text(
+            S.of(context).categories,
+            style: Theme.of(context).primaryTextTheme.headline1,
+          ),
           leading: IconButton(
-            icon: Image.asset(
-              'assets/icons/home.png',
-              color: Colors.white,
-              height: 30,
-              width: 30,
+            icon: SvgPicture.asset(
+              'assets/icons/home.svg',
+              color: Theme.of(context).colorScheme.onPrimary,
+              height: 25,
+              width: 25,
             ),
             onPressed: () {
               Navigator.of(context).pushNamed('/homePage');
@@ -26,17 +33,24 @@ class CategoriesScreen extends StatelessWidget {
           ),
           actions: [
             IconButton(
-              icon: const Icon(Icons.arrow_forward_ios, size: 20),
+              icon: Icon(
+                Icons.arrow_forward_ios,
+                size: 20,
+                color: Theme.of(context).colorScheme.onPrimary,
+              ),
               onPressed: () {
                 Navigator.of(context).pop();
               },
             ),
           ],
-          bottom: const PreferredSize(
+          bottom: PreferredSize(
             preferredSize: Size.zero,
             child: Padding(
-              padding: EdgeInsets.symmetric(horizontal: 20),
-              child: Divider(height: 1, color: Colors.white),
+              padding: const EdgeInsets.symmetric(horizontal: 20),
+              child: Divider(
+                height: 1,
+                color: Theme.of(context).colorScheme.onPrimary,
+              ),
             ),
           ),
         ),
@@ -58,7 +72,7 @@ class CategoriesScreen extends StatelessWidget {
               mainAxisSize: MainAxisSize.min,
               children: [
                 Container(
-                  padding: const EdgeInsets.only(top: 10, bottom: 10),
+                  padding: const EdgeInsets.only(top: 15, bottom: 20),
                   child: Text(
                     S.of(context).chooseTheTypeOfAdvertisement + ':',
                     style: Theme.of(context).textTheme.headline1,
@@ -69,18 +83,18 @@ class CategoriesScreen extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.center,
                   children: [
                     CategoryWidget(
-                      width: deviceData.screenWidth * 0.25,
+                      width: 110,
                       onTap: () {
                         Navigator.of(context).pushNamed('/outdoorWizardScreen');
                       },
                       category: S.of(context).outdoorAds,
-                      image: 'assets/icons/road.png',
+                      image: 'assets/icons/categories/outdoor.svg',
                     ),
                     CategoryWidget(
-                      width: deviceData.screenWidth * 0.25,
+                      width: 110,
                       onTap: () {},
                       category: S.of(context).indoorAds,
-                      image: 'assets/icons/road.png',
+                      image: 'assets/icons/categories/outdoor.svg',
                     ),
                   ],
                 ),
@@ -90,16 +104,16 @@ class CategoriesScreen extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.center,
                   children: [
                     CategoryWidget(
-                      width: deviceData.screenWidth * 0.25,
+                      width: 110,
                       onTap: () {},
                       category: S.of(context).sms,
-                      image: 'assets/icons/sms.png',
+                      image: 'assets/icons/categories/sms.svg',
                     ),
                     CategoryWidget(
-                      width: deviceData.screenWidth * 0.25,
+                      width: 110,
                       onTap: () {},
                       category: S.of(context).radioAds,
-                      image: 'assets/icons/radio.png',
+                      image: 'assets/icons/categories/radio.svg',
                     ),
                   ],
                 ),
@@ -109,16 +123,16 @@ class CategoriesScreen extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.center,
                   children: [
                     CategoryWidget(
-                      width: deviceData.screenWidth * 0.25,
+                      width: 110,
                       onTap: () {},
                       category: S.of(context).tvAds,
-                      image: 'assets/icons/tv.png',
+                      image: 'assets/icons/categories/tv.svg',
                     ),
                     CategoryWidget(
-                      width: deviceData.screenWidth * 0.25,
+                      width: 110,
                       onTap: () {},
                       category: S.of(context).innovativeDesigns,
-                      image: 'assets/icons/new.png',
+                      image: 'assets/icons/categories/new.svg',
                     ),
                   ],
                 ),
@@ -128,10 +142,10 @@ class CategoriesScreen extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.center,
                   children: [
                     CategoryWidget(
-                      width: deviceData.screenWidth * 0.25,
+                      width: 110,
                       onTap: () {},
                       category: S.of(context).socialMedia,
-                      image: 'assets/icons/media.png',
+                      image: 'assets/icons/categories/media.svg',
                     ),
                   ],
                 ),

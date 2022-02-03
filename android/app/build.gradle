@@ -53,6 +53,7 @@ android {
         applicationId "com.vroad.gopublic"
         minSdkVersion 26
         targetSdkVersion 32
+        multiDexEnabled true
         versionCode flutterVersionCode.toInteger()
         versionName flutterVersionName
     }
@@ -67,6 +68,8 @@ android {
     }
     buildTypes {
         release {
+            minifyEnabled true
+            shrinkResources true
             signingConfig signingConfigs.release
         }
     }

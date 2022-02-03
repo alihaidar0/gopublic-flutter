@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../../generated/l10n.dart';
-import '../../../view.dart';
+import '../bloc/verification_bloc.dart';
 
 class VerificationCodeInput extends StatelessWidget {
   const VerificationCodeInput({Key? key}) : super(key: key);
@@ -12,7 +12,7 @@ class VerificationCodeInput extends StatelessWidget {
     return BlocBuilder<VerificationBloc, VerificationState>(
       builder: (context, state) {
         return TextFormField(
-          style: inputTheme,
+          style: Theme.of(context).textTheme.headline4,
           keyboardType: TextInputType.text,
           decoration: InputDecoration(
             prefixIcon: const Icon(Icons.lock),

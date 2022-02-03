@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../view.dart';
+import '../bloc/sign_in_bloc.dart';
 
 class SignInPhoneNumberInput extends StatelessWidget {
   final FocusNode focusNode;
@@ -15,7 +15,7 @@ class SignInPhoneNumberInput extends StatelessWidget {
     return BlocBuilder<SignInBloc, SignInState>(
       builder: (context, state) {
         return TextFormField(
-          style: inputTheme,
+          style: Theme.of(context).textTheme.headline4,
           keyboardType: TextInputType.phone,
           textDirection: TextDirection.ltr,
           initialValue: state.phoneNumber.value,

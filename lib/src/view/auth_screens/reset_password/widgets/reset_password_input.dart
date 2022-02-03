@@ -2,7 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../view.dart';
+import '../bloc/reset_password_bloc.dart';
+import '../bloc/reset_password_visibility_bloc.dart';
 
 class ResetPasswordInput extends StatelessWidget {
   const ResetPasswordInput({Key? key}) : super(key: key);
@@ -14,7 +15,7 @@ class ResetPasswordInput extends StatelessWidget {
         return BlocBuilder<ResetPasswordVisibilityBloc, bool>(
           builder: (context, visibilityState) {
             return TextFormField(
-              style: inputTheme,
+              style: Theme.of(context).textTheme.headline4,
               keyboardType: TextInputType.visiblePassword,
               textDirection: TextDirection.ltr,
               initialValue: state.password.value,

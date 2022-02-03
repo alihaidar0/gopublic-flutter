@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../utils/utils.dart';
-import '../orders_screen.dart';
+import '../../../../utils/device_config.dart';
+import 'current_orders_widget.dart';
+import 'old_orders_widget.dart';
 
 class OrdersScreen extends StatelessWidget {
   final GlobalKey<ScaffoldState> _scaffoldKey = GlobalKey<ScaffoldState>();
@@ -69,7 +70,7 @@ class OrdersScreen extends StatelessWidget {
                     ),
                   ),
                 ),
-                const Expanded(
+                Expanded(
                   child: TabBarView(children: [
                     CurrentOrdersWidget(),
                     OldOrdersWidget(),

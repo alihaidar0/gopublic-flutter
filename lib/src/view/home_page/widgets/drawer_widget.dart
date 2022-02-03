@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../generated/l10n.dart';
 
@@ -57,10 +58,9 @@ class DrawerWidget extends StatelessWidget {
             onTap: () {
               Navigator.of(context).pushNamed('/notificationsScreen');
             },
-            leading: const Icon(
-              Icons.notifications,
-              color: Color(0xFFFBBB33),
-              size: 25,
+            leading: SvgPicture.asset(
+              'assets/icons/drawer-icon/notifications.svg',
+              height: 20,
             ),
             title: Text(
               S.of(context).notifications,
@@ -73,11 +73,9 @@ class DrawerWidget extends StatelessWidget {
             onTap: () {
               Navigator.of(context).pushNamed('/advertisingPlanScreen');
             },
-            leading: Image.asset(
-              'assets/icons/calendar.png',
-              color: const Color(0xFFFBBB33),
-              height: 25,
-              width: 25,
+            leading: SvgPicture.asset(
+              'assets/icons/drawer-icon/calendar.svg',
+              height: 20,
             ),
             title: Text(
               S.of(context).advertisingPlan,
@@ -90,10 +88,9 @@ class DrawerWidget extends StatelessWidget {
             onTap: () {
               Navigator.of(context).pushNamed('/aboutUsScreen');
             },
-            leading: const Icon(
-              Icons.info,
-              color: Color(0xFFFBBB33),
-              size: 25,
+            leading: SvgPicture.asset(
+              'assets/icons/drawer-icon/info.svg',
+              height: 20,
             ),
             title: Text(
               S.of(context).aboutTheApp,
@@ -106,11 +103,9 @@ class DrawerWidget extends StatelessWidget {
             onTap: () {
               Navigator.of(context).pushNamed('/usagePolicyScreen');
             },
-            leading: Image.asset(
-              'assets/icons/book.png',
-              color: const Color(0xFFFBBB33),
-              height: 25,
-              width: 25,
+            leading: SvgPicture.asset(
+              'assets/icons/drawer-icon/book.svg',
+              height: 20,
             ),
             title: Text(
               S.of(context).termsAndConditions,
@@ -123,9 +118,9 @@ class DrawerWidget extends StatelessWidget {
             onTap: () {
               Navigator.of(context).pushNamed('/settingsScreen');
             },
-            leading: Icon(
-              Icons.settings,
-              color: Theme.of(context).focusColor.withOpacity(1),
+            leading: SvgPicture.asset(
+              'assets/icons/drawer-icon/settings.svg',
+              height: 20,
             ),
             title: Text(
               S.of(context).settings,
@@ -138,9 +133,9 @@ class DrawerWidget extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.center,
               crossAxisAlignment: CrossAxisAlignment.center,
               children: [
-                Image.asset(
-                  'assets/img/logo.png',
-                  height: 55,
+                SvgPicture.asset(
+                  'assets/img/logo.svg',
+                  height: 50,
                 ),
                 Padding(
                   padding: const EdgeInsets.symmetric(vertical: 10.0),
@@ -183,18 +178,24 @@ class DrawerWidget extends StatelessWidget {
                         children: [
                           IconButton(
                             onPressed: () {},
-                            icon: Image.asset('assets/icons/facebook.png'),
-                            iconSize: 20,
+                            icon: SvgPicture.asset(
+                              'assets/icons/drawer-icon/facebook.svg',
+                              height: 30,
+                            ),
                           ),
                           IconButton(
                             onPressed: () {},
-                            icon: Image.asset('assets/icons/instagram.png'),
-                            iconSize: 20,
+                            icon: SvgPicture.asset(
+                              'assets/icons/drawer-icon/instagram.svg',
+                              height: 30,
+                            ),
                           ),
                           IconButton(
                             onPressed: () {},
-                            icon: Image.asset('assets/icons/whatsapp.png'),
-                            iconSize: 20,
+                            icon: SvgPicture.asset(
+                              'assets/icons/drawer-icon/whatsapp.svg',
+                              height: 30,
+                            ),
                           ),
                         ],
                       ),

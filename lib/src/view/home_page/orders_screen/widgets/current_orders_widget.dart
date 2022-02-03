@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../orders_screen.dart';
-
+import 'order_widget.dart';
 class CurrentOrdersWidget extends StatelessWidget {
   const CurrentOrdersWidget({Key? key}) : super(key: key);
 

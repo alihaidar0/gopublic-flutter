@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:table_calendar/table_calendar.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../utils/utils.dart';
+import '../../../../utils/device_config.dart';
 
 class AdvertisingPlanScreen extends StatelessWidget {
   const AdvertisingPlanScreen({Key? key}) : super(key: key);
@@ -15,11 +16,10 @@ class AdvertisingPlanScreen extends StatelessWidget {
         appBar: AppBar(
           title: Text(S.of(context).myCampaigns),
           leading: IconButton(
-            icon: Image.asset(
-              'assets/icons/home.png',
-              color: Colors.white,
-              height: 30,
-              width: 30,
+            icon: SvgPicture.asset(
+              'assets/icons/home.svg',
+              height: 25,
+              width: 25,
             ),
             onPressed: () {
               Navigator.of(context).pushNamed('/homePage');

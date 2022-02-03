@@ -1,7 +1,32 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import 'src/view/view.dart';
+import 'src/view/auth_screens/forget_password/bloc/forget_password_bloc.dart';
+import 'src/view/auth_screens/forget_password/widgets/forget_password_screen.dart';
+import 'src/view/auth_screens/register/bloc/register_bloc.dart';
+import 'src/view/auth_screens/register/widgets/register_screen.dart';
+import 'src/view/auth_screens/reset_password/bloc/reset_password_bloc.dart';
+import 'src/view/auth_screens/reset_password/widgets/reset_password_screen.dart';
+import 'src/view/auth_screens/sign_in/bloc/sign_in_bloc.dart';
+import 'src/view/auth_screens/sign_in/widgets/sign_in_screen.dart';
+import 'src/view/auth_screens/verification/bloc/verification_bloc.dart';
+import 'src/view/auth_screens/verification/widgets/verification_screen.dart';
+import 'src/view/categories_screen/widgets/categories_screen.dart';
+import 'src/view/drawer_screens/about_us_screen/widgets/about_us_screen.dart';
+import 'src/view/drawer_screens/advertising_plan_screen/widgets/advertising_plan_screen.dart';
+import 'src/view/drawer_screens/notifications_screen/widgets/notifications_screen.dart';
+import 'src/view/drawer_screens/settings_screen/bloc/settings_bloc.dart';
+import 'src/view/drawer_screens/settings_screen/widgets/settings_screen.dart';
+import 'src/view/drawer_screens/usage_policy_screen/widgets/usage_policy_screen.dart';
+import 'src/view/home_page/bloc/home_page_bloc.dart';
+import 'src/view/home_page/orders_screen/order_details_screen/widgets/order_details_screen.dart';
+import 'src/view/home_page/widgets/home_page.dart';
+import 'src/view/offers_screen/widgets/offers_screen.dart';
+import 'src/view/outdoor_wizard/widgets/outdoor_wizard_screen.dart';
+import 'src/view/outdoor_wizard/grid_outdoor_wizard/widgets/godw_campaign_date_screen.dart';
+import 'src/view/outdoor_wizard/panel_outdoor_wizard/widgets/podw_campaign_date_screen.dart';
+import 'src/view/splash_screen/bloc/splash_screen_bloc.dart';
+import 'src/view/splash_screen/widgets/splash_screen.dart';
 
 class AppRouter {
   ///splash_screen
@@ -24,8 +49,8 @@ class AppRouter {
   Route onGenerateRoute(RouteSettings settings) {
     final args = settings.arguments;
     switch (settings.name) {
-      // case '/':
-      case '/splashScreen':
+      case '/':
+        // case '/splashScreen':
         return MaterialPageRoute(
           builder: (_) => BlocProvider.value(
             value: _splashScreenBloc,
@@ -67,8 +92,8 @@ class AppRouter {
             child: const ResetPasswordScreen(),
           ),
         );
-      // case '/homePage':
-      case '/':
+      case '/homePage':
+        // case '/':
         return MaterialPageRoute(
           builder: (_) => BlocProvider.value(
             value: _homePageBloc,
@@ -118,6 +143,14 @@ class AppRouter {
       case '/outdoorWizardScreen':
         return MaterialPageRoute(
           builder: (_) => const OutdoorWizardScreen(),
+        );
+      case '/godwCampaignDateScreen':
+        return MaterialPageRoute(
+          builder: (_) => const GODWCampaignDateScreen(),
+        );
+      case '/podwCampaignDateScreen':
+        return MaterialPageRoute(
+          builder: (_) => const PODWCampaignDateScreen(),
         );
       default:
         return MaterialPageRoute(

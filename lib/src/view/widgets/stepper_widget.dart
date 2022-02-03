@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 class StepperWidget extends StatelessWidget {
   final int totalNum;
@@ -36,28 +37,24 @@ class StepperWidget extends StatelessWidget {
                             width: (width - 24 - ((totalNum - 1) * 15)) /
                                 (totalNum - 1),
                             color: index > currentNum - 2
-                                ? Colors.white
-                                : Theme.of(context).hoverColor,
+                                ? Theme.of(context).colorScheme.onPrimary
+                                : Theme.of(context).colorScheme.primary,
                           )
                         : const SizedBox(height: 0, width: 0),
-                    ImageIcon(
-                      AssetImage(
-                        index < currentNum - 1
-                            ? 'assets/icons/before_active_step.png'
-                            : index == currentNum - 1
-                                ? 'assets/icons/active_step.png'
-                                : 'assets/icons/after_active_step.png',
-                      ),
-                      size: index == currentNum - 1 ? 24 : 15,
-                      color: index > currentNum - 1
-                          ? Colors.white
-                          : Theme.of(context).hoverColor,
-                    ),
+                    SvgPicture.asset(
+                      index < currentNum - 1
+                          ? 'assets/icons/stepper/after_active_step.svg'
+                          : index == currentNum - 1
+                              ? 'assets/icons/stepper/active_step.svg'
+                              : 'assets/icons/stepper/before_active_step.svg',
+                      height: index == currentNum - 1 ? 24 : 15,
+                    )
                   ],
                 );
               },
             ),
           ),
+          const SizedBox(height: 5),
           Row(
             textDirection: TextDirection.ltr,
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -76,6 +73,7 @@ class StepperWidget extends StatelessWidget {
                             : TextAlign.center,
                     maxLines: 2,
                     overflow: TextOverflow.ellipsis,
+                    style: Theme.of(context).primaryTextTheme.subtitle2,
                   ),
                 );
               },

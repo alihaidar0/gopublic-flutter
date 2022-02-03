@@ -2,8 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../view.dart';
-
+import '../bloc/my_profile_screen_bloc.dart';
 class MyProfileNameInput extends StatelessWidget {
   const MyProfileNameInput({Key? key}) : super(key: key);
 
@@ -13,7 +12,7 @@ class MyProfileNameInput extends StatelessWidget {
       buildWhen: (previous, current) => previous.name != current.name,
       builder: (context, state) {
         return TextFormField(
-          style: inputTheme,
+          style: Theme.of(context).textTheme.headline4,
           keyboardType: TextInputType.text,
           initialValue: state.name.value,
           decoration: InputDecoration(

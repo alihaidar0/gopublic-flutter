@@ -5,8 +5,8 @@ import 'package:global_configuration/global_configuration.dart';
 
 import 'my_app.dart';
 import 'my_bloc_observer.dart';
-import 'src/repositories/repositories.dart';
-import 'src/utils/utils.dart';
+import 'src/repositories/preferences_repository.dart';
+import 'src/utils/custom_trace.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();

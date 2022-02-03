@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter_switch/flutter_switch.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../utils/utils.dart';
-import '../settings_screen.dart';
+import '../../../../utils/device_config.dart';
+import '../bloc/settings_bloc.dart';
 
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({Key? key}) : super(key: key);
@@ -17,11 +18,10 @@ class SettingsScreen extends StatelessWidget {
         appBar: AppBar(
           title: Text(S.of(context).settings),
           leading: IconButton(
-            icon: Image.asset(
-              'assets/icons/home.png',
-              color: Colors.white,
-              height: 30,
-              width: 30,
+            icon: SvgPicture.asset(
+              'assets/icons/home.svg',
+              height: 25,
+              width: 25,
             ),
             onPressed: () {
               Navigator.of(context).pushNamed('/homePage');

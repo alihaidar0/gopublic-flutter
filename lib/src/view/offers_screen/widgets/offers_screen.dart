@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
-import '../../../../generated/l10n.dart';
-import '../../../src.dart';
+import '../../../../../generated/l10n.dart';
+import '../../../utils/device_config.dart';
+import '../../widgets/dialog_widget.dart';
 
 class OffersScreen extends StatelessWidget {
   const OffersScreen({Key? key}) : super(key: key);
@@ -14,11 +16,10 @@ class OffersScreen extends StatelessWidget {
         appBar: AppBar(
           title: Text(S.of(context).offers),
           leading: IconButton(
-            icon: Image.asset(
-              'assets/icons/home.png',
-              color: Colors.white,
-              height: 30,
-              width: 30,
+            icon: SvgPicture.asset(
+              'assets/icons/home.svg',
+              height: 25,
+              width: 25,
             ),
             onPressed: () {
               Navigator.of(context).pushNamed('/homePage');

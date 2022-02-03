@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../utils/utils.dart';
-import '../../auth_screens.dart';
+import '../../../../utils/device_config.dart';
+import '../../../widgets/submit_button.dart';
+import 'forget_password_phone_number_input.dart';
 
 class ForgetPasswordScreen extends StatelessWidget {
   const ForgetPasswordScreen({Key? key}) : super(key: key);
@@ -13,6 +15,17 @@ class ForgetPasswordScreen extends StatelessWidget {
     return SafeArea(
       child: Scaffold(
         resizeToAvoidBottomInset: true,
+        appBar: AppBar(
+          automaticallyImplyLeading: false,
+          actions: [
+            IconButton(
+              icon: const Icon(Icons.arrow_forward_ios, size: 20),
+              onPressed: () {
+                Navigator.of(context).pop();
+              },
+            ),
+          ],
+        ),
         body: Container(
           height: deviceData.screenHeight,
           width: deviceData.screenWidth,
@@ -31,13 +44,13 @@ class ForgetPasswordScreen extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.start,
               children: [
                 Center(
-                  child: Image.asset(
-                    'assets/img/logo.png',
-                    height: deviceData.screenHeight * 0.24,
+                  child: SvgPicture.asset(
+                    'assets/img/logo.svg',
+                    height: 100,
                   ),
                 ),
                 Container(
-                  padding: const EdgeInsets.only(top: 10, bottom: 10),
+                  padding: const EdgeInsets.only(top: 40, bottom: 10),
                   child: Text(
                     S.of(context).pleaseEnterYourPhoneNumber,
                     style: Theme.of(context).textTheme.headline2,

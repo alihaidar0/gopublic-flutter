@@ -2,7 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../view.dart';
+import '../bloc/register_bloc.dart';
+import '../bloc/register_password_visibility_bloc.dart';
 
 class RegisterPasswordInput extends StatelessWidget {
   final FocusNode focusNode;
@@ -17,7 +18,7 @@ class RegisterPasswordInput extends StatelessWidget {
         return BlocBuilder<RegisterPasswordVisibilityBloc, bool>(
           builder: (context, visibilityState) {
             return TextFormField(
-              style: inputTheme,
+              style: Theme.of(context).textTheme.headline4,
               keyboardType: TextInputType.visiblePassword,
               textDirection: TextDirection.ltr,
               initialValue: state.password.value,

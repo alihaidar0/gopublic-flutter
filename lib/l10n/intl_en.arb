@@ -29,6 +29,7 @@
   "confirmPassword": "confirm password",
   "confirmVerificationCode": "Confirm verification code",
   "confirmation": "Confirmation",
+  "confirm": "Confirm",
   "contactUs": "Contact us",
   "contactUsVia": "Contact us via",
   "currentOrders": "Current orders",
@@ -152,5 +153,6 @@
   "verificationCode": "verification code",
   "webSiteName": "Web site name",
   "youCanChooseASinglePanelOrAGridOfPredefinedPanels": "You can choose a single panel or a grid of predefined panels",
-  "youHaveInCart": "You have in cart"
+  "youHaveInCart": "You have in cart",
+  "selectTheStartDateOfTheAdvertisingCampaign": "Select the start date of the advertising campaign"
 }

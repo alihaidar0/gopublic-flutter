@@ -1,7 +1,14 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../../../generated/l10n.dart';
-import '../../../../../src.dart';
+import '../../../../../utils/device_config.dart';
+import 'e_marketing_order_widget.dart';
+import 'order_bill_details_widget.dart';
+import 'outdoor_order_widget.dart';
+import 'radio_order_widget.dart';
+import 'sms_order_widget.dart';
+
 
 class OrderDetailsScreen extends StatelessWidget {
   final int orderNumber;
@@ -25,11 +32,10 @@ class OrderDetailsScreen extends StatelessWidget {
                 '$orderNumber',
           ),
           leading: IconButton(
-            icon: Image.asset(
-              'assets/icons/home.png',
-              color: Colors.white,
-              height: 30,
-              width: 30,
+            icon: SvgPicture.asset(
+              'assets/icons/home.svg',
+              height: 25,
+              width: 25,
             ),
             onPressed: () {
               Navigator.of(context).pushNamed('/homePage');

@@ -2,8 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../view.dart';
-
+import '../bloc/my_profile_screen_bloc.dart';
 class MyProfileEmailInput extends StatelessWidget {
   const MyProfileEmailInput({Key? key}) : super(key: key);
 
@@ -12,7 +11,7 @@ class MyProfileEmailInput extends StatelessWidget {
     return BlocBuilder<MyProfileScreenBloc, MyProfileScreenState>(
       builder: (context, state) {
         return TextFormField(
-          style: inputTheme,
+          style: Theme.of(context).textTheme.headline4,
           keyboardType: TextInputType.emailAddress,
           textDirection: TextDirection.ltr,
           initialValue: state.email.value,
