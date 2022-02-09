@@ -41,7 +41,7 @@ class DrawerWidget extends StatelessWidget {
                           ),
                           Icon(
                             Icons.exit_to_app_outlined,
-                            color: Theme.of(context).primaryColor,
+                            color: Theme.of(context).colorScheme.onPrimary,
                             size: 24,
                           ),
                         ],

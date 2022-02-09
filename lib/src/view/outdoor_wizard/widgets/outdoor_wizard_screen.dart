@@ -108,14 +108,14 @@ class OutdoorWizardScreen extends StatelessWidget {
                     SubmitButton(
                         onPressed: () {
                           Navigator.of(context)
-                              .pushNamed('/godwCampaignDateScreen');
+                              .pushNamed('/oaodwCampaignDateScreen');
                         },
                         text: S.of(context).panel),
                     SizedBox(width: deviceData.screenWidth * 0.15),
                     SubmitButton(
                         onPressed: () {
                           Navigator.of(context)
-                              .pushNamed('/podwCampaignDateScreen');
+                              .pushNamed('/godwCampaignDateScreen');
                         },
                         text: S.of(context).grid)
                   ],

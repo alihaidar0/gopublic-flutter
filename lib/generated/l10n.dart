@@ -160,6 +160,16 @@ class S {
     );
   }
 
+  /// `Available ads`
+  String get availableAds {
+    return Intl.message(
+      'Available ads',
+      name: 'availableAds',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Back to main`
   String get backToMain {
     return Intl.message(
@@ -310,6 +320,16 @@ class S {
     );
   }
 
+  /// `Confirm`
+  String get confirm {
+    return Intl.message(
+      'Confirm',
+      name: 'confirm',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `confirm identity`
   String get confirmIdentity {
     return Intl.message(
@@ -345,16 +365,6 @@ class S {
     return Intl.message(
       'Confirmation',
       name: 'confirmation',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Confirm`
-  String get confirm {
-    return Intl.message(
-      'Confirm',
-      name: 'confirm',
       desc: '',
       args: [],
     );
@@ -480,6 +490,16 @@ class S {
     );
   }
 
+  /// `Enter the area name`
+  String get enterTheAreaName {
+    return Intl.message(
+      'Enter the area name',
+      name: 'enterTheAreaName',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Enter the new password`
   String get enterTheNewPassword {
     return Intl.message(
@@ -595,6 +615,16 @@ class S {
     return Intl.message(
       'Features',
       name: 'features',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Filter`
+  String get filter {
+    return Intl.message(
+      'Filter',
+      name: 'filter',
       desc: '',
       args: [],
     );
@@ -910,6 +940,16 @@ class S {
     );
   }
 
+  /// `number of regions`
+  String get numberOfRegions {
+    return Intl.message(
+      'number of regions',
+      name: 'numberOfRegions',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Offers`
   String get offers {
     return Intl.message(
@@ -1100,6 +1140,16 @@ class S {
     );
   }
 
+  /// `Please add the appropriate areas for the advertising campaign`
+  String get pleaseAddTheAppropriateAreasForTheAdvertisingCampaign {
+    return Intl.message(
+      'Please add the appropriate areas for the advertising campaign',
+      name: 'pleaseAddTheAppropriateAreasForTheAdvertisingCampaign',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Please enter the following information`
   String get pleaseEnterTheFollowingInformation {
     return Intl.message(
@@ -1115,6 +1165,16 @@ class S {
     return Intl.message(
       'Please enter your phone number',
       name: 'pleaseEnterYourPhoneNumber',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please select the provinces in which you want to run an advertising campaign`
+  String get pleaseSelectTheProvincesInWhichYouWantToRunAnAdvertisingCampaign {
+    return Intl.message(
+      'Please select the provinces in which you want to run an advertising campaign',
+      name: 'pleaseSelectTheProvincesInWhichYouWantToRunAnAdvertisingCampaign',
       desc: '',
       args: [],
     );
@@ -1155,6 +1215,16 @@ class S {
     return Intl.message(
       'Program name',
       name: 'programName',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Provence`
+  String get province {
+    return Intl.message(
+      'Provence',
+      name: 'province',
       desc: '',
       args: [],
     );
@@ -1265,6 +1335,16 @@ class S {
     return Intl.message(
       'Segment',
       name: 'segment',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Select the start date of the advertising campaign`
+  String get selectTheStartDateOfTheAdvertisingCampaign {
+    return Intl.message(
+      'Select the start date of the advertising campaign',
+      name: 'selectTheStartDateOfTheAdvertisingCampaign',
       desc: '',
       args: [],
     );
@@ -1490,6 +1570,16 @@ class S {
     );
   }
 
+  /// `The specified date is not available`
+  String get theSpecifiedDateIsNotAvailable {
+    return Intl.message(
+      'The specified date is not available',
+      name: 'theSpecifiedDateIsNotAvailable',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Total before tax`
   String get totalBeforeTax {
     return Intl.message(
@@ -1590,21 +1680,21 @@ class S {
     );
   }
 
-  /// `You have in cart`
-  String get youHaveInCart {
+  /// `You can choose the campaign start date from the following available dates`
+  String get youCanChooseTheCampaignStartDateFromTheFollowingAvailableDates {
     return Intl.message(
-      'You have in cart',
-      name: 'youHaveInCart',
+      'You can choose the campaign start date from the following available dates',
+      name: 'youCanChooseTheCampaignStartDateFromTheFollowingAvailableDates',
       desc: '',
       args: [],
     );
   }
 
-  /// `Select the start date of the advertising campaign`
-  String get selectTheStartDateOfTheAdvertisingCampaign {
+  /// `You have in cart`
+  String get youHaveInCart {
     return Intl.message(
-      'Select the start date of the advertising campaign',
-      name: 'selectTheStartDateOfTheAdvertisingCampaign',
+      'You have in cart',
+      name: 'youHaveInCart',
       desc: '',
       args: [],
     );

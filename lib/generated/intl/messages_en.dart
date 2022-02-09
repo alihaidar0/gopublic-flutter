@@ -37,6 +37,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "amountDetails": MessageLookupByLibrary.simpleMessage("Amount details"),
         "anotherRequest":
             MessageLookupByLibrary.simpleMessage("Another request"),
+        "availableAds": MessageLookupByLibrary.simpleMessage("Available ads"),
         "backToMain": MessageLookupByLibrary.simpleMessage("Back to main"),
         "bill": MessageLookupByLibrary.simpleMessage("Bill"),
         "billDetails": MessageLookupByLibrary.simpleMessage("Bill details"),
@@ -82,6 +83,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "e_marketing": MessageLookupByLibrary.simpleMessage("E-Marketing"),
         "email": MessageLookupByLibrary.simpleMessage("Email"),
         "endDate": MessageLookupByLibrary.simpleMessage("End date"),
+        "enterTheAreaName":
+            MessageLookupByLibrary.simpleMessage("Enter the area name"),
         "enterTheNewPassword":
             MessageLookupByLibrary.simpleMessage("Enter the new password"),
         "enterTheVerificationCode":
@@ -103,6 +106,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "facebook": MessageLookupByLibrary.simpleMessage("Facebook"),
         "facebookAd": MessageLookupByLibrary.simpleMessage("Facebook ad"),
         "features": MessageLookupByLibrary.simpleMessage("Features"),
+        "filter": MessageLookupByLibrary.simpleMessage("Filter"),
         "finalTotal": MessageLookupByLibrary.simpleMessage("Final total"),
         "forgotPassword":
             MessageLookupByLibrary.simpleMessage("forgot password"),
@@ -143,6 +147,8 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("Number of broadcasters"),
         "numberOfMessages":
             MessageLookupByLibrary.simpleMessage("Number of messages"),
+        "numberOfRegions":
+            MessageLookupByLibrary.simpleMessage("number of regions"),
         "offers": MessageLookupByLibrary.simpleMessage("Offers"),
         "oldOrders": MessageLookupByLibrary.simpleMessage("Old orders"),
         "or": MessageLookupByLibrary.simpleMessage("or"),
@@ -162,15 +168,22 @@ class MessageLookup extends MessageLookupByLibrary {
         "paymentMethod": MessageLookupByLibrary.simpleMessage("Payment method"),
         "phoneNumber": MessageLookupByLibrary.simpleMessage("Phone Number"),
         "place": MessageLookupByLibrary.simpleMessage("Place"),
+        "pleaseAddTheAppropriateAreasForTheAdvertisingCampaign":
+            MessageLookupByLibrary.simpleMessage(
+                "Please add the appropriate areas for the advertising campaign"),
         "pleaseEnterTheFollowingInformation":
             MessageLookupByLibrary.simpleMessage(
                 "Please enter the following information"),
         "pleaseEnterYourPhoneNumber": MessageLookupByLibrary.simpleMessage(
             "Please enter your phone number"),
+        "pleaseSelectTheProvincesInWhichYouWantToRunAnAdvertisingCampaign":
+            MessageLookupByLibrary.simpleMessage(
+                "Please select the provinces in which you want to run an advertising campaign"),
         "presenters": MessageLookupByLibrary.simpleMessage("Presenters"),
         "price": MessageLookupByLibrary.simpleMessage("Price"),
         "printPrice": MessageLookupByLibrary.simpleMessage("Print price"),
         "programName": MessageLookupByLibrary.simpleMessage("Program name"),
+        "province": MessageLookupByLibrary.simpleMessage("Provence"),
         "publicationDuration":
             MessageLookupByLibrary.simpleMessage("Publication duration"),
         "radio": MessageLookupByLibrary.simpleMessage("Radio"),
@@ -221,6 +234,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "theRequestHasBeenSuccessfullyInstalled":
             MessageLookupByLibrary.simpleMessage(
                 "The request has been successfully installed"),
+        "theSpecifiedDateIsNotAvailable": MessageLookupByLibrary.simpleMessage(
+            "The specified date is not available"),
         "totalBeforeTax":
             MessageLookupByLibrary.simpleMessage("Total before tax"),
         "totalServices": MessageLookupByLibrary.simpleMessage("Total services"),
@@ -238,6 +253,9 @@ class MessageLookup extends MessageLookupByLibrary {
         "youCanChooseASinglePanelOrAGridOfPredefinedPanels":
             MessageLookupByLibrary.simpleMessage(
                 "You can choose a single panel or a grid of predefined panels"),
+        "youCanChooseTheCampaignStartDateFromTheFollowingAvailableDates":
+            MessageLookupByLibrary.simpleMessage(
+                "You can choose the campaign start date from the following available dates"),
         "youHaveInCart":
             MessageLookupByLibrary.simpleMessage("You have in cart")
       };

@@ -36,6 +36,8 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("الخطة الإعلانية"),
         "amountDetails": MessageLookupByLibrary.simpleMessage("تفاصيل المبلغ"),
         "anotherRequest": MessageLookupByLibrary.simpleMessage("طلب آخر"),
+        "availableAds":
+            MessageLookupByLibrary.simpleMessage("الإعلانات المتاحة"),
         "backToMain": MessageLookupByLibrary.simpleMessage("عودة إلى الرئيسية"),
         "bill": MessageLookupByLibrary.simpleMessage("فاتورة"),
         "billDetails": MessageLookupByLibrary.simpleMessage("تفاصيل الفاتورة"),
@@ -80,6 +82,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "e_marketing": MessageLookupByLibrary.simpleMessage("تسويق الكتروني"),
         "email": MessageLookupByLibrary.simpleMessage("البريد الإلكتروني"),
         "endDate": MessageLookupByLibrary.simpleMessage("تاريخ النهاية"),
+        "enterTheAreaName":
+            MessageLookupByLibrary.simpleMessage("أدخل اسم المنطقة"),
         "enterTheNewPassword":
             MessageLookupByLibrary.simpleMessage("أدخل كلمة المرور الجديدة"),
         "enterTheVerificationCode":
@@ -100,6 +104,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "facebook": MessageLookupByLibrary.simpleMessage("فيس بوك"),
         "facebookAd": MessageLookupByLibrary.simpleMessage("إعلان فيسبوك"),
         "features": MessageLookupByLibrary.simpleMessage("الميزات"),
+        "filter": MessageLookupByLibrary.simpleMessage("فلترة"),
         "finalTotal": MessageLookupByLibrary.simpleMessage("المجموع النهائي"),
         "forgotPassword":
             MessageLookupByLibrary.simpleMessage("نسيت كلمة المرور"),
@@ -137,6 +142,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "numberOfBroadcasters":
             MessageLookupByLibrary.simpleMessage("عدد المذيعين"),
         "numberOfMessages": MessageLookupByLibrary.simpleMessage("عدد الرسائل"),
+        "numberOfRegions": MessageLookupByLibrary.simpleMessage("عدد المناطق"),
         "offers": MessageLookupByLibrary.simpleMessage("العروض"),
         "oldOrders": MessageLookupByLibrary.simpleMessage("الطلبات السابقة"),
         "or": MessageLookupByLibrary.simpleMessage("أو"),
@@ -156,15 +162,22 @@ class MessageLookup extends MessageLookupByLibrary {
         "paymentMethod": MessageLookupByLibrary.simpleMessage("طريقة الدفع"),
         "phoneNumber": MessageLookupByLibrary.simpleMessage("رقم الجوال"),
         "place": MessageLookupByLibrary.simpleMessage("المكان"),
+        "pleaseAddTheAppropriateAreasForTheAdvertisingCampaign":
+            MessageLookupByLibrary.simpleMessage(
+                "يرجى إضافة المناطق المناسبة للحملة الإعلانية"),
         "pleaseEnterTheFollowingInformation":
             MessageLookupByLibrary.simpleMessage(
                 "يرجى إدخال المعلومات التالية"),
         "pleaseEnterYourPhoneNumber":
             MessageLookupByLibrary.simpleMessage("يرجى إدخال رقم الجوال"),
+        "pleaseSelectTheProvincesInWhichYouWantToRunAnAdvertisingCampaign":
+            MessageLookupByLibrary.simpleMessage(
+                "يرجى تحديد المقاطعات التي تريد إجراء حملة إعلانية فيها"),
         "presenters": MessageLookupByLibrary.simpleMessage("المقدمين"),
         "price": MessageLookupByLibrary.simpleMessage("سعر"),
         "printPrice": MessageLookupByLibrary.simpleMessage("سعر الطباعة"),
         "programName": MessageLookupByLibrary.simpleMessage("اسم البرنامج"),
+        "province": MessageLookupByLibrary.simpleMessage("المحافظة"),
         "publicationDuration":
             MessageLookupByLibrary.simpleMessage("مدة النشر"),
         "radio": MessageLookupByLibrary.simpleMessage("راديو"),
@@ -212,6 +225,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "thePrice": MessageLookupByLibrary.simpleMessage("السعر"),
         "theRequestHasBeenSuccessfullyInstalled":
             MessageLookupByLibrary.simpleMessage("تم تثبيت الطلب  بنجاح"),
+        "theSpecifiedDateIsNotAvailable":
+            MessageLookupByLibrary.simpleMessage("التاريخ المحدد غير متاح"),
         "totalBeforeTax":
             MessageLookupByLibrary.simpleMessage("المجموع قبل الضريبة"),
         "totalServices": MessageLookupByLibrary.simpleMessage("مجموع الخدمات"),
@@ -226,6 +241,9 @@ class MessageLookup extends MessageLookupByLibrary {
         "youCanChooseASinglePanelOrAGridOfPredefinedPanels":
             MessageLookupByLibrary.simpleMessage(
                 "يمكنك اختيار لوحة طرقية واحدة أو شبكة من اللوحات الطرقية المعرفة مسبقا"),
+        "youCanChooseTheCampaignStartDateFromTheFollowingAvailableDates":
+            MessageLookupByLibrary.simpleMessage(
+                "يمكنك اختيار تاريخ بداية الحملة من التواريخ المتاحة التالية"),
         "youHaveInCart": MessageLookupByLibrary.simpleMessage("لديك في السلة")
       };
 }

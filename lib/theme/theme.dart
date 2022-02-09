@@ -645,45 +645,45 @@ ThemeData lightTheme = ThemeData(
   /// 50
   /// A set of thirteen colors that can be used to configure the
   /// properties of most components.
-  colorScheme: const ColorScheme(
+  colorScheme: ColorScheme(
     /// Theme.of(context).colorScheme.primary
-    primary: Color(0xFFFBBB33),
+    primary: const Color(0xFFFBBB33),
 
     /// Theme.of(context).colorScheme.secondary
-    secondary: Color(0xFFEA9F00),
+    secondary: const Color(0xFFEA9F00),
 
     /// Theme.of(context).colorScheme.primaryVariant
-    primaryVariant: Color(0xFF022342),
+    primaryVariant: const Color(0xFF707070),
 
     /// Theme.of(context).colorScheme.secondaryVariant
-    secondaryVariant: Color(0xFFF9F6EE),
+    secondaryVariant: const Color(0xFF707070),
 
     /// Theme.of(context).colorScheme.brightness
     brightness: Brightness.light,
 
     /// Theme.of(context).colorScheme.background
-    background: Color(0xFFFAFAFA),
+    background: const Color(0xFFFAFAFA),
 
     /// Theme.of(context).colorScheme.error
     error: Colors.red,
 
     /// Theme.of(context).colorScheme.onBackground
-    onBackground: Color(0xFF022342),
+    onBackground: const Color(0xFF022342),
 
     /// Theme.of(context).colorScheme.onError
     onError: Colors.red,
 
     /// Theme.of(context).colorScheme.onPrimary
-    onPrimary: Color(0xFFFFFFFF),
+    onPrimary: const Color(0xFFFFFFFF),
 
     /// Theme.of(context).colorScheme.onSecondary
-    onSecondary: Color(0xFFF9F6EE),
+    onSecondary: const Color(0xFFF9F6EE),
 
     /// Theme.of(context).colorScheme.onSurface
-    onSurface: Color(0xFFFFFFFF),
+    onSurface: const Color(0xFFFFFFFF),
 
     /// Theme.of(context).colorScheme.surface
-    surface: Color(0xFFF9F6EE),
+    surface: Colors.white.withOpacity(0.5),
   ),
 
   /// 51

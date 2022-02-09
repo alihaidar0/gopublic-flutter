@@ -3,16 +3,23 @@ import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../../generated/l10n.dart';
 import '../../../../utils/device_config.dart';
-import '../../../widgets/counter_widget.dart';
-import '../../../widgets/date_picker_widget.dart';
+import '../../../widgets/province_widget.dart';
 import '../../../widgets/stepper_widget.dart';
 import '../../../widgets/submit_button.dart';
+import 'oaodw_select_places_widget.dart';
 
-class PODWCampaignDateScreen extends StatelessWidget {
-  const PODWCampaignDateScreen({Key? key}) : super(key: key);
+class OAODWCampaignPlacesScreen extends StatelessWidget {
+  const OAODWCampaignPlacesScreen({Key? key}) : super(key: key);
 
   @override
   Widget build(BuildContext context) {
+    final List<String> provinces = [
+      'دمشق',
+      'ريف دمشق',
+      'حلب',
+      'طرطوس',
+      'حماه',
+    ];
     final deviceData = DeviceData.init(context);
     return SafeArea(
       child: Scaffold(
@@ -76,7 +83,7 @@ class PODWCampaignDateScreen extends StatelessWidget {
               children: [
                 StepperWidget(
                   totalNum: 4,
-                  currentNum: 2,
+                  currentNum: 3,
                   names: [
                     S.of(context).campaignType,
                     S.of(context).campaignStartDate,
@@ -87,43 +94,35 @@ class PODWCampaignDateScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 10),
                 Text(
-                  S.of(context).selectTheStartDateOfTheAdvertisingCampaign +
-                      ':',
+                  S.of(context).campaignLocations + ':',
                   style: Theme.of(context).primaryTextTheme.headline1,
                 ),
-                const SizedBox(height: 5),
+                const SizedBox(height: 10),
                 Text(
                   S
                       .of(context)
-                      .youCanChooseASinglePanelOrAGridOfPredefinedPanels,
+                      .pleaseSelectTheProvincesInWhichYouWantToRunAnAdvertisingCampaign,
                   style: Theme.of(context).textTheme.headline6,
                 ),
                 const SizedBox(height: 25),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  crossAxisAlignment: CrossAxisAlignment.center,
-                  children: [
-                    Text(
-                      S.of(context).campaignStartDate + ':',
-                      style: Theme.of(context).textTheme.headline3,
-                    ),
-                    DatePickerWidget(
-                      deliveryDay: DateTime.now(),
-                      onChanged: (deliveryDay) {},
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 20),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  crossAxisAlignment: CrossAxisAlignment.center,
-                  children: [
-                    Text(
-                      S.of(context).campaignDuration + ':',
-                      style: Theme.of(context).textTheme.headline3,
-                    ),
-                    const CounterWidget(),
-                  ],
+                Center(
+                  child: Wrap(
+                    alignment: WrapAlignment.start,
+                    crossAxisAlignment: WrapCrossAlignment.start,
+                    spacing: 10.0,
+                    children:
+                    List<Widget>.generate(provinces.length, (int index) {
+                      return GestureDetector(
+                        onTap: () {},
+                        child: ProvinceWidget(
+                          province: provinces[index],
+                          pressed: index == 1 || index == 3 || index == 4
+                              ? true
+                              : false,
+                        ),
+                      );
+                    }),
+                  ),
                 ),
                 const SizedBox(height: 20),
                 Row(
@@ -132,7 +131,9 @@ class PODWCampaignDateScreen extends StatelessWidget {
                   children: [
                     SubmitButton(onPressed: () {}, text: S.of(context).confirm),
                   ],
-                )
+                ),
+                const SizedBox(height: 20),
+                const OAODWSelectPlacesWidget(),
               ],
             ),
           ),

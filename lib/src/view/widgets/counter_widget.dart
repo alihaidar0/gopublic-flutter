@@ -1,7 +1,16 @@
 import 'package:flutter/material.dart';
 
 class CounterWidget extends StatelessWidget {
-  const CounterWidget({Key? key}) : super(key: key);
+  final VoidCallback increment;
+  final VoidCallback decrement;
+  final int duration;
+
+  const CounterWidget({
+    Key? key,
+    required this.increment,
+    required this.decrement,
+    required this.duration,
+  }) : super(key: key);
 
   @override
   Widget build(BuildContext context) {
@@ -25,11 +34,11 @@ class CounterWidget extends StatelessWidget {
               color: Theme.of(context).colorScheme.primary,
             ),
             padding: EdgeInsets.zero,
-            onPressed: () {},
+            onPressed: increment,
           ),
           Center(
             child: Text(
-              '90',
+              duration.toString(),
               style: Theme.of(context).textTheme.headline4,
             ),
           ),
@@ -40,7 +49,7 @@ class CounterWidget extends StatelessWidget {
               color: Theme.of(context).colorScheme.primary,
             ),
             padding: EdgeInsets.zero,
-            onPressed: () {},
+            onPressed: decrement,
           ),
         ],
       ),

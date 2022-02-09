@@ -1,12 +1,15 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../../generated/l10n.dart';
 import '../../../../utils/device_config.dart';
 import '../../../widgets/counter_widget.dart';
 import '../../../widgets/date_picker_widget.dart';
+import '../../../widgets/invalid_date_widget.dart';
 import '../../../widgets/stepper_widget.dart';
 import '../../../widgets/submit_button.dart';
+import '../bloc/grid_outdoor_wizard_bloc.dart';
 
 class GODWCampaignDateScreen extends StatelessWidget {
   const GODWCampaignDateScreen({Key? key}) : super(key: key);
@@ -107,9 +110,17 @@ class GODWCampaignDateScreen extends StatelessWidget {
                       S.of(context).campaignStartDate + ':',
                       style: Theme.of(context).textTheme.headline3,
                     ),
-                    DatePickerWidget(
-                      deliveryDay: DateTime.now(),
-                      onChanged: (deliveryDay) {},
+                    BlocBuilder<GridOutdoorWizardBloc, GridOutdoorWizardState>(
+                      builder: (context, gridOutdoorWizardState) {
+                        return DatePickerWidget(
+                          deliveryDay: gridOutdoorWizardState.date,
+                          onChanged: (deliveryDay) {
+                            context
+                                .read<GridOutdoorWizardBloc>()
+                                .add(ChangeDateEvent(date: deliveryDay));
+                          },
+                        );
+                      },
                     ),
                   ],
                 ),
@@ -122,7 +133,23 @@ class GODWCampaignDateScreen extends StatelessWidget {
                       S.of(context).campaignDuration + ':',
                       style: Theme.of(context).textTheme.headline3,
                     ),
-                    const CounterWidget(),
+                    BlocBuilder<GridOutdoorWizardBloc, GridOutdoorWizardState>(
+                      builder: (context, gridOutdoorWizardState) {
+                        return CounterWidget(
+                          duration: gridOutdoorWizardState.duration,
+                          increment: () {
+                            context
+                                .read<GridOutdoorWizardBloc>()
+                                .add(IncrementEvent());
+                          },
+                          decrement: () {
+                            context
+                                .read<GridOutdoorWizardBloc>()
+                                .add(DecrementEvent());
+                          },
+                        );
+                      },
+                    ),
                   ],
                 ),
                 const SizedBox(height: 20),
@@ -132,7 +159,43 @@ class GODWCampaignDateScreen extends StatelessWidget {
                   children: [
                     SubmitButton(onPressed: () {}, text: S.of(context).confirm),
                   ],
-                )
+                ),
+                BlocBuilder<GridOutdoorWizardBloc, GridOutdoorWizardState>(
+                  builder: (context, gridOutdoorWizardState) {
+                    return InvalidDateWidgets(
+                      chosen: 1,
+                      invalidDate: DateTime.now(),
+                      dates: [
+                        DateTime.now(),
+                        DateTime.now(),
+                        DateTime.now(),
+                        DateTime.now(),
+                        DateTime.now(),
+                      ],
+                      areas: const [
+                        'دمشق - ريف دمشق - حلب ',
+                        'دمشق - ريف دمشق - حلب - طرطوس - اللاذقية - حماه - حمص ',
+                        'دمشق - ريف دمشق - حماه - حمص ',
+                        'دمشق - ريف دمشق - حلب - طرطوس - حماه - حمص - حماه - حمص - حماه - حمص ',
+                        'دمشق - ريف دمشق - حلب ',
+                      ],
+                      onPressed: (index) {},
+                    );
+                  },
+                ),
+                const SizedBox(height: 20),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.center,
+                  children: [
+                    SubmitButton(
+                        onPressed: () {
+                          Navigator.of(context)
+                              .pushNamed('/godwCampaignPlacesScreen');
+                        },
+                        text: S.of(context).next),
+                  ],
+                ),
               ],
             ),
           ),

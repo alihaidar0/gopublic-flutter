@@ -15,7 +15,7 @@ class OffersCarouselItemWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       decoration: BoxDecoration(
-        color: Theme.of(context).primaryColor,
+        color: Theme.of(context).colorScheme.onPrimary,
         borderRadius: const BorderRadius.all(Radius.circular(15.0)),
       ),
       child: ClipRRect(

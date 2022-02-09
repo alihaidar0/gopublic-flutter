@@ -22,9 +22,14 @@ import 'src/view/home_page/bloc/home_page_bloc.dart';
 import 'src/view/home_page/orders_screen/order_details_screen/widgets/order_details_screen.dart';
 import 'src/view/home_page/widgets/home_page.dart';
 import 'src/view/offers_screen/widgets/offers_screen.dart';
-import 'src/view/outdoor_wizard/widgets/outdoor_wizard_screen.dart';
+import 'src/view/outdoor_wizard/grid_outdoor_wizard/bloc/grid_outdoor_wizard_bloc.dart';
 import 'src/view/outdoor_wizard/grid_outdoor_wizard/widgets/godw_campaign_date_screen.dart';
-import 'src/view/outdoor_wizard/panel_outdoor_wizard/widgets/podw_campaign_date_screen.dart';
+import 'src/view/outdoor_wizard/grid_outdoor_wizard/widgets/godw_campaign_places_Screen.dart';
+import 'src/view/outdoor_wizard/one_ad_outdoor_wizard/bloc/one_ad_outdoor_wizard_bloc.dart';
+import 'src/view/outdoor_wizard/one_ad_outdoor_wizard/widgets/oaodw_campaign_date_screen.dart';
+import 'src/view/outdoor_wizard/one_ad_outdoor_wizard/widgets/oaodw_campaign_items_screen.dart';
+import 'src/view/outdoor_wizard/one_ad_outdoor_wizard/widgets/oaodw_campaign_places_screen.dart';
+import 'src/view/outdoor_wizard/widgets/outdoor_wizard_screen.dart';
 import 'src/view/splash_screen/bloc/splash_screen_bloc.dart';
 import 'src/view/splash_screen/widgets/splash_screen.dart';
 
@@ -45,6 +50,12 @@ class AppRouter {
 
   /// settingsScreen
   final _settingsScreenBloc = SettingsBloc();
+
+  /// GODWCampaignDateScreen
+  final _gridOutdoorWizardBloc = GridOutdoorWizardBloc();
+
+  /// OAODWCampaignDateScreen
+  final _oneAdOutdoorWizardBloc = OneAdOutdoorWizardBloc();
 
   Route onGenerateRoute(RouteSettings settings) {
     final args = settings.arguments;
@@ -146,11 +157,38 @@ class AppRouter {
         );
       case '/godwCampaignDateScreen':
         return MaterialPageRoute(
-          builder: (_) => const GODWCampaignDateScreen(),
+          builder: (_) => BlocProvider.value(
+            value: _gridOutdoorWizardBloc,
+            child: const GODWCampaignDateScreen(),
+          ),
         );
-      case '/podwCampaignDateScreen':
+      case '/godwCampaignPlacesScreen':
         return MaterialPageRoute(
-          builder: (_) => const PODWCampaignDateScreen(),
+          builder: (_) => BlocProvider.value(
+            value: _gridOutdoorWizardBloc,
+            child: const GODWCampaignPlacesScreen(),
+          ),
+        );
+      case '/oaodwCampaignDateScreen':
+        return MaterialPageRoute(
+          builder: (_) => BlocProvider.value(
+            value: _oneAdOutdoorWizardBloc,
+            child: const OAODWCampaignDateScreen(),
+          ),
+        );
+      case '/oaodwCampaignPlacesScreen':
+        return MaterialPageRoute(
+          builder: (_) => BlocProvider.value(
+            value: _gridOutdoorWizardBloc,
+            child: const OAODWCampaignPlacesScreen(),
+          ),
+        );
+      case '/oaodwCampaignItemsScreen':
+        return MaterialPageRoute(
+          builder: (_) => BlocProvider.value(
+            value: _oneAdOutdoorWizardBloc,
+            child: const OAODWCampaignItemsScreen(),
+          ),
         );
       default:
         return MaterialPageRoute(
@@ -173,5 +211,6 @@ class AppRouter {
     _forgetPasswordBloc.close();
     _resetPasswordBloc.close();
     _settingsScreenBloc.close();
+    _gridOutdoorWizardBloc.close();
   }
 }
