@@ -26,6 +26,7 @@
   "changePassword": "تغيير كلمة المرور",
   "chooseAPaymentMethod": "اختر طريقة الدفع",
   "chooseTheTypeOfAdvertisement": "اختر نوع الإعلان",
+  "complete": "تم",
   "confirm": "تأكيد",
   "confirmIdentity": "تأكيد الهوية",
   "confirmPassword": "تأكيد كلمة المرور",
@@ -148,6 +149,7 @@
   "tapAgainToLeave": "أنقر مرة أخرى للمغادرة",
   "termsAndConditions": "الأحكام والشروط",
   "theCodeWasSentToPhoneNumber": "تم إرسال الرمز للرقم",
+  "theFilter": "الفلترة",
   "theNumber": "العدد",
   "thePrice": "السعر",
   "theRequestHasBeenSuccessfullyInstalled": "تم تثبيت الطلب  بنجاح",
@@ -163,5 +165,10 @@
   "webSiteName": "اسم الموقع",
   "youCanChooseASinglePanelOrAGridOfPredefinedPanels": "يمكنك اختيار لوحة طرقية واحدة أو شبكة من اللوحات الطرقية المعرفة مسبقا",
   "youCanChooseTheCampaignStartDateFromTheFollowingAvailableDates": "يمكنك اختيار تاريخ بداية الحملة من التواريخ المتاحة التالية",
-  "youHaveInCart": "لديك في السلة"
+  "youHaveInCart": "لديك في السلة",
+  "byType": "حسب النوع",
+  "byRegion": "حسب المنطقة",
+  "orderReview": "مراجعة الطلب",
+  "pleaseReviewTheOrderAndMakeSureOfAllTheInformationBeforeAddingToCart": "يرجى مراجعة الطلب  والتأكد من كافة المعلومات قبل الإضافة السلة",
+  "addToCart": "إضافة إلى سلة الطلبات"
 }

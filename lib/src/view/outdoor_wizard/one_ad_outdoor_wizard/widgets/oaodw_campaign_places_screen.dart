@@ -38,7 +38,10 @@ class OAODWCampaignPlacesScreen extends StatelessWidget {
               width: 25,
             ),
             onPressed: () {
-              Navigator.of(context).pushNamed('/homePage');
+              Navigator.of(context).pushNamedAndRemoveUntil(
+                '/homePage',
+                (Route<dynamic> route) => false,
+              );
             },
           ),
           actions: [
@@ -111,7 +114,7 @@ class OAODWCampaignPlacesScreen extends StatelessWidget {
                     crossAxisAlignment: WrapCrossAlignment.start,
                     spacing: 10.0,
                     children:
-                    List<Widget>.generate(provinces.length, (int index) {
+                        List<Widget>.generate(provinces.length, (int index) {
                       return GestureDetector(
                         onTap: () {},
                         child: ProvinceWidget(

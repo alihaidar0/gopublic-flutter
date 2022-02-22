@@ -9,7 +9,6 @@ import 'outdoor_order_widget.dart';
 import 'radio_order_widget.dart';
 import 'sms_order_widget.dart';
 
-
 class OrderDetailsScreen extends StatelessWidget {
   final int orderNumber;
 
@@ -38,7 +37,10 @@ class OrderDetailsScreen extends StatelessWidget {
               width: 25,
             ),
             onPressed: () {
-              Navigator.of(context).pushNamed('/homePage');
+              Navigator.of(context).pushNamedAndRemoveUntil(
+                '/homePage',
+                (Route<dynamic> route) => false,
+              );
             },
           ),
           actions: [

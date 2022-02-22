@@ -22,7 +22,10 @@ class NotificationsScreen extends StatelessWidget {
               width: 25,
             ),
             onPressed: () {
-              Navigator.of(context).pushNamed('/homePage');
+              Navigator.of(context).pushNamedAndRemoveUntil(
+                '/homePage',
+                (Route<dynamic> route) => false,
+              );
             },
           ),
           actions: [

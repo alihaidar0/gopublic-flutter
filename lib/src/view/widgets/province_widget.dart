@@ -15,9 +15,7 @@ class ProvinceWidget extends StatelessWidget {
     return Container(
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(15),
-        border: Border.all(
-          color: Theme.of(context).colorScheme.secondary
-        ),
+        border: Border.all(color: Theme.of(context).colorScheme.secondary),
         color: pressed
             ? Theme.of(context).colorScheme.primary
             : Colors.transparent,

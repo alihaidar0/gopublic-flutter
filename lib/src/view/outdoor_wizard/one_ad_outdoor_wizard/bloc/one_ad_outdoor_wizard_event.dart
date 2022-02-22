@@ -7,8 +7,9 @@ abstract class OneAdOutdoorWizardEvent extends Equatable {
   List<Object?> get props => [];
 }
 
-class ChangeDateEvent extends OneAdOutdoorWizardEvent{
+class ChangeDateEvent extends OneAdOutdoorWizardEvent {
   final DateTime date;
+
   const ChangeDateEvent({required this.date});
 
   @override

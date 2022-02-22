@@ -73,7 +73,10 @@ class _SignInFormState extends State<SignInForm> {
             builder: (context, state) {
               return SubmitButton(
                 onPressed: () {
-                  Navigator.of(context).pushNamed('/homePage');
+                  Navigator.of(context).pushNamedAndRemoveUntil(
+                    '/homePage',
+                    (Route<dynamic> route) => false,
+                  );
                 },
                 text: S.of(context).login,
               );

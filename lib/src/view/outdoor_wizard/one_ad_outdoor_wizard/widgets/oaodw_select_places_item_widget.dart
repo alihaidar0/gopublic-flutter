@@ -43,11 +43,11 @@ class OAODWSelectPlacesItemWidget extends StatelessWidget {
             ),
             areas.isNotEmpty
                 ? Text(
-              S.of(context).numberOfRegions +
-                  ": " +
-                  areas.length.toString(),
-              style: Theme.of(context).textTheme.headline6,
-            )
+                    S.of(context).numberOfRegions +
+                        ": " +
+                        areas.length.toString(),
+                    style: Theme.of(context).textTheme.headline6,
+                  )
                 : const SizedBox(),
           ],
         ),

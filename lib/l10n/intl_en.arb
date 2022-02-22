@@ -26,6 +26,7 @@
   "changePassword": "Change password",
   "chooseAPaymentMethod": "Choose a payment method",
   "chooseTheTypeOfAdvertisement": "Choose the type of advertisement",
+  "complete": "Complete",
   "confirm": "Confirm",
   "confirmIdentity": "confirm identity",
   "confirmPassword": "confirm password",
@@ -148,6 +149,7 @@
   "tapAgainToLeave": "Tap again to leave",
   "termsAndConditions": "terms and conditions",
   "theCodeWasSentToPhoneNumber": "The code was sent to phone number",
+  "theFilter": "Filter",
   "theNumber": "the number",
   "thePrice": "The price",
   "theRequestHasBeenSuccessfullyInstalled": "The request has been successfully installed",
@@ -163,5 +165,10 @@
   "webSiteName": "Web site name",
   "youCanChooseASinglePanelOrAGridOfPredefinedPanels": "You can choose a single panel or a grid of predefined panels",
   "youCanChooseTheCampaignStartDateFromTheFollowingAvailableDates": "You can choose the campaign start date from the following available dates",
-  "youHaveInCart": "You have in cart"
+  "youHaveInCart": "You have in cart",
+  "byType": "By type",
+  "byRegion": "by region",
+  "orderReview": "Order Review",
+  "pleaseReviewTheOrderAndMakeSureOfAllTheInformationBeforeAddingToCart": "Please review the order and make sure of all the information before adding to cart",
+  "addToCart": "Add to cart"
 }

@@ -15,9 +15,7 @@ class AreaWidget extends StatelessWidget {
     return Container(
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(15),
-        border: Border.all(
-            color: Theme.of(context).colorScheme.primary
-        ),
+        border: Border.all(color: Theme.of(context).colorScheme.primary),
       ),
       padding: const EdgeInsets.symmetric(vertical: 3, horizontal: 10),
       margin: const EdgeInsets.symmetric(vertical: 5),

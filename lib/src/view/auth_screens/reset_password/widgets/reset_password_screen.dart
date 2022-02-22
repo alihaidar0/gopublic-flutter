@@ -73,7 +73,10 @@ class ResetPasswordScreen extends StatelessWidget {
                       return SubmitButton(
                         onPressed: state.status.isValidated
                             ? () {
-                                Navigator.of(context).pushNamed('/homePage');
+                                Navigator.of(context).pushNamedAndRemoveUntil(
+                                  '/homePage',
+                                  (Route<dynamic> route) => false,
+                                );
                               }
                             : null,
                         text: S.of(context).confirmPassword,

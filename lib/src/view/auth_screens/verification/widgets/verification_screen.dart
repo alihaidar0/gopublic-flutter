@@ -61,7 +61,10 @@ class VerificationScreen extends StatelessWidget {
                 Center(
                   child: SubmitButton(
                     onPressed: () {
-                      Navigator.of(context).pushNamed('/homePage');
+                      Navigator.of(context).pushNamedAndRemoveUntil(
+                        '/homePage',
+                        (Route<dynamic> route) => false,
+                      );
                     },
                     text: S.of(context).confirmVerificationCode,
                   ),

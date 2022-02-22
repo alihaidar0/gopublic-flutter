@@ -29,6 +29,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "adPlaces": MessageLookupByLibrary.simpleMessage("أماكن الإعلانات"),
         "adRecording": MessageLookupByLibrary.simpleMessage("تسجيل إعلاني"),
         "adType": MessageLookupByLibrary.simpleMessage("نوع الإعلان"),
+        "addToCart":
+            MessageLookupByLibrary.simpleMessage("إضافة إلى سلة الطلبات"),
         "additionalDetails":
             MessageLookupByLibrary.simpleMessage("تفاصيل إضافية"),
         "ads": MessageLookupByLibrary.simpleMessage("الإعلانات"),
@@ -41,6 +43,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "backToMain": MessageLookupByLibrary.simpleMessage("عودة إلى الرئيسية"),
         "bill": MessageLookupByLibrary.simpleMessage("فاتورة"),
         "billDetails": MessageLookupByLibrary.simpleMessage("تفاصيل الفاتورة"),
+        "byRegion": MessageLookupByLibrary.simpleMessage("حسب المنطقة"),
+        "byType": MessageLookupByLibrary.simpleMessage("حسب النوع"),
         "campaign": MessageLookupByLibrary.simpleMessage("الحملة"),
         "campaignDuration": MessageLookupByLibrary.simpleMessage("مدة الحملة"),
         "campaignLocations":
@@ -58,6 +62,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("اختر طريقة الدفع"),
         "chooseTheTypeOfAdvertisement":
             MessageLookupByLibrary.simpleMessage("اختر نوع الإعلان"),
+        "complete": MessageLookupByLibrary.simpleMessage("تم"),
         "confirm": MessageLookupByLibrary.simpleMessage("تأكيد"),
         "confirmIdentity": MessageLookupByLibrary.simpleMessage("تأكيد الهوية"),
         "confirmPassword":
@@ -151,6 +156,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "orderDetails": MessageLookupByLibrary.simpleMessage("تفاصيل الطلب"),
         "orderNumber": MessageLookupByLibrary.simpleMessage("رقم الطلب"),
         "orderPrice": MessageLookupByLibrary.simpleMessage("سعر الطلب"),
+        "orderReview": MessageLookupByLibrary.simpleMessage("مراجعة الطلب"),
         "orderStatus": MessageLookupByLibrary.simpleMessage("حالة الطلب"),
         "orders": MessageLookupByLibrary.simpleMessage("الطلبات"),
         "outdoor": MessageLookupByLibrary.simpleMessage("طرقي"),
@@ -170,6 +176,9 @@ class MessageLookup extends MessageLookupByLibrary {
                 "يرجى إدخال المعلومات التالية"),
         "pleaseEnterYourPhoneNumber":
             MessageLookupByLibrary.simpleMessage("يرجى إدخال رقم الجوال"),
+        "pleaseReviewTheOrderAndMakeSureOfAllTheInformationBeforeAddingToCart":
+            MessageLookupByLibrary.simpleMessage(
+                "يرجى مراجعة الطلب  والتأكد من كافة المعلومات قبل الإضافة السلة"),
         "pleaseSelectTheProvincesInWhichYouWantToRunAnAdvertisingCampaign":
             MessageLookupByLibrary.simpleMessage(
                 "يرجى تحديد المقاطعات التي تريد إجراء حملة إعلانية فيها"),
@@ -221,6 +230,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("الأحكام والشروط"),
         "theCodeWasSentToPhoneNumber":
             MessageLookupByLibrary.simpleMessage("تم إرسال الرمز للرقم"),
+        "theFilter": MessageLookupByLibrary.simpleMessage("الفلترة"),
         "theNumber": MessageLookupByLibrary.simpleMessage("العدد"),
         "thePrice": MessageLookupByLibrary.simpleMessage("السعر"),
         "theRequestHasBeenSuccessfullyInstalled":

@@ -36,12 +36,6 @@ ThemeData lightTheme = ThemeData(
   /// This is the background color of major parts of the app like toolbar`s,
   /// tab bars, appbar, and many more.
   primaryColor: Colors.white,
-  // primaryColor: const Color(0xFFFBBB33),
-
-  /// 5
-  /// This is the brightness of the primary color. It is used to determine
-  /// the color of text and icons placed on the top of the primary color.
-  primaryColorBrightness: Brightness.light,
 
   /// 6
   /// This is a lighter version of primaryColor.
@@ -652,12 +646,6 @@ ThemeData lightTheme = ThemeData(
     /// Theme.of(context).colorScheme.secondary
     secondary: const Color(0xFFEA9F00),
 
-    /// Theme.of(context).colorScheme.primaryVariant
-    primaryVariant: const Color(0xFF707070),
-
-    /// Theme.of(context).colorScheme.secondaryVariant
-    secondaryVariant: const Color(0xFF707070),
-
     /// Theme.of(context).colorScheme.brightness
     brightness: Brightness.light,
 
@@ -769,11 +757,6 @@ ThemeData darkTheme = ThemeData(
   /// This is the background color of major parts of the app like toolbars,
   /// tab bars, appbar, and many more.
   primaryColor: const Color(0xFFFBBB33),
-
-  /// 5
-  /// This is the brightness of the primary color. It is used to determine
-  /// the color of text and icons placed on the top of the primary color.
-  primaryColorBrightness: Brightness.light,
 
   /// 6
   /// This is a lighter version of primaryColor.
@@ -1063,9 +1046,7 @@ ThemeData darkTheme = ThemeData(
   /// properties of most components.
   colorScheme: const ColorScheme(
     primary: Color(0xffEDD5B3),
-    primaryVariant: Color(0x1aF5E0C3),
     secondary: Color(0xffC9A87C),
-    secondaryVariant: Color(0xaaC9A87C),
     brightness: Brightness.light,
     background: Color(0xffB5BFD3),
     error: Colors.red,

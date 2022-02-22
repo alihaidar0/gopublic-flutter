@@ -2,7 +2,6 @@ import 'package:bloc/bloc.dart';
 import 'package:equatable/equatable.dart';
 
 part 'grid_outdoor_wizard_event.dart';
-
 part 'grid_outdoor_wizard_state.dart';
 
 class GridOutdoorWizardBloc

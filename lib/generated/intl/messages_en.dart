@@ -29,6 +29,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "adPlaces": MessageLookupByLibrary.simpleMessage("Ad places"),
         "adRecording": MessageLookupByLibrary.simpleMessage("Ad recording"),
         "adType": MessageLookupByLibrary.simpleMessage("Ad type"),
+        "addToCart": MessageLookupByLibrary.simpleMessage("Add to cart"),
         "additionalDetails":
             MessageLookupByLibrary.simpleMessage("Additional details"),
         "ads": MessageLookupByLibrary.simpleMessage("Ads"),
@@ -41,6 +42,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "backToMain": MessageLookupByLibrary.simpleMessage("Back to main"),
         "bill": MessageLookupByLibrary.simpleMessage("Bill"),
         "billDetails": MessageLookupByLibrary.simpleMessage("Bill details"),
+        "byRegion": MessageLookupByLibrary.simpleMessage("by region"),
+        "byType": MessageLookupByLibrary.simpleMessage("By type"),
         "campaign": MessageLookupByLibrary.simpleMessage("Campaign"),
         "campaignDuration":
             MessageLookupByLibrary.simpleMessage("Campaign duration"),
@@ -59,6 +62,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("Choose a payment method"),
         "chooseTheTypeOfAdvertisement": MessageLookupByLibrary.simpleMessage(
             "Choose the type of advertisement"),
+        "complete": MessageLookupByLibrary.simpleMessage("Complete"),
         "confirm": MessageLookupByLibrary.simpleMessage("Confirm"),
         "confirmIdentity":
             MessageLookupByLibrary.simpleMessage("confirm identity"),
@@ -157,6 +161,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "orderDetails": MessageLookupByLibrary.simpleMessage("Order Details"),
         "orderNumber": MessageLookupByLibrary.simpleMessage("Order number"),
         "orderPrice": MessageLookupByLibrary.simpleMessage("Order price"),
+        "orderReview": MessageLookupByLibrary.simpleMessage("Order Review"),
         "orderStatus": MessageLookupByLibrary.simpleMessage("Order status"),
         "orders": MessageLookupByLibrary.simpleMessage("Orders"),
         "outdoor": MessageLookupByLibrary.simpleMessage("Outdoor"),
@@ -176,6 +181,9 @@ class MessageLookup extends MessageLookupByLibrary {
                 "Please enter the following information"),
         "pleaseEnterYourPhoneNumber": MessageLookupByLibrary.simpleMessage(
             "Please enter your phone number"),
+        "pleaseReviewTheOrderAndMakeSureOfAllTheInformationBeforeAddingToCart":
+            MessageLookupByLibrary.simpleMessage(
+                "Please review the order and make sure of all the information before adding to cart"),
         "pleaseSelectTheProvincesInWhichYouWantToRunAnAdvertisingCampaign":
             MessageLookupByLibrary.simpleMessage(
                 "Please select the provinces in which you want to run an advertising campaign"),
@@ -229,6 +237,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("terms and conditions"),
         "theCodeWasSentToPhoneNumber": MessageLookupByLibrary.simpleMessage(
             "The code was sent to phone number"),
+        "theFilter": MessageLookupByLibrary.simpleMessage("Filter"),
         "theNumber": MessageLookupByLibrary.simpleMessage("the number"),
         "thePrice": MessageLookupByLibrary.simpleMessage("The price"),
         "theRequestHasBeenSuccessfullyInstalled":

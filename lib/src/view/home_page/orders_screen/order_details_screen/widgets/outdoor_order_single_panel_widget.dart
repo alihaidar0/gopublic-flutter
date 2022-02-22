@@ -3,6 +3,7 @@ import 'package:intl/intl.dart';
 
 import '../../../../../../generated/l10n.dart';
 import '../../../../../utils/helper.dart';
+
 class OutdoorOrderSinglePanelWidget extends StatelessWidget {
   const OutdoorOrderSinglePanelWidget({Key? key}) : super(key: key);
 

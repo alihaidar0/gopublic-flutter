@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../generated/l10n.dart';
 import '../bloc/my_profile_screen_bloc.dart';
+
 class MyProfileNameInput extends StatelessWidget {
   const MyProfileNameInput({Key? key}) : super(key: key);
 

@@ -60,7 +60,9 @@ class SelectedAdsCarouselItemWidget extends StatelessWidget {
                         color: Theme.of(context).colorScheme.onPrimary,
                       ),
                       padding: EdgeInsets.zero,
-                      onPressed: () {onTap(image);},
+                      onPressed: () {
+                        onTap(image);
+                      },
                     ),
                   ),
                 ],

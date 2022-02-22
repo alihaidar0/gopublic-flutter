@@ -29,6 +29,7 @@ import 'src/view/outdoor_wizard/one_ad_outdoor_wizard/bloc/one_ad_outdoor_wizard
 import 'src/view/outdoor_wizard/one_ad_outdoor_wizard/widgets/oaodw_campaign_date_screen.dart';
 import 'src/view/outdoor_wizard/one_ad_outdoor_wizard/widgets/oaodw_campaign_items_screen.dart';
 import 'src/view/outdoor_wizard/one_ad_outdoor_wizard/widgets/oaodw_campaign_places_screen.dart';
+import 'src/view/outdoor_wizard/one_ad_outdoor_wizard/widgets/oaodw_review_screen.dart';
 import 'src/view/outdoor_wizard/widgets/outdoor_wizard_screen.dart';
 import 'src/view/splash_screen/bloc/splash_screen_bloc.dart';
 import 'src/view/splash_screen/widgets/splash_screen.dart';
@@ -179,7 +180,7 @@ class AppRouter {
       case '/oaodwCampaignPlacesScreen':
         return MaterialPageRoute(
           builder: (_) => BlocProvider.value(
-            value: _gridOutdoorWizardBloc,
+            value: _oneAdOutdoorWizardBloc,
             child: const OAODWCampaignPlacesScreen(),
           ),
         );
@@ -188,6 +189,13 @@ class AppRouter {
           builder: (_) => BlocProvider.value(
             value: _oneAdOutdoorWizardBloc,
             child: const OAODWCampaignItemsScreen(),
+          ),
+        );
+      case '/oaodwReviewScreen':
+        return MaterialPageRoute(
+          builder: (_) => BlocProvider.value(
+            value: _oneAdOutdoorWizardBloc,
+            child: const OAODWReviewScreen(),
           ),
         );
       default:

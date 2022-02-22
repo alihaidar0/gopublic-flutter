@@ -320,6 +320,16 @@ class S {
     );
   }
 
+  /// `Complete`
+  String get complete {
+    return Intl.message(
+      'Complete',
+      name: 'complete',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Confirm`
   String get confirm {
     return Intl.message(
@@ -1540,6 +1550,16 @@ class S {
     );
   }
 
+  /// `Filter`
+  String get theFilter {
+    return Intl.message(
+      'Filter',
+      name: 'theFilter',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `the number`
   String get theNumber {
     return Intl.message(
@@ -1695,6 +1715,58 @@ class S {
     return Intl.message(
       'You have in cart',
       name: 'youHaveInCart',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `By type`
+  String get byType {
+    return Intl.message(
+      'By type',
+      name: 'byType',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `by region`
+  String get byRegion {
+    return Intl.message(
+      'by region',
+      name: 'byRegion',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Order Review`
+  String get orderReview {
+    return Intl.message(
+      'Order Review',
+      name: 'orderReview',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please review the order and make sure of all the information before adding to cart`
+  String
+      get pleaseReviewTheOrderAndMakeSureOfAllTheInformationBeforeAddingToCart {
+    return Intl.message(
+      'Please review the order and make sure of all the information before adding to cart',
+      name:
+          'pleaseReviewTheOrderAndMakeSureOfAllTheInformationBeforeAddingToCart',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Add to cart`
+  String get addToCart {
+    return Intl.message(
+      'Add to cart',
+      name: 'addToCart',
       desc: '',
       args: [],
     );

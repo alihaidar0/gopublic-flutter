@@ -152,7 +152,9 @@ class GODWSelectPlacesWidget extends StatelessWidget {
                     Padding(
                       padding: const EdgeInsets.all(8.0),
                       child: SubmitButton(
-                        onPressed: () {Navigator.pop(context);},
+                        onPressed: () {
+                          Navigator.pop(context);
+                        },
                         text: S.of(context).confirm,
                       ),
                     ),

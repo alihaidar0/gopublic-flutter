@@ -2,9 +2,9 @@ import 'package:flutter/material.dart';
 
 import '../../../../../generated/l10n.dart';
 import '../../../../utils/device_config.dart';
+import 'categories_carousel_widget.dart';
 import 'home_banner_Slider_widget.dart';
 import 'offers_carousel_widget.dart';
-import 'categories_carousel_widget.dart';
 
 class MainScreen extends StatelessWidget {
   const MainScreen({Key? key}) : super(key: key);

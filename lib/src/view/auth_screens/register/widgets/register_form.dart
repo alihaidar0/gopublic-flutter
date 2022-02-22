@@ -7,11 +7,11 @@ import '../../../widgets/submit_button.dart';
 import '../bloc/register_bloc.dart';
 import '../bloc/register_confirm_password_visibility_bloc.dart';
 import '../bloc/register_password_visibility_bloc.dart';
-import 'register_name_input.dart';
-import 'register_email_input.dart';
-import 'register_phone_number_input.dart';
-import 'register_password_input.dart';
 import 'register_confirm_password_input.dart';
+import 'register_email_input.dart';
+import 'register_name_input.dart';
+import 'register_password_input.dart';
+import 'register_phone_number_input.dart';
 
 class RegisterForm extends StatefulWidget {
   const RegisterForm({Key? key}) : super(key: key);
