@@ -90,6 +90,16 @@ class S {
     );
   }
 
+  /// `Advertising price`
+  String get adPrice {
+    return Intl.message(
+      'Advertising price',
+      name: 'adPrice',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Ad recording`
   String get adRecording {
     return Intl.message(
@@ -105,6 +115,16 @@ class S {
     return Intl.message(
       'Ad type',
       name: 'adType',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Add to cart`
+  String get addToCart {
+    return Intl.message(
+      'Add to cart',
+      name: 'addToCart',
       desc: '',
       args: [],
     );
@@ -200,6 +220,26 @@ class S {
     );
   }
 
+  /// `by region`
+  String get byRegion {
+    return Intl.message(
+      'by region',
+      name: 'byRegion',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `By type`
+  String get byType {
+    return Intl.message(
+      'By type',
+      name: 'byType',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Campaign`
   String get campaign {
     return Intl.message(
@@ -245,6 +285,16 @@ class S {
     return Intl.message(
       'Campaign type',
       name: 'campaignType',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Car/Hour`
+  String get carHour {
+    return Intl.message(
+      'Car/Hour',
+      name: 'carHour',
       desc: '',
       args: [],
     );
@@ -625,6 +675,16 @@ class S {
     return Intl.message(
       'Features',
       name: 'features',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Field of view`
+  String get fieldOfView {
+    return Intl.message(
+      'Field of view',
+      name: 'fieldOfView',
       desc: '',
       args: [],
     );
@@ -1040,6 +1100,16 @@ class S {
     );
   }
 
+  /// `Order Review`
+  String get orderReview {
+    return Intl.message(
+      'Order Review',
+      name: 'orderReview',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Order status`
   String get orderStatus {
     return Intl.message(
@@ -1175,6 +1245,18 @@ class S {
     return Intl.message(
       'Please enter your phone number',
       name: 'pleaseEnterYourPhoneNumber',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please review the order and make sure of all the information before adding to cart`
+  String
+      get pleaseReviewTheOrderAndMakeSureOfAllTheInformationBeforeAddingToCart {
+    return Intl.message(
+      'Please review the order and make sure of all the information before adding to cart',
+      name:
+          'pleaseReviewTheOrderAndMakeSureOfAllTheInformationBeforeAddingToCart',
       desc: '',
       args: [],
     );
@@ -1325,6 +1407,16 @@ class S {
     return Intl.message(
       'ٌResend',
       name: 'resend',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Review`
+  String get review {
+    return Intl.message(
+      'Review',
+      name: 'review',
       desc: '',
       args: [],
     );
@@ -1580,11 +1672,31 @@ class S {
     );
   }
 
+  /// `The prices`
+  String get thePrices {
+    return Intl.message(
+      'The prices',
+      name: 'thePrices',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `The request has been successfully installed`
   String get theRequestHasBeenSuccessfullyInstalled {
     return Intl.message(
       'The request has been successfully installed',
       name: 'theRequestHasBeenSuccessfullyInstalled',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `The size`
+  String get theSize {
+    return Intl.message(
+      'The size',
+      name: 'theSize',
       desc: '',
       args: [],
     );
@@ -1715,58 +1827,6 @@ class S {
     return Intl.message(
       'You have in cart',
       name: 'youHaveInCart',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `By type`
-  String get byType {
-    return Intl.message(
-      'By type',
-      name: 'byType',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `by region`
-  String get byRegion {
-    return Intl.message(
-      'by region',
-      name: 'byRegion',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Order Review`
-  String get orderReview {
-    return Intl.message(
-      'Order Review',
-      name: 'orderReview',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Please review the order and make sure of all the information before adding to cart`
-  String
-      get pleaseReviewTheOrderAndMakeSureOfAllTheInformationBeforeAddingToCart {
-    return Intl.message(
-      'Please review the order and make sure of all the information before adding to cart',
-      name:
-          'pleaseReviewTheOrderAndMakeSureOfAllTheInformationBeforeAddingToCart',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Add to cart`
-  String get addToCart {
-    return Intl.message(
-      'Add to cart',
-      name: 'addToCart',
       desc: '',
       args: [],
     );

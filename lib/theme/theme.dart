@@ -640,38 +640,89 @@ ThemeData lightTheme = ThemeData(
   /// A set of thirteen colors that can be used to configure the
   /// properties of most components.
   colorScheme: ColorScheme(
-    /// Theme.of(context).colorScheme.primary
-    primary: const Color(0xFFFBBB33),
-
-    /// Theme.of(context).colorScheme.secondary
-    secondary: const Color(0xFFEA9F00),
-
     /// Theme.of(context).colorScheme.brightness
     brightness: Brightness.light,
 
-    /// Theme.of(context).colorScheme.background
-    background: const Color(0xFFFAFAFA),
-
-    /// Theme.of(context).colorScheme.error
-    error: Colors.red,
-
-    /// Theme.of(context).colorScheme.onBackground
-    onBackground: const Color(0xFF022342),
-
-    /// Theme.of(context).colorScheme.onError
-    onError: Colors.red,
+    /// Theme.of(context).colorScheme.primary
+    primary: const Color(0xFFFBBB33),
 
     /// Theme.of(context).colorScheme.onPrimary
     onPrimary: const Color(0xFFFFFFFF),
 
+    /// Theme.of(context).colorScheme.primaryContainer
+    primaryContainer: const Color(0xFF707070),
+
+    /// Theme.of(context).colorScheme.onPrimaryContainer
+    onPrimaryContainer: const Color(0xFF707070),
+
+    /// Theme.of(context).colorScheme.secondary
+    secondary: const Color(0xFFEA9F00),
+
     /// Theme.of(context).colorScheme.onSecondary
     onSecondary: const Color(0xFFF9F6EE),
+
+    /// Theme.of(context).colorScheme.secondaryContainer
+    secondaryContainer: const Color(0xFFEA9F00),
+
+    /// Theme.of(context).colorScheme.onSecondaryContainer
+    onSecondaryContainer: const Color(0xFF707070),
+
+    /// Theme.of(context).colorScheme.tertiary
+    tertiary: const Color(0xFFF9F6EE),
+
+    /// Theme.of(context).colorScheme.onTertiary
+    onTertiary: const Color(0xFFF9F6EE),
+
+    /// Theme.of(context).colorScheme.tertiaryContainer
+    tertiaryContainer: const Color(0xFFF9F6EE),
+
+    /// Theme.of(context).colorScheme.onTertiaryContainer
+    onTertiaryContainer: const Color(0xFFF9F6EE),
+
+    /// Theme.of(context).colorScheme.error
+    error: Colors.red,
+
+    /// Theme.of(context).colorScheme.onError
+    onError: Colors.red,
+
+    /// Theme.of(context).colorScheme.errorContainer
+    errorContainer: Colors.red,
+
+    /// Theme.of(context).colorScheme.onErrorContainer
+    onErrorContainer: Colors.red,
+
+    /// Theme.of(context).colorScheme.background
+    background: const Color(0xFFFAFAFA),
+
+    /// Theme.of(context).colorScheme.onBackground
+    onBackground: const Color(0xFF022342),
+
+    /// Theme.of(context).colorScheme.surface
+    surface: Colors.white.withOpacity(0.5),
 
     /// Theme.of(context).colorScheme.onSurface
     onSurface: const Color(0xFFFFFFFF),
 
-    /// Theme.of(context).colorScheme.surface
-    surface: Colors.white.withOpacity(0.5),
+    /// Theme.of(context).colorScheme.surfaceVariant
+    surfaceVariant: Colors.white.withOpacity(0.5),
+
+    /// Theme.of(context).colorScheme.onSurfaceVariant
+    onSurfaceVariant: Colors.white.withOpacity(0.5),
+
+    /// Theme.of(context).colorScheme.outline
+    outline: const Color(0xFFFFFFFF),
+
+    /// Theme.of(context).colorScheme.shadow
+    shadow: const Color(0xFFFFFFFF),
+
+    /// Theme.of(context).colorScheme.inverseSurface
+    inverseSurface: const Color(0xFFFFFFFF),
+
+    /// Theme.of(context).colorScheme.onInverseSurface
+    onInverseSurface: const Color(0xFFFFFFFF),
+
+    /// Theme.of(context).colorScheme.inversePrimary
+    inversePrimary: const Color(0xFFFFFFFF),
   ),
 
   /// 51

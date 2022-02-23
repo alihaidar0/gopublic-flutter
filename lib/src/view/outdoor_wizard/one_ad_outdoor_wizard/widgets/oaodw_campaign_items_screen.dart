@@ -3,6 +3,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../../generated/l10n.dart';
 import '../../../../utils/device_config.dart';
+import '../../../../utils/helper.dart';
 import '../../../widgets/available_ads_widget.dart';
 import '../../../widgets/item_filter_widget.dart';
 import '../../../widgets/selected_ads_carousel_widget.dart';
@@ -200,13 +201,10 @@ class OAODWCampaignItemsScreen extends StatelessWidget {
                                       backgroundColor: Colors.transparent,
                                       barrierColor:
                                           Theme.of(context).colorScheme.surface,
-                                      builder: (context) => buildSheet(
+                                      builder: (context) => buildSearchSheet(
                                         context,
                                         deviceData.screenHeight,
                                         deviceData.screenWidth,
-                                        Theme.of(context)
-                                            .colorScheme
-                                            .onBackground,
                                         'دمشق',
                                       ),
                                     );
@@ -247,7 +245,23 @@ class OAODWCampaignItemsScreen extends StatelessWidget {
                               title: titles[index],
                               describe: describes[index],
                               price: 300,
-                              onTap: (string) {},
+                              onPlusPressed: () {},
+                              onTap: () {
+                                showModalBottomSheet(
+                                  context: context,
+                                  isScrollControlled: true,
+                                  enableDrag: true,
+                                  backgroundColor: Colors.transparent,
+                                  barrierColor:
+                                      Theme.of(context).colorScheme.surface,
+                                  builder: (context) => buildDetailSheet(
+                                    context,
+                                    deviceData.screenHeight,
+                                    deviceData.screenWidth,
+                                    'دمشق',
+                                  ),
+                                );
+                              },
                             );
                           }),
                         ),
@@ -282,8 +296,8 @@ class OAODWCampaignItemsScreen extends StatelessWidget {
     );
   }
 
-  Widget buildSheet(
-      context, double height, double width, Color color, String province) {
+  Widget buildSearchSheet(
+      context, double height, double width, String province) {
     final List<String> type = [
       'لوحات',
       'شاشات الكترونية',
@@ -301,7 +315,7 @@ class OAODWCampaignItemsScreen extends StatelessWidget {
             height: 5,
             decoration: BoxDecoration(
               borderRadius: const BorderRadius.all(Radius.circular(2)),
-              color: color,
+              color: Theme.of(context).colorScheme.onBackground,
             ),
           ),
           const SizedBox(height: 3),
@@ -309,7 +323,7 @@ class OAODWCampaignItemsScreen extends StatelessWidget {
             decoration: BoxDecoration(
               borderRadius:
                   const BorderRadius.vertical(top: Radius.circular(10)),
-              color: color,
+              color: Theme.of(context).colorScheme.onBackground,
             ),
             padding: const EdgeInsets.symmetric(vertical: 15),
             child: Row(
@@ -322,6 +336,11 @@ class OAODWCampaignItemsScreen extends StatelessWidget {
                 ),
               ],
             ),
+          ),
+          const Divider(
+            height: 0.3,
+            color: Colors.white,
+            thickness: 0.3,
           ),
           Expanded(
             child: Container(
@@ -340,6 +359,7 @@ class OAODWCampaignItemsScreen extends StatelessWidget {
                       padding: const EdgeInsets.symmetric(horizontal: 20),
                       child: Column(
                         children: [
+                          const SizedBox(height: 5),
                           Column(
                             mainAxisAlignment: MainAxisAlignment.start,
                             crossAxisAlignment: CrossAxisAlignment.start,
@@ -575,7 +595,7 @@ class OAODWCampaignItemsScreen extends StatelessWidget {
                     alignment: Alignment.bottomCenter,
                     child: Container(
                       padding: const EdgeInsets.all(8.0),
-                      color: color,
+                      color: Theme.of(context).colorScheme.onBackground,
                       child: Row(
                         mainAxisAlignment: MainAxisAlignment.center,
                         crossAxisAlignment: CrossAxisAlignment.center,
@@ -586,6 +606,296 @@ class OAODWCampaignItemsScreen extends StatelessWidget {
                             },
                             text: S.of(context).complete,
                           ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget buildDetailSheet(
+      context, double height, double width, String province) {
+    return SizedBox(
+      height: height * 0.85,
+      child: Column(
+        children: [
+          Container(
+            width: width * 0.3,
+            height: 5,
+            decoration: BoxDecoration(
+              borderRadius: const BorderRadius.all(Radius.circular(2)),
+              color: Theme.of(context).colorScheme.onBackground,
+            ),
+          ),
+          const SizedBox(height: 3),
+          Expanded(
+            child: Container(
+              width: width,
+              decoration: BoxDecoration(
+                borderRadius:
+                    const BorderRadius.vertical(top: Radius.circular(10)),
+                color: Theme.of(context).colorScheme.onBackground,
+              ),
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                crossAxisAlignment: CrossAxisAlignment.center,
+                children: [
+                  Center(
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(vertical: 15),
+                      child: Text(
+                        S.of(context).panel + ' 6X3',
+                        style: Theme.of(context).textTheme.headline1,
+                      ),
+                    ),
+                  ),
+                  Expanded(
+                    child: SingleChildScrollView(
+                      padding: const EdgeInsets.symmetric(horizontal: 20),
+                      child: Column(
+                        children: [
+                          ClipRRect(
+                            borderRadius: BorderRadius.circular(10),
+                            child: Image.asset(
+                              'assets/img/wizard/1.png',
+                              fit: BoxFit.cover,
+                              height: width * 0.5,
+                              width: width,
+                            ),
+                          ),
+                          const SizedBox(height: 10),
+                          Column(
+                            children: [
+                              SvgPicture.asset(
+                                'assets/icons/one-ad-item-details/map.svg',
+                                color: Theme.of(context).colorScheme.secondary,
+                                height: 25,
+                                width: 25,
+                              ),
+                              const SizedBox(height: 5),
+                              Text(
+                                S.of(context).review,
+                                style: Theme.of(context)
+                                    .textTheme
+                                    .subtitle1
+                                    ?.merge(
+                                      TextStyle(
+                                        color: Theme.of(context)
+                                            .colorScheme
+                                            .secondary,
+                                      ),
+                                    ),
+                              ),
+                            ],
+                          ),
+                          const SizedBox(height: 20),
+                          Row(
+                            mainAxisAlignment: MainAxisAlignment.spaceAround,
+                            crossAxisAlignment: CrossAxisAlignment.center,
+                            children: [
+                              Column(
+                                children: [
+                                  SvgPicture.asset(
+                                    'assets/icons/one-ad-item-details/price.svg',
+                                    color:
+                                        Theme.of(context).colorScheme.secondary,
+                                    height: 25,
+                                    width: 25,
+                                  ),
+                                  const SizedBox(height: 5),
+                                  Text(
+                                    S.of(context).adPrice,
+                                    style:
+                                        Theme.of(context).textTheme.subtitle2,
+                                  ),
+                                  Helper.getPrice(
+                                    5000,
+                                    context,
+                                    style: Theme.of(context).textTheme.caption,
+                                  ),
+                                ],
+                              ),
+                              Column(
+                                children: [
+                                  SvgPicture.asset(
+                                    'assets/icons/one-ad-item-details/print.svg',
+                                    color:
+                                        Theme.of(context).colorScheme.secondary,
+                                    height: 25,
+                                    width: 25,
+                                  ),
+                                  const SizedBox(height: 5),
+                                  Text(
+                                    S.of(context).printPrice,
+                                    style:
+                                        Theme.of(context).textTheme.subtitle2,
+                                  ),
+                                  Helper.getPrice(
+                                    350,
+                                    context,
+                                    style: Theme.of(context).textTheme.caption,
+                                  ),
+                                ],
+                              ),
+                              Column(
+                                children: [
+                                  SvgPicture.asset(
+                                    'assets/icons/one-ad-item-details/vision.svg',
+                                    color:
+                                        Theme.of(context).colorScheme.secondary,
+                                    height: 25,
+                                    width: 25,
+                                  ),
+                                  const SizedBox(height: 5),
+                                  Text(
+                                    S.of(context).fieldOfView,
+                                    style:
+                                        Theme.of(context).textTheme.subtitle2,
+                                  ),
+                                  Text(
+                                    '500' + S.of(context).carHour,
+                                    style:
+                                        Theme.of(context).textTheme.subtitle2,
+                                  ),
+                                ],
+                              ),
+                              Column(
+                                children: [
+                                  SvgPicture.asset(
+                                    'assets/icons/one-ad-item-details/size.svg',
+                                    color:
+                                        Theme.of(context).colorScheme.secondary,
+                                    height: 25,
+                                    width: 25,
+                                  ),
+                                  const SizedBox(height: 5),
+                                  Text(
+                                    S.of(context).theSize,
+                                    style:
+                                        Theme.of(context).textTheme.subtitle2,
+                                  ),
+                                  Text(
+                                    '8X4 م2',
+                                    style:
+                                        Theme.of(context).textTheme.subtitle2,
+                                  ),
+                                ],
+                              ),
+                            ],
+                          ),
+                          const Divider(
+                            height: 30,
+                            color: Colors.white,
+                            thickness: 0.3,
+                          ),
+                          Row(
+                            mainAxisAlignment: MainAxisAlignment.start,
+                            children: [
+                              Text(
+                                S.of(context).features + ":",
+                                style: Theme.of(context)
+                                    .primaryTextTheme
+                                    .headline4,
+                              ),
+                            ],
+                          ),
+                          Text(
+                            'مقاومة للعوامل الجويه الاتربة والعواصف والامطار'
+                            '\n'
+                            'درجة عالية من الوضوح للفيديوهات المعروضة'
+                            '\n'
+                            'دقة عالية فى العرض و مشاهدتها من مسافة بعيدة جدا'
+                            '\n'
+                            '\n'
+                            'المميزات المشهورة  لشاشات الليد سكرين'
+                            '\n'
+                            'اكثر وضوحا'
+                            '\n'
+                            'تسطيع  الشاشه بث عروض الفيديو '
+                            'والتليفزيون والافلام المتحركه ثلاثيه الابعاد والمؤثرات البصريه'
+                            ' التى تعتبر اساسيه جدا لجذب الانتباه واثاره الاهتم'
+                            '\n'
+                            'أكثر تفاعلا'
+                            '\n'
+                            ' تسطيع الشاشات عرض المعلومات '
+                            'التى تخضع  للتحديث بشكل مستمر او بمعدل ثابت مثل الترقيات '
+                            'او العروض الخاصه والتحديث المتربطه بجدوال زمنيه والمنتجات'
+                            '\n'
+                            'اكثر احترافيه وتطورا'
+                            '\n'
+                            ' تعتبر شاشات الليد اداه ذات تقنيه عاليه تنتشر بسرعه '
+                            'كبيره نتيجه قدرتها على تحسين جوده الاعمال التى تناولها .',
+                            style: Theme.of(context).primaryTextTheme.headline4,
+                          ),
+                          const Divider(
+                            height: 30,
+                            color: Colors.white,
+                            thickness: 0.3,
+                          ),
+                          Row(
+                            mainAxisAlignment: MainAxisAlignment.start,
+                            children: [
+                              Text(
+                                S.of(context).thePrices + ":",
+                                style: Theme.of(context)
+                                    .primaryTextTheme
+                                    .headline4,
+                              ),
+                            ],
+                          ),
+                          Padding(
+                            padding: const EdgeInsets.all(8.0),
+                            child: Table(
+                              columnWidths: const {1: FractionColumnWidth(0.6)},
+                              defaultVerticalAlignment:
+                                  TableCellVerticalAlignment.middle,
+                              children: [
+                                TableRow(
+                                  children: [
+                                    Text(
+                                      S.of(context).adPrice + ":",
+                                      style:
+                                          Theme.of(context).textTheme.headline4,
+                                    ),
+                                    Helper.getPrice(
+                                      300,
+                                      context,
+                                      style:
+                                          Theme.of(context).textTheme.headline4,
+                                    ),
+                                  ],
+                                ),
+                                const TableRow(
+                                  children: [
+                                    SizedBox(height: 10),
+                                    SizedBox(height: 10),
+                                  ],
+                                ),
+                                TableRow(
+                                  children: [
+                                    Text(
+                                      S.of(context).printPrice + ":",
+                                      style:
+                                          Theme.of(context).textTheme.headline4,
+                                    ),
+                                    Helper.getPrice(
+                                      300,
+                                      context,
+                                      style:
+                                          Theme.of(context).textTheme.headline4,
+                                    ),
+                                  ],
+                                ),
+                              ],
+                            ),
+                          ),
+                          const SizedBox(height: 20),
                         ],
                       ),
                     ),

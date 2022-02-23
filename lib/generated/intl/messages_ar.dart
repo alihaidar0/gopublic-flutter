@@ -27,6 +27,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "aboutTheCompany":
             MessageLookupByLibrary.simpleMessage("معلومات عن الشركة"),
         "adPlaces": MessageLookupByLibrary.simpleMessage("أماكن الإعلانات"),
+        "adPrice": MessageLookupByLibrary.simpleMessage("سعر الاعلان"),
         "adRecording": MessageLookupByLibrary.simpleMessage("تسجيل إعلاني"),
         "adType": MessageLookupByLibrary.simpleMessage("نوع الإعلان"),
         "addToCart":
@@ -52,6 +53,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "campaignStartDate":
             MessageLookupByLibrary.simpleMessage("تاريخ بداية الحملة"),
         "campaignType": MessageLookupByLibrary.simpleMessage("نوع الحملة"),
+        "carHour": MessageLookupByLibrary.simpleMessage("سيارة/ساعة"),
         "cart": MessageLookupByLibrary.simpleMessage("سلة المشتريات"),
         "cartReview": MessageLookupByLibrary.simpleMessage("استعراض السلة"),
         "cash": MessageLookupByLibrary.simpleMessage("نقدي"),
@@ -109,6 +111,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "facebook": MessageLookupByLibrary.simpleMessage("فيس بوك"),
         "facebookAd": MessageLookupByLibrary.simpleMessage("إعلان فيسبوك"),
         "features": MessageLookupByLibrary.simpleMessage("الميزات"),
+        "fieldOfView": MessageLookupByLibrary.simpleMessage("مجال الرؤية"),
         "filter": MessageLookupByLibrary.simpleMessage("فلترة"),
         "finalTotal": MessageLookupByLibrary.simpleMessage("المجموع النهائي"),
         "forgotPassword":
@@ -199,6 +202,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "requestTheOfferNow":
             MessageLookupByLibrary.simpleMessage("اطلب العرض الآن"),
         "resend": MessageLookupByLibrary.simpleMessage("أرسل مرة أخرى"),
+        "review": MessageLookupByLibrary.simpleMessage("استعراض"),
         "save": MessageLookupByLibrary.simpleMessage("حفظ"),
         "segment": MessageLookupByLibrary.simpleMessage("الشريحة"),
         "selectTheStartDateOfTheAdvertisingCampaign":
@@ -233,8 +237,10 @@ class MessageLookup extends MessageLookupByLibrary {
         "theFilter": MessageLookupByLibrary.simpleMessage("الفلترة"),
         "theNumber": MessageLookupByLibrary.simpleMessage("العدد"),
         "thePrice": MessageLookupByLibrary.simpleMessage("السعر"),
+        "thePrices": MessageLookupByLibrary.simpleMessage("الأسعار"),
         "theRequestHasBeenSuccessfullyInstalled":
             MessageLookupByLibrary.simpleMessage("تم تثبيت الطلب  بنجاح"),
+        "theSize": MessageLookupByLibrary.simpleMessage("القياس"),
         "theSpecifiedDateIsNotAvailable":
             MessageLookupByLibrary.simpleMessage("التاريخ المحدد غير متاح"),
         "totalBeforeTax":

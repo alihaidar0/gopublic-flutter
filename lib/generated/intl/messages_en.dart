@@ -27,6 +27,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "aboutTheCompany":
             MessageLookupByLibrary.simpleMessage("About the company"),
         "adPlaces": MessageLookupByLibrary.simpleMessage("Ad places"),
+        "adPrice": MessageLookupByLibrary.simpleMessage("Advertising price"),
         "adRecording": MessageLookupByLibrary.simpleMessage("Ad recording"),
         "adType": MessageLookupByLibrary.simpleMessage("Ad type"),
         "addToCart": MessageLookupByLibrary.simpleMessage("Add to cart"),
@@ -52,6 +53,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "campaignStartDate":
             MessageLookupByLibrary.simpleMessage("Campaign start date"),
         "campaignType": MessageLookupByLibrary.simpleMessage("Campaign type"),
+        "carHour": MessageLookupByLibrary.simpleMessage("Car/Hour"),
         "cart": MessageLookupByLibrary.simpleMessage("Cart"),
         "cartReview": MessageLookupByLibrary.simpleMessage("Cart review"),
         "cash": MessageLookupByLibrary.simpleMessage("Cash"),
@@ -110,6 +112,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "facebook": MessageLookupByLibrary.simpleMessage("Facebook"),
         "facebookAd": MessageLookupByLibrary.simpleMessage("Facebook ad"),
         "features": MessageLookupByLibrary.simpleMessage("Features"),
+        "fieldOfView": MessageLookupByLibrary.simpleMessage("Field of view"),
         "filter": MessageLookupByLibrary.simpleMessage("Filter"),
         "finalTotal": MessageLookupByLibrary.simpleMessage("Final total"),
         "forgotPassword":
@@ -204,6 +207,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "requestTheOfferNow":
             MessageLookupByLibrary.simpleMessage("Request the offer now"),
         "resend": MessageLookupByLibrary.simpleMessage("ٌResend"),
+        "review": MessageLookupByLibrary.simpleMessage("Review"),
         "save": MessageLookupByLibrary.simpleMessage("Save"),
         "segment": MessageLookupByLibrary.simpleMessage("Segment"),
         "selectTheStartDateOfTheAdvertisingCampaign":
@@ -240,9 +244,11 @@ class MessageLookup extends MessageLookupByLibrary {
         "theFilter": MessageLookupByLibrary.simpleMessage("Filter"),
         "theNumber": MessageLookupByLibrary.simpleMessage("the number"),
         "thePrice": MessageLookupByLibrary.simpleMessage("The price"),
+        "thePrices": MessageLookupByLibrary.simpleMessage("The prices"),
         "theRequestHasBeenSuccessfullyInstalled":
             MessageLookupByLibrary.simpleMessage(
                 "The request has been successfully installed"),
+        "theSize": MessageLookupByLibrary.simpleMessage("The size"),
         "theSpecifiedDateIsNotAvailable": MessageLookupByLibrary.simpleMessage(
             "The specified date is not available"),
         "totalBeforeTax":

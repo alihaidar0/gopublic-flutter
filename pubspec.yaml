@@ -50,6 +50,7 @@ flutter:
     - assets/icons/drawer-icon/
     - assets/icons/navigation-bar/
     - assets/icons/stepper/
+    - assets/icons/one-ad-item-details/
     - assets/img/
     - assets/img/main-screen/
     - assets/img/wizard/
