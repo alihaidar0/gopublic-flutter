@@ -27,7 +27,7 @@ class DatePickerWidget extends StatelessWidget {
       DateTime.now().day,
     );
     final newDate = await showDatePicker(
-      initialEntryMode: DatePickerEntryMode.calendarOnly,
+      // initialEntryMode: DatePickerEntryMode.calendarOnly,
       context: context,
       initialDate: initialDate,
       firstDate: DateTime(

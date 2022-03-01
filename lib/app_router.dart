@@ -21,9 +21,14 @@ import 'src/view/drawer_screens/usage_policy_screen/widgets/usage_policy_screen.
 import 'src/view/home_page/bloc/home_page_bloc.dart';
 import 'src/view/home_page/orders_screen/order_details_screen/widgets/order_details_screen.dart';
 import 'src/view/home_page/widgets/home_page.dart';
+import 'src/view/indoor_wizard/bloc/indoor_wizard_bloc.dart';
+import 'src/view/indoor_wizard/widgets/indoor_wizard_screen.dart';
+import 'src/view/indoor_wizard/widgets/idw_campaign_places_screen.dart';
+import 'src/view/indoor_wizard/widgets/idw_campaign_items_screen.dart';
 import 'src/view/offers_screen/widgets/offers_screen.dart';
 import 'src/view/outdoor_wizard/grid_outdoor_wizard/bloc/grid_outdoor_wizard_bloc.dart';
 import 'src/view/outdoor_wizard/grid_outdoor_wizard/widgets/godw_campaign_date_screen.dart';
+import 'src/view/outdoor_wizard/grid_outdoor_wizard/widgets/godw_campaign_items_screen.dart';
 import 'src/view/outdoor_wizard/grid_outdoor_wizard/widgets/godw_campaign_places_Screen.dart';
 import 'src/view/outdoor_wizard/one_ad_outdoor_wizard/bloc/one_ad_outdoor_wizard_bloc.dart';
 import 'src/view/outdoor_wizard/one_ad_outdoor_wizard/widgets/oaodw_campaign_date_screen.dart';
@@ -57,6 +62,9 @@ class AppRouter {
 
   /// OAODWCampaignDateScreen
   final _oneAdOutdoorWizardBloc = OneAdOutdoorWizardBloc();
+
+  /// IDWCampaignDateScreen
+  final _indoorWizardBloc = IndoorWizardBloc();
 
   Route onGenerateRoute(RouteSettings settings) {
     final args = settings.arguments;
@@ -170,6 +178,13 @@ class AppRouter {
             child: const GODWCampaignPlacesScreen(),
           ),
         );
+      case '/godwCampaignItemsScreen':
+        return MaterialPageRoute(
+          builder: (_) => BlocProvider.value(
+            value: _gridOutdoorWizardBloc,
+            child: const GODWCampaignItemsScreen(),
+          ),
+        );
       case '/oaodwCampaignDateScreen':
         return MaterialPageRoute(
           builder: (_) => BlocProvider.value(
@@ -196,6 +211,27 @@ class AppRouter {
           builder: (_) => BlocProvider.value(
             value: _oneAdOutdoorWizardBloc,
             child: const OAODWReviewScreen(),
+          ),
+        );
+      case '/indoorWizardScreen':
+        return MaterialPageRoute(
+          builder: (_) => BlocProvider.value(
+            value: _indoorWizardBloc,
+            child: const IndoorWizardScreen(),
+          ),
+        );
+      case '/idwCampaignPlacesScreen':
+        return MaterialPageRoute(
+          builder: (_) => BlocProvider.value(
+            value: _indoorWizardBloc,
+            child: const IDWCampaignPlacesScreen(),
+          ),
+        );
+      case '/idwCampaignItemsScreen':
+        return MaterialPageRoute(
+          builder: (_) => BlocProvider.value(
+            value: _indoorWizardBloc,
+            child: const IDWCampaignItemsScreen(),
           ),
         );
       default:

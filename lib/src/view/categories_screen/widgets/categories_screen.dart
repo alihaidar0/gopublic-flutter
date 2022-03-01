@@ -95,7 +95,9 @@ class CategoriesScreen extends StatelessWidget {
                     ),
                     CategoryWidget(
                       width: 110,
-                      onTap: () {},
+                      onTap: () {
+                        Navigator.of(context).pushNamed('/indoorWizardScreen');
+                      },
                       category: S.of(context).indoorAds,
                       image: 'assets/icons/categories/outdoor.svg',
                     ),

@@ -305,7 +305,7 @@ ThemeData lightTheme = ThemeData(
     /// The smallest style.
     overline: TextStyle(
       fontFamily: 'AwanZaman',
-      fontSize: 17.0,
+      fontSize: 8.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
       height: 1.0,
@@ -732,10 +732,10 @@ ThemeData lightTheme = ThemeData(
   /// 52
   /// A theme for customizing shape of Dialog.
   dialogTheme: const DialogTheme(
-    backgroundColor: Color(0xFF022342),
+    backgroundColor: Colors.transparent,
     elevation: 0,
-    contentTextStyle: TextStyle(color: Colors.black),
-    titleTextStyle: TextStyle(color: Colors.black),
+    contentTextStyle: TextStyle(color: Colors.white),
+    titleTextStyle: TextStyle(color: Colors.white),
   ),
 
   /// 53

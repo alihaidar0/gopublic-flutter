@@ -35,15 +35,19 @@ class MessageLookup extends MessageLookupByLibrary {
         "additionalDetails":
             MessageLookupByLibrary.simpleMessage("تفاصيل إضافية"),
         "ads": MessageLookupByLibrary.simpleMessage("الإعلانات"),
+        "adsDetails": MessageLookupByLibrary.simpleMessage("تفاصيل الاعلانات"),
         "advertisingPlan":
             MessageLookupByLibrary.simpleMessage("الخطة الإعلانية"),
         "amountDetails": MessageLookupByLibrary.simpleMessage("تفاصيل المبلغ"),
         "anotherRequest": MessageLookupByLibrary.simpleMessage("طلب آخر"),
         "availableAds":
             MessageLookupByLibrary.simpleMessage("الإعلانات المتاحة"),
+        "availableGrid":
+            MessageLookupByLibrary.simpleMessage("الشبكات المتاحة"),
         "backToMain": MessageLookupByLibrary.simpleMessage("عودة إلى الرئيسية"),
         "bill": MessageLookupByLibrary.simpleMessage("فاتورة"),
         "billDetails": MessageLookupByLibrary.simpleMessage("تفاصيل الفاتورة"),
+        "byProvince": MessageLookupByLibrary.simpleMessage("حسب المحافظة"),
         "byRegion": MessageLookupByLibrary.simpleMessage("حسب المنطقة"),
         "byType": MessageLookupByLibrary.simpleMessage("حسب النوع"),
         "campaign": MessageLookupByLibrary.simpleMessage("الحملة"),
@@ -133,6 +137,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "interviewDuration":
             MessageLookupByLibrary.simpleMessage("مدة المقابلة"),
         "johnDoe": MessageLookupByLibrary.simpleMessage("John Doe"),
+        "lit": MessageLookupByLibrary.simpleMessage("مضاءة"),
         "login": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
         "logout": MessageLookupByLibrary.simpleMessage("تسجيل الخروج"),
         "main": MessageLookupByLibrary.simpleMessage("الرئيسية"),

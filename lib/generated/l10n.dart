@@ -150,6 +150,16 @@ class S {
     );
   }
 
+  /// `Ads details`
+  String get adsDetails {
+    return Intl.message(
+      'Ads details',
+      name: 'adsDetails',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Advertising plan`
   String get advertisingPlan {
     return Intl.message(
@@ -190,6 +200,16 @@ class S {
     );
   }
 
+  /// `Available grid`
+  String get availableGrid {
+    return Intl.message(
+      'Available grid',
+      name: 'availableGrid',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Back to main`
   String get backToMain {
     return Intl.message(
@@ -215,6 +235,16 @@ class S {
     return Intl.message(
       'Bill details',
       name: 'billDetails',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `By province`
+  String get byProvince {
+    return Intl.message(
+      'By province',
+      name: 'byProvince',
       desc: '',
       args: [],
     );
@@ -845,6 +875,16 @@ class S {
     return Intl.message(
       'John Doe',
       name: 'johnDoe',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Lit`
+  String get lit {
+    return Intl.message(
+      'Lit',
+      name: 'lit',
       desc: '',
       args: [],
     );

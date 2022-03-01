@@ -4,6 +4,7 @@ import 'package:gopublic/src/view/widgets/submit_button.dart';
 
 import '../../../../../generated/l10n.dart';
 import '../../../../utils/device_config.dart';
+import '../../../widgets/dialog_widget.dart';
 import 'oaodw_review_item_widget.dart';
 
 class OAODWReviewScreen extends StatelessWidget {
@@ -93,7 +94,23 @@ class OAODWReviewScreen extends StatelessWidget {
                 const SizedBox(height: 5),
                 Center(
                   child: SubmitButton(
-                    onPressed: () {},
+                    onPressed: () {
+                      showDialog(
+                        context: context,
+                        builder: (_) => DialogWidget(
+                          title: S.of(context).successfullyAddedToCart,
+                          textFirstButton: S.of(context).cartReview,
+                          textSecondButton: S.of(context).anotherRequest,
+                        ),
+                      ).then((value) {
+                        if (value == 'firstButton') {
+                          Navigator.of(context).pushNamed('/homePage');
+                        }
+                        if (value == 'secondButton') {
+                          Navigator.of(context).pushNamed('/categoriesScreen');
+                        }
+                      });
+                    },
                     text: S.of(context).addToCart,
                   ),
                 )

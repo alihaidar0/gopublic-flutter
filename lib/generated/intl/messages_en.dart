@@ -34,15 +34,18 @@ class MessageLookup extends MessageLookupByLibrary {
         "additionalDetails":
             MessageLookupByLibrary.simpleMessage("Additional details"),
         "ads": MessageLookupByLibrary.simpleMessage("Ads"),
+        "adsDetails": MessageLookupByLibrary.simpleMessage("Ads details"),
         "advertisingPlan":
             MessageLookupByLibrary.simpleMessage("Advertising plan"),
         "amountDetails": MessageLookupByLibrary.simpleMessage("Amount details"),
         "anotherRequest":
             MessageLookupByLibrary.simpleMessage("Another request"),
         "availableAds": MessageLookupByLibrary.simpleMessage("Available ads"),
+        "availableGrid": MessageLookupByLibrary.simpleMessage("Available grid"),
         "backToMain": MessageLookupByLibrary.simpleMessage("Back to main"),
         "bill": MessageLookupByLibrary.simpleMessage("Bill"),
         "billDetails": MessageLookupByLibrary.simpleMessage("Bill details"),
+        "byProvince": MessageLookupByLibrary.simpleMessage("By province"),
         "byRegion": MessageLookupByLibrary.simpleMessage("by region"),
         "byType": MessageLookupByLibrary.simpleMessage("By type"),
         "campaign": MessageLookupByLibrary.simpleMessage("Campaign"),
@@ -134,6 +137,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "interviewDuration":
             MessageLookupByLibrary.simpleMessage("Interview duration"),
         "johnDoe": MessageLookupByLibrary.simpleMessage("John Doe"),
+        "lit": MessageLookupByLibrary.simpleMessage("Lit"),
         "login": MessageLookupByLibrary.simpleMessage("Login"),
         "logout": MessageLookupByLibrary.simpleMessage("Log out"),
         "main": MessageLookupByLibrary.simpleMessage("Main"),

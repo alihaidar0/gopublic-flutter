@@ -6,7 +6,6 @@ import '../../../../utils/device_config.dart';
 import '../../../widgets/province_widget.dart';
 import '../../../widgets/stepper_widget.dart';
 import '../../../widgets/submit_button.dart';
-import 'godw_select_places_widget.dart';
 
 class GODWCampaignPlacesScreen extends StatelessWidget {
   const GODWCampaignPlacesScreen({Key? key}) : super(key: key);
@@ -132,11 +131,14 @@ class GODWCampaignPlacesScreen extends StatelessWidget {
                   mainAxisAlignment: MainAxisAlignment.center,
                   crossAxisAlignment: CrossAxisAlignment.center,
                   children: [
-                    SubmitButton(onPressed: () {}, text: S.of(context).confirm),
+                    SubmitButton(
+                        onPressed: () {
+                          Navigator.of(context)
+                              .pushNamed('/godwCampaignItemsScreen');
+                        },
+                        text: S.of(context).confirm),
                   ],
                 ),
-                const SizedBox(height: 20),
-                const GODWSelectPlacesWidget(),
               ],
             ),
           ),

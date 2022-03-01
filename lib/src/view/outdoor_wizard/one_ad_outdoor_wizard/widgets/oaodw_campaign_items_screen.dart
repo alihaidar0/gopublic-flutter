@@ -831,7 +831,7 @@ class OAODWCampaignItemsScreen extends StatelessWidget {
                             '\n'
                             ' تعتبر شاشات الليد اداه ذات تقنيه عاليه تنتشر بسرعه '
                             'كبيره نتيجه قدرتها على تحسين جوده الاعمال التى تناولها .',
-                            style: Theme.of(context).primaryTextTheme.headline4,
+                            style: Theme.of(context).primaryTextTheme.headline6,
                           ),
                           const Divider(
                             height: 30,

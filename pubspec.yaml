@@ -51,6 +51,7 @@ flutter:
     - assets/icons/navigation-bar/
     - assets/icons/stepper/
     - assets/icons/one-ad-item-details/
+    - assets/icons/grid_ad_item_details/
     - assets/img/
     - assets/img/main-screen/
     - assets/img/wizard/
