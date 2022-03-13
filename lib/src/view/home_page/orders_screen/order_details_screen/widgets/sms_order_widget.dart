@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
 import '../../../../../../generated/l10n.dart';
-import '../../../../../utils/helper.dart';
-import 'sms_order_package_widget.dart';
+import '../../../../../utils/utils.dart';
+import '../order_details_screen.dart';
 
 class SmsOrderWidget extends StatelessWidget {
   final int number;

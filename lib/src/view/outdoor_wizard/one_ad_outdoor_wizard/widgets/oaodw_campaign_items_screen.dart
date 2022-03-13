@@ -2,13 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../utils/device_config.dart';
-import '../../../../utils/helper.dart';
-import '../../../widgets/available_ads_widget.dart';
-import '../../../widgets/item_filter_widget.dart';
-import '../../../widgets/selected_ads_carousel_widget.dart';
-import '../../../widgets/stepper_widget.dart';
-import '../../../widgets/submit_button.dart';
+import '../../../../utils/utils.dart';
+import '../../../widgets/widgets.dart';
 
 class OAODWCampaignItemsScreen extends StatelessWidget {
   const OAODWCampaignItemsScreen({Key? key}) : super(key: key);

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../../../../../generated/l10n.dart';
-import '../../../../../utils/helper.dart';
+import '../../../../../utils/utils.dart';
 
 class OrderBillDetailsWidget extends StatelessWidget {
   final double totalServices;

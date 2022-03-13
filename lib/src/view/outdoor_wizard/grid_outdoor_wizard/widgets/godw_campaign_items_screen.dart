@@ -2,15 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../utils/device_config.dart';
-import '../../../../utils/helper.dart';
-import '../../../widgets/available_ads_widget.dart';
-import '../../../widgets/dialog_widget.dart';
-import '../../../widgets/item_filter_widget.dart';
-import '../../../widgets/selected_ads_carousel_widget.dart';
-import '../../../widgets/stepper_widget.dart';
-import '../../../widgets/submit_button.dart';
-import 'godw_campaign_items_ad_detail_widget.dart';
+import '../../../../utils/utils.dart';
+import '../../../widgets/widgets.dart';
+import '../../outdoor_wizard.dart';
 
 class GODWCampaignItemsScreen extends StatelessWidget {
   const GODWCampaignItemsScreen({Key? key}) : super(key: key);

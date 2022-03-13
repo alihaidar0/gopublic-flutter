@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'selected_ads_carousel_item_widget.dart';
+import 'widgets.dart';
 
 class SelectedAdsCarouselWidget extends StatelessWidget {
   final List<String> images;

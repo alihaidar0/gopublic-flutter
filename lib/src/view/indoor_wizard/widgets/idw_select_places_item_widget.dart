@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:gopublic/generated/l10n.dart';
-import 'package:gopublic/src/view/widgets/area_widget.dart';
+
+import '../../../../generated/l10n.dart';
+import '../../widgets/widgets.dart';
 
 class IDWSelectPlacesItemWidget extends StatelessWidget {
   final String province;
@@ -43,11 +44,11 @@ class IDWSelectPlacesItemWidget extends StatelessWidget {
             ),
             areas.isNotEmpty
                 ? Text(
-              S.of(context).numberOfRegions +
-                  ": " +
-                  areas.length.toString(),
-              style: Theme.of(context).textTheme.headline6,
-            )
+                    S.of(context).numberOfRegions +
+                        ": " +
+                        areas.length.toString(),
+                    style: Theme.of(context).textTheme.headline6,
+                  )
                 : const SizedBox(),
           ],
         ),

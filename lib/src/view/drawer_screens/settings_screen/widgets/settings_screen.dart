@@ -4,8 +4,8 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter_switch/flutter_switch.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../utils/device_config.dart';
-import '../bloc/settings_bloc.dart';
+import '../../../../utils/utils.dart';
+import '../settings_screen.dart';
 
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({Key? key}) : super(key: key);

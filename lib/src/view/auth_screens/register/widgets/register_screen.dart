@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../utils/device_config.dart';
-import 'register_form.dart';
+import '../../../../utils/utils.dart';
+import '../register.dart';
 
 class RegisterScreen extends StatelessWidget {
   const RegisterScreen({Key? key}) : super(key: key);

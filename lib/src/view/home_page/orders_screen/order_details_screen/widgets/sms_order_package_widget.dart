@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 
 import '../../../../../../generated/l10n.dart';
-import '../../../../../utils/helper.dart';
+import '../../../../../utils/utils.dart';
 
 class SmsOrderPackageWidget extends StatelessWidget {
   const SmsOrderPackageWidget({Key? key}) : super(key: key);

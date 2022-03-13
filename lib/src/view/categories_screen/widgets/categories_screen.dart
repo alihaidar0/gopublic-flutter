@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../generated/l10n.dart';
-import '../../../utils/device_config.dart';
-import 'category_widget.dart';
+import '../../../utils/utils.dart';
+import '../categories_screen.dart';
 
 class CategoriesScreen extends StatelessWidget {
   const CategoriesScreen({Key? key}) : super(key: key);
@@ -99,7 +99,7 @@ class CategoriesScreen extends StatelessWidget {
                         Navigator.of(context).pushNamed('/indoorWizardScreen');
                       },
                       category: S.of(context).indoorAds,
-                      image: 'assets/icons/categories/outdoor.svg',
+                      image: 'assets/icons/categories/indoor.svg',
                     ),
                   ],
                 ),
@@ -116,7 +116,9 @@ class CategoriesScreen extends StatelessWidget {
                     ),
                     CategoryWidget(
                       width: 110,
-                      onTap: () {},
+                      onTap: () {
+                        Navigator.of(context).pushNamed('/radioWizardScreen');
+                      },
                       category: S.of(context).radioAds,
                       image: 'assets/icons/categories/radio.svg',
                     ),

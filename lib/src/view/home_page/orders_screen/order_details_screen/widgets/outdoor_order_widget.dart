@@ -1,10 +1,8 @@
 import 'package:flutter/material.dart';
 
 import '../../../../../../generated/l10n.dart';
-import '../../../../../utils/helper.dart';
-import 'outdoor_order_grid_widget.dart';
-import 'outdoor_order_single_car_widget.dart';
-import 'outdoor_order_single_panel_widget.dart';
+import '../../../../../utils/utils.dart';
+import '../order_details_screen.dart';
 
 class OutdoorOrderWidget extends StatelessWidget {
   final int number;

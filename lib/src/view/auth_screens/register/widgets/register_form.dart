@@ -3,15 +3,8 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:formz/formz.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../widgets/submit_button.dart';
-import '../bloc/register_bloc.dart';
-import '../bloc/register_confirm_password_visibility_bloc.dart';
-import '../bloc/register_password_visibility_bloc.dart';
-import 'register_confirm_password_input.dart';
-import 'register_email_input.dart';
-import 'register_name_input.dart';
-import 'register_password_input.dart';
-import 'register_phone_number_input.dart';
+import '../../../widgets/widgets.dart';
+import '../register.dart';
 
 class RegisterForm extends StatefulWidget {
   const RegisterForm({Key? key}) : super(key: key);

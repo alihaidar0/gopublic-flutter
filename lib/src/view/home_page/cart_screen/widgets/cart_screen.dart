@@ -1,13 +1,9 @@
 import 'package:flutter/material.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../utils/device_config.dart';
-import '../../../widgets/dialog_widget.dart';
-import '../../../widgets/submit_button.dart';
-import 'cart_amount_details_widget.dart';
-import 'cart_payment_method_widget.dart';
-import 'outdoor_cart_widget.dart';
-import 'radio_cart_widget.dart';
+import '../../../../utils/utils.dart';
+import '../../../widgets/widgets.dart';
+import '../cart_screen.dart';
 
 class CartScreen extends StatelessWidget {
   const CartScreen({Key? key}) : super(key: key);

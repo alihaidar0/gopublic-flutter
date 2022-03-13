@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 
 import '../../../../../../generated/l10n.dart';
-import '../../../../../utils/helper.dart';
+import '../../../../../utils/utils.dart';
 
 class RadioOrderExternalWidget extends StatelessWidget {
   const RadioOrderExternalWidget({Key? key}) : super(key: key);
@@ -22,7 +22,7 @@ class RadioOrderExternalWidget extends StatelessWidget {
                   style: Theme.of(context).primaryTextTheme.headline4,
                 ),
                 Text(
-                  S.of(context).externalTransfer,
+                  S.of(context).outdoorStreaming,
                   style: Theme.of(context).primaryTextTheme.headline4?.merge(
                         TextStyle(
                           color: Theme.of(context).hoverColor,

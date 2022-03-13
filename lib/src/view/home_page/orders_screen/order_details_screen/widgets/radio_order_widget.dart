@@ -1,13 +1,8 @@
 import 'package:flutter/material.dart';
 
 import '../../../../../../generated/l10n.dart';
-import '../../../../../utils/helper.dart';
-import 'radio_order_external_widget.dart';
-import 'radio_order_facebook_widget.dart';
-import 'radio_order_host_widget.dart';
-import 'radio_order_newscast_widget.dart';
-import 'radio_order_recording_widget.dart';
-import 'radio_order_sponsor_widget.dart';
+import '../../../../../utils/utils.dart';
+import '../order_details_screen.dart';
 
 class RadioOrderWidget extends StatelessWidget {
   final int number;

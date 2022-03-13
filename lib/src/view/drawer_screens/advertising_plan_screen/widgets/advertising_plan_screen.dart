@@ -3,7 +3,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:table_calendar/table_calendar.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../utils/device_config.dart';
+import '../../../../utils/utils.dart';
 
 class AdvertisingPlanScreen extends StatelessWidget {
   const AdvertisingPlanScreen({Key? key}) : super(key: key);

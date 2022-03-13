@@ -4,8 +4,7 @@ import 'package:equatable/equatable.dart';
 part 'indoor_wizard_event.dart';
 part 'indoor_wizard_state.dart';
 
-class IndoorWizardBloc
-    extends Bloc<IndoorWizardEvent, IndoorWizardState> {
+class IndoorWizardBloc extends Bloc<IndoorWizardEvent, IndoorWizardState> {
   DateTime date = DateTime.now();
   int duration = 0;
 

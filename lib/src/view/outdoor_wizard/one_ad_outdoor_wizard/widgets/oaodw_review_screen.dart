@@ -1,11 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:gopublic/src/view/widgets/submit_button.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../utils/device_config.dart';
-import '../../../widgets/dialog_widget.dart';
-import 'oaodw_review_item_widget.dart';
+import '../../../../utils/utils.dart';
+import '../../../widgets/widgets.dart';
+import '../../outdoor_wizard.dart';
 
 class OAODWReviewScreen extends StatelessWidget {
   const OAODWReviewScreen({Key? key}) : super(key: key);
@@ -86,8 +85,7 @@ class OAODWReviewScreen extends StatelessWidget {
                   ),
                 ),
                 Column(
-                  children:
-                  List<Widget>.generate(2, (int index) {
+                  children: List<Widget>.generate(2, (int index) {
                     return const OAODWReviewItemWidget();
                   }),
                 ),

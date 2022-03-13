@@ -49,11 +49,14 @@ flutter:
     - assets/icons/categories/
     - assets/icons/drawer-icon/
     - assets/icons/navigation-bar/
-    - assets/icons/stepper/
     - assets/icons/one-ad-item-details/
     - assets/icons/grid_ad_item_details/
+    - assets/icons/stepper/
+    - assets/icons/radio/
     - assets/img/
     - assets/img/main-screen/
+    - assets/img/radio/
+    - assets/img/radios/
     - assets/img/wizard/
 
   fonts:

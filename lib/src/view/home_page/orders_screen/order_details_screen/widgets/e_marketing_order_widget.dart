@@ -1,10 +1,8 @@
 import 'package:flutter/material.dart';
 
 import '../../../../../../generated/l10n.dart';
-import '../../../../../utils/helper.dart';
-import 'e_marketing_order_facebook_widget.dart';
-import 'e_marketing_order_instagram_widget.dart';
-import 'e_marketing_order_web_widget.dart';
+import '../../../../../utils/utils.dart';
+import '../order_details_screen.dart';
 
 class EMarketingOrderWidget extends StatelessWidget {
   final int number;

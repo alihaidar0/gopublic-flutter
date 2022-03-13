@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:gopublic/generated/l10n.dart';
+
+import '../../../../../generated/l10n.dart';
 
 class OffersCarouselItemWidget extends StatelessWidget {
   final String category;

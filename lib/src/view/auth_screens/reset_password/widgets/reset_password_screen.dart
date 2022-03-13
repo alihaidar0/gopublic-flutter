@@ -4,11 +4,9 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:formz/formz.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../utils/device_config.dart';
-import '../../../widgets/submit_button.dart';
-import '../bloc/reset_password_bloc.dart';
-import '../bloc/reset_password_visibility_bloc.dart';
-import 'reset_password_input.dart';
+import '../../../../utils/utils.dart';
+import '../../../widgets/widgets.dart';
+import '../reset_password.dart';
 
 class ResetPasswordScreen extends StatelessWidget {
   const ResetPasswordScreen({Key? key}) : super(key: key);

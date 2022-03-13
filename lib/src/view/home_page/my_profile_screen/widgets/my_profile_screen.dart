@@ -1,9 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../../../utils/device_config.dart';
-import '../bloc/my_profile_screen_bloc.dart';
-import 'my_profile_form.dart';
+import '../../../../utils/utils.dart';
+import '../my_profile_screen.dart';
 
 class MyProfileScreen extends StatelessWidget {
   const MyProfileScreen({Key? key}) : super(key: key);

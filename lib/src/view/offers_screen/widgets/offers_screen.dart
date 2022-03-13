@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../utils/device_config.dart';
-import '../../widgets/dialog_widget.dart';
+import '../../../utils/utils.dart';
+import '../../widgets/widgets.dart';
 
 class OffersScreen extends StatelessWidget {
   const OffersScreen({Key? key}) : super(key: key);

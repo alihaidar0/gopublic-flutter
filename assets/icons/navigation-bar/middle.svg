@@ -1,21 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="79" height="79" viewBox="0 0 79 79">
-  <defs>
-    <radialGradient id="radial-gradient" cx="0.5" cy="0.5" r="0.509" gradientTransform="translate(-0.204 0.429) rotate(-39.264)" gradientUnits="objectBoundingBox">
-      <stop offset="0" stop-color="#fbbb33"/>
-      <stop offset="1" stop-color="#ffbc00"/>
-    </radialGradient>
-    <radialGradient id="radial-gradient-2" cx="0.5" cy="0.5" r="0.509" gradientTransform="translate(-0.204 0.429) rotate(-39.264)" gradientUnits="objectBoundingBox">
-      <stop offset="0" stop-color="#022342"/>
-      <stop offset="1" stop-color="#022342"/>
-    </radialGradient>
-  </defs>
-  <g id="Group_1019" data-name="Group 1019" transform="translate(-143)">
-    <circle id="Ellipse_73" data-name="Ellipse 73" cx="39.5" cy="39.5" r="39.5" transform="translate(143)" fill="url(#radial-gradient)"/>
-    <g id="Ellipse_74" data-name="Ellipse 74" transform="translate(147 4)" stroke="#fff" stroke-width="1" fill="url(#radial-gradient-2)">
-      <circle cx="35.5" cy="35.5" r="35.5" stroke="none"/>
-      <circle cx="35.5" cy="35.5" r="35" fill="none"/>
+<svg height="79"
+    viewBox="0 0 79 79"
+    width="79"
+    xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <radialGradient
+            cx="0.5"
+            cy="0.5"
+            gradientTransform="translate(-0.204 0.429) rotate(-39.264)"
+            gradientUnits="objectBoundingBox"
+            id="radial-gradient"
+            r="0.509">
+            <stop
+                offset="0"
+                stop-color="#fbbb33" />
+            <stop
+                offset="1"
+                stop-color="#ffbc00" />
+        </radialGradient>
+        <radialGradient
+            cx="0.5"
+            cy="0.5"
+            gradientTransform="translate(-0.204 0.429) rotate(-39.264)"
+            gradientUnits="objectBoundingBox"
+            id="radial-gradient-2"
+            r="0.509">
+            <stop
+                offset="0"
+                stop-color="#022342" />
+            <stop
+                offset="1"
+                stop-color="#022342" />
+        </radialGradient>
+    </defs>
+    <g
+        data-name="Group 1019"
+        id="Group_1019"
+        transform="translate(-143)">
+        <circle
+            cx="39.5"
+            cy="39.5"
+            data-name="Ellipse 73"
+            fill="url(#radial-gradient)"
+            id="Ellipse_73"
+            r="39.5"
+            transform="translate(143)" />
+        <g
+            data-name="Ellipse 74"
+            fill="url(#radial-gradient-2)"
+            id="Ellipse_74"
+            stroke="#fff"
+            stroke-width="1"
+            transform="translate(147 4)">
+            <circle
+                cx="35.5"
+                cy="35.5"
+                r="35.5"
+                stroke="none" />
+            <circle
+                cx="35.5"
+                cy="35.5"
+                fill="none"
+                r="35" />
+        </g>
+        <path
+            d="M44.4,20.128h6.437c.368,0,.847-.125.827.518-.093,3.314.295,6.65-.516,9.93A24.9,24.9,0,0,1,26.678,49.906C16.614,49.982,8.54,46.083,3.358,37.3-4.542,23.936,2.14,6.519,16.918,1.533a26.948,26.948,0,0,1,20.274.95c.862.385,1.149.665.466,1.561-1.343,1.76-2.568,3.609-3.8,5.452a.917.917,0,0,1-1.37.412A16.461,16.461,0,0,0,11.829,33.493a16.645,16.645,0,0,0,18.117,7.593c6.27-1.537,10.109-5.587,11.98-11.663.2-.641.059-.842-.6-.817-.928.032-1.858-.02-2.786.02-.673.029-.9-.152-.719-.862a11.147,11.147,0,0,0-.444-6.844c-.245-.663-.049-.81.587-.8,2.143.022,4.289,0,6.434,0"
+            data-name="Path 1972"
+            fill="#fbbb33"
+            id="Path_1972"
+            transform="translate(156.661 14.645)" />
+        <path
+            d="M75.8,61.472c5.263-.382,10.147,5.061,10,10.374A10.421,10.421,0,0,1,75.129,81.82a10.169,10.169,0,0,1-9.861-10.354A9.913,9.913,0,0,1,75.8,61.472"
+            data-name="Path 1973"
+            fill="#fff"
+            id="Path_1973"
+            transform="translate(107.23 -32.835)" />
     </g>
-    <path id="Path_1972" data-name="Path 1972" d="M44.4,20.128h6.437c.368,0,.847-.125.827.518-.093,3.314.295,6.65-.516,9.93A24.9,24.9,0,0,1,26.678,49.906C16.614,49.982,8.54,46.083,3.358,37.3-4.542,23.936,2.14,6.519,16.918,1.533a26.948,26.948,0,0,1,20.274.95c.862.385,1.149.665.466,1.561-1.343,1.76-2.568,3.609-3.8,5.452a.917.917,0,0,1-1.37.412A16.461,16.461,0,0,0,11.829,33.493a16.645,16.645,0,0,0,18.117,7.593c6.27-1.537,10.109-5.587,11.98-11.663.2-.641.059-.842-.6-.817-.928.032-1.858-.02-2.786.02-.673.029-.9-.152-.719-.862a11.147,11.147,0,0,0-.444-6.844c-.245-.663-.049-.81.587-.8,2.143.022,4.289,0,6.434,0" transform="translate(156.661 14.645)" fill="#fbbb33"/>
-    <path id="Path_1973" data-name="Path 1973" d="M75.8,61.472c5.263-.382,10.147,5.061,10,10.374A10.421,10.421,0,0,1,75.129,81.82a10.169,10.169,0,0,1-9.861-10.354A9.913,9.913,0,0,1,75.8,61.472" transform="translate(107.23 -32.835)" fill="#fff"/>
-  </g>
 </svg>

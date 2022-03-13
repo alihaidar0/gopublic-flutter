@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:gopublic/generated/l10n.dart';
 
-import '../../../../utils/device_config.dart';
-import '../../../widgets/submit_button.dart';
-import 'godw_select_places_item_widget.dart';
+import '../../../../../generated/l10n.dart';
+import '../../../../utils/utils.dart';
+import '../../../widgets/widgets.dart';
+import '../../outdoor_wizard.dart';
 
 class GODWSelectPlacesWidget extends StatelessWidget {
   const GODWSelectPlacesWidget({Key? key}) : super(key: key);

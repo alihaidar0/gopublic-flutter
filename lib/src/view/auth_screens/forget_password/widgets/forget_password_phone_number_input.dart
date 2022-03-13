@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../bloc/forget_password_bloc.dart';
+import '../forget_password.dart';
 
 class ForgetPasswordPhoneNumberInput extends StatelessWidget {
   const ForgetPasswordPhoneNumberInput({Key? key}) : super(key: key);

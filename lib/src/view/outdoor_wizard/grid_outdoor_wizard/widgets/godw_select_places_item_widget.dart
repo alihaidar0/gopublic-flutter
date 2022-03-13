@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:gopublic/generated/l10n.dart';
-import 'package:gopublic/src/view/widgets/area_widget.dart';
+
+import '../../../../../generated/l10n.dart';
+import '../../../widgets/area_widget.dart';
 
 class GODWSelectPlacesItemWidget extends StatelessWidget {
   final String province;

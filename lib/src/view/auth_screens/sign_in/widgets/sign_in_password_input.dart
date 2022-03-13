@@ -2,8 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../../generated/l10n.dart';
-import '../bloc/sign_in_bloc.dart';
-import '../bloc/sign_in_password_visibility_bloc.dart';
+import '../sign_in.dart';
 
 class SignInPasswordInput extends StatelessWidget {
   final FocusNode focusNode;

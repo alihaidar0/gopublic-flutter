@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../bloc/my_profile_screen_bloc.dart';
+import '../my_profile_screen.dart';
 
 class MyProfileEmailInput extends StatelessWidget {
   const MyProfileEmailInput({Key? key}) : super(key: key);

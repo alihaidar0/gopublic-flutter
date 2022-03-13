@@ -2,11 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../utils/device_config.dart';
-import '../../widgets/province_widget.dart';
-import '../../widgets/stepper_widget.dart';
-import '../../widgets/submit_button.dart';
-import 'idw_select_places_widget.dart';
+import '../../../utils/utils.dart';
+import '../../widgets/widgets.dart';
+import '../indoor_wizard.dart';
 
 class IDWCampaignPlacesScreen extends StatelessWidget {
   const IDWCampaignPlacesScreen({Key? key}) : super(key: key);
@@ -40,7 +38,7 @@ class IDWCampaignPlacesScreen extends StatelessWidget {
             onPressed: () {
               Navigator.of(context).pushNamedAndRemoveUntil(
                 '/homePage',
-                    (Route<dynamic> route) => false,
+                (Route<dynamic> route) => false,
               );
             },
           ),
@@ -113,7 +111,7 @@ class IDWCampaignPlacesScreen extends StatelessWidget {
                     crossAxisAlignment: WrapCrossAlignment.start,
                     spacing: 10.0,
                     children:
-                    List<Widget>.generate(provinces.length, (int index) {
+                        List<Widget>.generate(provinces.length, (int index) {
                       return GestureDetector(
                         onTap: () {},
                         child: ProvinceWidget(

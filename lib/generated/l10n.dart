@@ -1,6 +1,7 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+
 import 'intl/messages_all.dart';
 
 // **************************************************************************
@@ -210,6 +211,16 @@ class S {
     );
   }
 
+  /// `Available radios`
+  String get availableRadios {
+    return Intl.message(
+      'Available radios',
+      name: 'availableRadios',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Back to main`
   String get backToMain {
     return Intl.message(
@@ -395,6 +406,16 @@ class S {
     return Intl.message(
       'Choose the type of advertisement',
       name: 'chooseTheTypeOfAdvertisement',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Choose the type of radio advertisement`
+  String get chooseTheTypeOfRadioAds {
+    return Intl.message(
+      'Choose the type of radio advertisement',
+      name: 'chooseTheTypeOfRadioAds',
       desc: '',
       args: [],
     );
@@ -670,16 +691,6 @@ class S {
     );
   }
 
-  /// `External transfer`
-  String get externalTransfer {
-    return Intl.message(
-      'External transfer',
-      name: 'externalTransfer',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `Facebook`
   String get facebook {
     return Intl.message(
@@ -950,6 +961,16 @@ class S {
     );
   }
 
+  /// `Narrations`
+  String get narrations {
+    return Intl.message(
+      'Narrations',
+      name: 'narrations',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Newscast`
   String get newscast {
     return Intl.message(
@@ -1190,6 +1211,16 @@ class S {
     );
   }
 
+  /// `External transfer`
+  String get outdoorStreaming {
+    return Intl.message(
+      'External transfer',
+      name: 'outdoorStreaming',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Page name`
   String get pageName {
     return Intl.message(
@@ -1372,6 +1403,16 @@ class S {
     );
   }
 
+  /// `Quick news`
+  String get quickNews {
+    return Intl.message(
+      'Quick news',
+      name: 'quickNews',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Radio`
   String get radio {
     return Intl.message(
@@ -1397,6 +1438,16 @@ class S {
     return Intl.message(
       'Radio name',
       name: 'radioName',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Radios`
+  String get radios {
+    return Intl.message(
+      'Radios',
+      name: 'radios',
       desc: '',
       args: [],
     );
@@ -1782,6 +1833,26 @@ class S {
     );
   }
 
+  /// `TV`
+  String get tv {
+    return Intl.message(
+      'TV',
+      name: 'tv',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `TV`
+  String get tvAd {
+    return Intl.message(
+      'TV',
+      name: 'tvAd',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `TV Ads`
   String get tvAds {
     return Intl.message(
@@ -1885,8 +1956,10 @@ class AppLocalizationDelegate extends LocalizationsDelegate<S> {
 
   @override
   bool isSupported(Locale locale) => _isSupported(locale);
+
   @override
   Future<S> load(Locale locale) => S.load(locale);
+
   @override
   bool shouldReload(AppLocalizationDelegate old) => false;
 

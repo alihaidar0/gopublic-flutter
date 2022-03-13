@@ -1,5 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="68" height="46" viewBox="0 0 68 46">
-  <g id="Group_1107" data-name="Group 1107" transform="translate(-153 -399)">
-    <text id="SMS" transform="translate(221 435)" fill="#f9f6ee" font-size="38" font-family="Calibri"><tspan x="-67.409" y="0">SMS</tspan></text>
-  </g>
+<svg height="46" viewBox="0 0 68 46" width="68" xmlns="http://www.w3.org/2000/svg">
+    <g data-name="Group 1107" id="Group_1107" transform="translate(-153 -399)">
+        <text fill="#f9f6ee" font-family="Calibri" font-size="38" id="SMS"
+            transform="translate(221 435)">
+            <tspan x="-67.409" y="0">SMS</tspan>
+        </text>
+    </g>
 </svg>

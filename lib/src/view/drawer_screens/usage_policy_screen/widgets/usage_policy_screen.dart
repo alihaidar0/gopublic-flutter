@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../utils/device_config.dart';
+import '../../../../utils/utils.dart';
 
 class UsagePolicyScreen extends StatelessWidget {
   const UsagePolicyScreen({Key? key}) : super(key: key);

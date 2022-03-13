@@ -2,11 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../utils/device_config.dart';
-import '../../../widgets/province_widget.dart';
-import '../../../widgets/stepper_widget.dart';
-import '../../../widgets/submit_button.dart';
-import 'oaodw_select_places_widget.dart';
+import '../../../../utils/utils.dart';
+import '../../../widgets/widgets.dart';
+import '../../outdoor_wizard.dart';
 
 class OAODWCampaignPlacesScreen extends StatelessWidget {
   const OAODWCampaignPlacesScreen({Key? key}) : super(key: key);

@@ -21,6 +21,7 @@ class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'en';
 
   final messages = _notInlinedMessages(_notInlinedMessages);
+
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
         "about": MessageLookupByLibrary.simpleMessage("About"),
         "aboutTheApp": MessageLookupByLibrary.simpleMessage("About the app"),
@@ -42,6 +43,8 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("Another request"),
         "availableAds": MessageLookupByLibrary.simpleMessage("Available ads"),
         "availableGrid": MessageLookupByLibrary.simpleMessage("Available grid"),
+        "availableRadios":
+            MessageLookupByLibrary.simpleMessage("Available radios"),
         "backToMain": MessageLookupByLibrary.simpleMessage("Back to main"),
         "bill": MessageLookupByLibrary.simpleMessage("Bill"),
         "billDetails": MessageLookupByLibrary.simpleMessage("Bill details"),
@@ -67,6 +70,8 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("Choose a payment method"),
         "chooseTheTypeOfAdvertisement": MessageLookupByLibrary.simpleMessage(
             "Choose the type of advertisement"),
+        "chooseTheTypeOfRadioAds": MessageLookupByLibrary.simpleMessage(
+            "Choose the type of radio advertisement"),
         "complete": MessageLookupByLibrary.simpleMessage("Complete"),
         "confirm": MessageLookupByLibrary.simpleMessage("Confirm"),
         "confirmIdentity":
@@ -110,8 +115,6 @@ class MessageLookup extends MessageLookupByLibrary {
             "Password should be at least 8 characters with at least one letter and number"),
         "errorInPhoneNumberInput": MessageLookupByLibrary.simpleMessage(
             "Please ensure the phone number entered is valid"),
-        "externalTransfer":
-            MessageLookupByLibrary.simpleMessage("External transfer"),
         "facebook": MessageLookupByLibrary.simpleMessage("Facebook"),
         "facebookAd": MessageLookupByLibrary.simpleMessage("Facebook ad"),
         "features": MessageLookupByLibrary.simpleMessage("Features"),
@@ -145,6 +148,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("message Package"),
         "myCampaigns": MessageLookupByLibrary.simpleMessage("My campaigns"),
         "myProfile": MessageLookupByLibrary.simpleMessage("My profile"),
+        "narrations": MessageLookupByLibrary.simpleMessage("Narrations"),
         "newscast": MessageLookupByLibrary.simpleMessage("Newscast"),
         "newscastDuration":
             MessageLookupByLibrary.simpleMessage("Newscast duration"),
@@ -173,6 +177,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "orders": MessageLookupByLibrary.simpleMessage("Orders"),
         "outdoor": MessageLookupByLibrary.simpleMessage("Outdoor"),
         "outdoorAds": MessageLookupByLibrary.simpleMessage("Outdoor Ads"),
+        "outdoorStreaming":
+            MessageLookupByLibrary.simpleMessage("External transfer"),
         "pageName": MessageLookupByLibrary.simpleMessage("Page name"),
         "panel": MessageLookupByLibrary.simpleMessage("Panel"),
         "paragraphName": MessageLookupByLibrary.simpleMessage("Paragraph name"),
@@ -201,9 +207,11 @@ class MessageLookup extends MessageLookupByLibrary {
         "province": MessageLookupByLibrary.simpleMessage("Provence"),
         "publicationDuration":
             MessageLookupByLibrary.simpleMessage("Publication duration"),
+        "quickNews": MessageLookupByLibrary.simpleMessage("Quick news"),
         "radio": MessageLookupByLibrary.simpleMessage("Radio"),
         "radioAds": MessageLookupByLibrary.simpleMessage("Radio Ads"),
         "radioName": MessageLookupByLibrary.simpleMessage("Radio name"),
+        "radios": MessageLookupByLibrary.simpleMessage("Radios"),
         "recordingType": MessageLookupByLibrary.simpleMessage("Recording type"),
         "register": MessageLookupByLibrary.simpleMessage("Register"),
         "registerANewAccount":
@@ -260,6 +268,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "totalServices": MessageLookupByLibrary.simpleMessage("Total services"),
         "transferDuration":
             MessageLookupByLibrary.simpleMessage("Transfer duration"),
+        "tv": MessageLookupByLibrary.simpleMessage("TV"),
+        "tvAd": MessageLookupByLibrary.simpleMessage("TV"),
         "tvAds": MessageLookupByLibrary.simpleMessage("TV Ads"),
         "typeOfService":
             MessageLookupByLibrary.simpleMessage("Type of service"),

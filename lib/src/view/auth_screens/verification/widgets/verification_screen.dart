@@ -2,9 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../utils/device_config.dart';
-import '../../../widgets/submit_button.dart';
-import 'verification_code_input.dart';
+import '../../../../utils/utils.dart';
+import '../../../widgets/widgets.dart';
+import '../verification.dart';
 
 class VerificationScreen extends StatelessWidget {
   const VerificationScreen({Key? key}) : super(key: key);

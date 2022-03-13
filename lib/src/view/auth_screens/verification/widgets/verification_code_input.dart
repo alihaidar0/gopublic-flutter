@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../../generated/l10n.dart';
-import '../bloc/verification_bloc.dart';
+import '../verification.dart';
 
 class VerificationCodeInput extends StatelessWidget {
   const VerificationCodeInput({Key? key}) : super(key: key);

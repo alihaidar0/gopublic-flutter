@@ -3,13 +3,9 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../generated/l10n.dart';
-import '../../../utils/device_config.dart';
-import '../../widgets/counter_widget.dart';
-import '../../widgets/date_picker_widget.dart';
-import '../../widgets/invalid_date_widget.dart';
-import '../../widgets/stepper_widget.dart';
-import '../../widgets/submit_button.dart';
-import '../bloc/indoor_wizard_bloc.dart';
+import '../../../utils/utils.dart';
+import '../../widgets/widgets.dart';
+import '../indoor_wizard.dart';
 
 class IndoorWizardScreen extends StatelessWidget {
   const IndoorWizardScreen({Key? key}) : super(key: key);
@@ -36,7 +32,7 @@ class IndoorWizardScreen extends StatelessWidget {
             onPressed: () {
               Navigator.of(context).pushNamedAndRemoveUntil(
                 '/homePage',
-                    (Route<dynamic> route) => false,
+                (Route<dynamic> route) => false,
               );
             },
           ),
@@ -112,8 +108,7 @@ class IndoorWizardScreen extends StatelessWidget {
                       S.of(context).campaignStartDate + ':',
                       style: Theme.of(context).textTheme.headline3,
                     ),
-                    BlocBuilder<IndoorWizardBloc,
-                        IndoorWizardState>(
+                    BlocBuilder<IndoorWizardBloc, IndoorWizardState>(
                       builder: (context, gridOutdoorWizardState) {
                         return DatePickerWidget(
                           deliveryDay: gridOutdoorWizardState.date,
@@ -136,8 +131,7 @@ class IndoorWizardScreen extends StatelessWidget {
                       S.of(context).campaignDuration + ':',
                       style: Theme.of(context).textTheme.headline3,
                     ),
-                    BlocBuilder<IndoorWizardBloc,
-                        IndoorWizardState>(
+                    BlocBuilder<IndoorWizardBloc, IndoorWizardState>(
                       builder: (context, gridOutdoorWizardState) {
                         return CounterWidget(
                           duration: gridOutdoorWizardState.duration,

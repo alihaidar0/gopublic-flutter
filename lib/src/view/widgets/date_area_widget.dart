@@ -28,7 +28,7 @@ class DateAreaWidget extends StatelessWidget {
               border: Border.all(
                 color: active
                     ? Theme.of(context).colorScheme.primary
-                    : Theme.of(context).colorScheme.primaryVariant,
+                    : Theme.of(context).colorScheme.primaryContainer,
               ),
               color: active && pressed
                   ? Theme.of(context).colorScheme.primary
@@ -41,7 +41,7 @@ class DateAreaWidget extends StatelessWidget {
                   ? Theme.of(context).textTheme.headline6
                   : Theme.of(context).textTheme.headline6?.merge(
                         TextStyle(
-                          color: Theme.of(context).colorScheme.primaryVariant,
+                          color: Theme.of(context).colorScheme.primaryContainer,
                         ),
                       ),
             ),
@@ -56,7 +56,7 @@ class DateAreaWidget extends StatelessWidget {
                   ? Theme.of(context).textTheme.headline6
                   : Theme.of(context).textTheme.headline6?.merge(
                         TextStyle(
-                          color: Theme.of(context).colorScheme.primaryVariant,
+                          color: Theme.of(context).colorScheme.primaryContainer,
                         ),
                       ),
             ),

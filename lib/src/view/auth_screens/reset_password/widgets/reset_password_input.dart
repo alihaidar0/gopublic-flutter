@@ -2,8 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../bloc/reset_password_bloc.dart';
-import '../bloc/reset_password_visibility_bloc.dart';
+import '../reset_password.dart';
 
 class ResetPasswordInput extends StatelessWidget {
   const ResetPasswordInput({Key? key}) : super(key: key);

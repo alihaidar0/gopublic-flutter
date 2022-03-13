@@ -7,15 +7,15 @@ abstract class GridOutdoorWizardEvent extends Equatable {
   List<Object?> get props => [];
 }
 
-class ChangeDateEvent extends GridOutdoorWizardEvent {
+class GridOutdoorChangeDateEvent extends GridOutdoorWizardEvent {
   final DateTime date;
 
-  const ChangeDateEvent({required this.date});
+  const GridOutdoorChangeDateEvent({required this.date});
 
   @override
   List<Object> get props => [date];
 }
 
-class IncrementEvent extends GridOutdoorWizardEvent {}
+class GridOutdoorIncrementEvent extends GridOutdoorWizardEvent {}
 
-class DecrementEvent extends GridOutdoorWizardEvent {}
+class GridOutdoorDecrementEvent extends GridOutdoorWizardEvent {}

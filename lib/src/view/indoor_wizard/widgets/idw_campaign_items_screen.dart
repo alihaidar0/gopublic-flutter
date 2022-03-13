@@ -2,11 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../utils/device_config.dart';
-import '../../widgets/available_ads_widget.dart';
-import '../../widgets/dialog_widget.dart';
-import '../../widgets/selected_ads_carousel_widget.dart';
-import '../../widgets/stepper_widget.dart';
+import '../../../utils/utils.dart';
+import '../../widgets/widgets.dart';
 
 class IDWCampaignItemsScreen extends StatelessWidget {
   const IDWCampaignItemsScreen({Key? key}) : super(key: key);
@@ -223,7 +220,6 @@ class IDWCampaignItemsScreen extends StatelessWidget {
                     ),
                   ),
                   onTap: () {
-
                     showDialog(
                       context: context,
                       builder: (_) => DialogWidget(
@@ -239,7 +235,6 @@ class IDWCampaignItemsScreen extends StatelessWidget {
                         Navigator.of(context).pushNamed('/categoriesScreen');
                       }
                     });
-
                   },
                 ),
               ),

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../../utils/helper.dart';
+import '../../utils/utils.dart';
 
 class AvailableAdsWidget extends StatelessWidget {
   final double width;
@@ -36,7 +36,8 @@ class AvailableAdsWidget extends StatelessWidget {
         decoration: BoxDecoration(
           color: Theme.of(context).colorScheme.onBackground,
           borderRadius: const BorderRadius.all(Radius.circular(10)),
-          border: Border.all(color: Theme.of(context).colorScheme.primaryContainer),
+          border:
+              Border.all(color: Theme.of(context).colorScheme.primaryContainer),
         ),
         child: ClipRRect(
           borderRadius: BorderRadius.circular(10),

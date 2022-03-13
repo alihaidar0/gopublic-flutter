@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../utils/helper.dart';
-import '../../../widgets/submit_button.dart';
+import '../../../../utils/utils.dart';
+import '../../../widgets/widgets.dart';
 
 class OrderWidget extends StatelessWidget {
   final int orderNumber;

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-import '../../utils/device_config.dart';
-import 'submit_button.dart';
+import '../../utils/utils.dart';
+import 'widgets.dart';
 
 class DialogWidget extends StatelessWidget {
   final String? title;

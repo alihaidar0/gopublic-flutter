@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:gopublic/generated/l10n.dart';
 
-import '../../../utils/device_config.dart';
-import '../../widgets/submit_button.dart';
-import 'idw_select_places_item_widget.dart';
+import '../../../../generated/l10n.dart';
+import '../../../utils/utils.dart';
+import '../../widgets/widgets.dart';
+import '../indoor_wizard.dart';
 
 class IDWSelectPlacesWidget extends StatelessWidget {
   const IDWSelectPlacesWidget({Key? key}) : super(key: key);
@@ -52,10 +52,10 @@ class IDWSelectPlacesWidget extends StatelessWidget {
                 ),
                 index < 2
                     ? const Divider(
-                  height: 8,
-                  thickness: 1,
-                  color: Colors.white,
-                )
+                        height: 8,
+                        thickness: 1,
+                        color: Colors.white,
+                      )
                     : const SizedBox(),
               ],
             );
@@ -78,7 +78,7 @@ class IDWSelectPlacesWidget extends StatelessWidget {
   }
 
   Widget buildSheet(
-      context, double height, double width, Color color, String province) =>
+          context, double height, double width, Color color, String province) =>
       SizedBox(
         height: height * 0.7,
         child: Column(
@@ -95,7 +95,7 @@ class IDWSelectPlacesWidget extends StatelessWidget {
             Container(
               decoration: BoxDecoration(
                 borderRadius:
-                const BorderRadius.vertical(top: Radius.circular(10)),
+                    const BorderRadius.vertical(top: Radius.circular(10)),
                 color: color,
               ),
               padding: const EdgeInsets.symmetric(vertical: 15),
@@ -110,10 +110,10 @@ class IDWSelectPlacesWidget extends StatelessWidget {
                   Text(
                     province,
                     style: Theme.of(context).textTheme.headline1?.merge(
-                      TextStyle(
-                        color: Theme.of(context).colorScheme.secondary,
-                      ),
-                    ),
+                          TextStyle(
+                            color: Theme.of(context).colorScheme.secondary,
+                          ),
+                        ),
                   ),
                 ],
               ),

@@ -64,7 +64,7 @@ ThemeData lightTheme = ThemeData(
   shadowColor: const Color(0xffE09E45),
 
   /// 12
-  ///It is the background color of the Scaffold widget.
+  ///It is the background color of the Scaffold widgets.
   scaffoldBackgroundColor: const Color(0xFFFAFAFA),
 
   /// 13
@@ -75,7 +75,7 @@ ThemeData lightTheme = ThemeData(
 
   /// 14
   /// This is the color of Material when used as a Card
-  /// i.e. default color for Card widget.
+  /// i.e. default color for Card widgets.
   cardColor: const Color(0xaaF5E0C3),
 
   /// 15
@@ -89,7 +89,7 @@ ThemeData lightTheme = ThemeData(
 
   /// 17
   /// The hover color is used to indicate when a pointer is hovering over
-  /// a component or widget.
+  /// a component or widgets.
   hoverColor: const Color(0xFFFBBB33),
 
   /// 18
@@ -836,7 +836,7 @@ ThemeData darkTheme = ThemeData(
   shadowColor: const Color(0xffE09E45),
 
   /// 12
-  ///It is the background color of the Scaffold widget.
+  ///It is the background color of the Scaffold widgets.
   scaffoldBackgroundColor: const Color(0xffB5BFD3),
 
   /// 13
@@ -847,7 +847,7 @@ ThemeData darkTheme = ThemeData(
 
   /// 14
   /// This is the color of Material when used as a Card
-  /// i.e. default color for Card widget.
+  /// i.e. default color for Card widgets.
   cardColor: const Color(0xaaF5E0C3),
 
   /// 15
@@ -861,7 +861,7 @@ ThemeData darkTheme = ThemeData(
 
   /// 17
   /// The hover color is used to indicate when a pointer is hovering over
-  /// a component or widget.
+  /// a component or widgets.
   hoverColor: const Color(0xffDEC29B),
 
   /// 18

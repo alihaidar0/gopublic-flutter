@@ -2,12 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../../../generated/l10n.dart';
-import '../../../../../utils/device_config.dart';
-import 'e_marketing_order_widget.dart';
-import 'order_bill_details_widget.dart';
-import 'outdoor_order_widget.dart';
-import 'radio_order_widget.dart';
-import 'sms_order_widget.dart';
+import '../../../../../utils/utils.dart';
+import '../order_details_screen.dart';
 
 class OrderDetailsScreen extends StatelessWidget {
   final int orderNumber;

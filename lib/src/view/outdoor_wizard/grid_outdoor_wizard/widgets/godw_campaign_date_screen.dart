@@ -3,13 +3,9 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../../generated/l10n.dart';
-import '../../../../utils/device_config.dart';
-import '../../../widgets/counter_widget.dart';
-import '../../../widgets/date_picker_widget.dart';
-import '../../../widgets/invalid_date_widget.dart';
-import '../../../widgets/stepper_widget.dart';
-import '../../../widgets/submit_button.dart';
-import '../bloc/grid_outdoor_wizard_bloc.dart';
+import '../../../../utils/utils.dart';
+import '../../../widgets/widgets.dart';
+import '../../outdoor_wizard.dart';
 
 class GODWCampaignDateScreen extends StatelessWidget {
   const GODWCampaignDateScreen({Key? key}) : super(key: key);
@@ -118,9 +114,8 @@ class GODWCampaignDateScreen extends StatelessWidget {
                         return DatePickerWidget(
                           deliveryDay: gridOutdoorWizardState.date,
                           onChanged: (deliveryDay) {
-                            context
-                                .read<GridOutdoorWizardBloc>()
-                                .add(ChangeDateEvent(date: deliveryDay));
+                            context.read<GridOutdoorWizardBloc>().add(
+                                GridOutdoorChangeDateEvent(date: deliveryDay));
                           },
                         );
                       },
@@ -143,12 +138,12 @@ class GODWCampaignDateScreen extends StatelessWidget {
                           increment: () {
                             context
                                 .read<GridOutdoorWizardBloc>()
-                                .add(IncrementEvent());
+                                .add(GridOutdoorIncrementEvent());
                           },
                           decrement: () {
                             context
                                 .read<GridOutdoorWizardBloc>()
-                                .add(DecrementEvent());
+                                .add(GridOutdoorDecrementEvent());
                           },
                         );
                       },

@@ -1,43 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import 'src/view/auth_screens/forget_password/bloc/forget_password_bloc.dart';
-import 'src/view/auth_screens/forget_password/widgets/forget_password_screen.dart';
-import 'src/view/auth_screens/register/bloc/register_bloc.dart';
-import 'src/view/auth_screens/register/widgets/register_screen.dart';
-import 'src/view/auth_screens/reset_password/bloc/reset_password_bloc.dart';
-import 'src/view/auth_screens/reset_password/widgets/reset_password_screen.dart';
-import 'src/view/auth_screens/sign_in/bloc/sign_in_bloc.dart';
-import 'src/view/auth_screens/sign_in/widgets/sign_in_screen.dart';
-import 'src/view/auth_screens/verification/bloc/verification_bloc.dart';
-import 'src/view/auth_screens/verification/widgets/verification_screen.dart';
-import 'src/view/categories_screen/widgets/categories_screen.dart';
-import 'src/view/drawer_screens/about_us_screen/widgets/about_us_screen.dart';
-import 'src/view/drawer_screens/advertising_plan_screen/widgets/advertising_plan_screen.dart';
-import 'src/view/drawer_screens/notifications_screen/widgets/notifications_screen.dart';
-import 'src/view/drawer_screens/settings_screen/bloc/settings_bloc.dart';
-import 'src/view/drawer_screens/settings_screen/widgets/settings_screen.dart';
-import 'src/view/drawer_screens/usage_policy_screen/widgets/usage_policy_screen.dart';
-import 'src/view/home_page/bloc/home_page_bloc.dart';
-import 'src/view/home_page/orders_screen/order_details_screen/widgets/order_details_screen.dart';
-import 'src/view/home_page/widgets/home_page.dart';
-import 'src/view/indoor_wizard/bloc/indoor_wizard_bloc.dart';
-import 'src/view/indoor_wizard/widgets/indoor_wizard_screen.dart';
-import 'src/view/indoor_wizard/widgets/idw_campaign_places_screen.dart';
-import 'src/view/indoor_wizard/widgets/idw_campaign_items_screen.dart';
-import 'src/view/offers_screen/widgets/offers_screen.dart';
-import 'src/view/outdoor_wizard/grid_outdoor_wizard/bloc/grid_outdoor_wizard_bloc.dart';
-import 'src/view/outdoor_wizard/grid_outdoor_wizard/widgets/godw_campaign_date_screen.dart';
-import 'src/view/outdoor_wizard/grid_outdoor_wizard/widgets/godw_campaign_items_screen.dart';
-import 'src/view/outdoor_wizard/grid_outdoor_wizard/widgets/godw_campaign_places_Screen.dart';
-import 'src/view/outdoor_wizard/one_ad_outdoor_wizard/bloc/one_ad_outdoor_wizard_bloc.dart';
-import 'src/view/outdoor_wizard/one_ad_outdoor_wizard/widgets/oaodw_campaign_date_screen.dart';
-import 'src/view/outdoor_wizard/one_ad_outdoor_wizard/widgets/oaodw_campaign_items_screen.dart';
-import 'src/view/outdoor_wizard/one_ad_outdoor_wizard/widgets/oaodw_campaign_places_screen.dart';
-import 'src/view/outdoor_wizard/one_ad_outdoor_wizard/widgets/oaodw_review_screen.dart';
-import 'src/view/outdoor_wizard/widgets/outdoor_wizard_screen.dart';
-import 'src/view/splash_screen/bloc/splash_screen_bloc.dart';
-import 'src/view/splash_screen/widgets/splash_screen.dart';
+import 'src/view/view.dart';
 
 class AppRouter {
   ///splash_screen
@@ -233,6 +197,14 @@ class AppRouter {
             value: _indoorWizardBloc,
             child: const IDWCampaignItemsScreen(),
           ),
+        );
+      case '/radioWizardScreen':
+        return MaterialPageRoute(
+          builder: (_) => const RadioWizardScreen(),
+        );
+      case '/narrationsRadioScreen':
+        return MaterialPageRoute(
+          builder: (_) => const NarrationsRadioScreen(),
         );
       default:
         return MaterialPageRoute(

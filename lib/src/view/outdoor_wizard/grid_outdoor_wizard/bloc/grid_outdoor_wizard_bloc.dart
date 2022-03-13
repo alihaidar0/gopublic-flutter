@@ -11,21 +11,21 @@ class GridOutdoorWizardBloc
 
   GridOutdoorWizardBloc()
       : super(GridOutdoorWizardState(date: DateTime.now(), duration: 0)) {
-    on<ChangeDateEvent>((event, emit) {
+    on<GridOutdoorChangeDateEvent>((event, emit) {
       date = event.date;
       emit(GridOutdoorWizardState(
         date: date,
         duration: duration,
       ));
     });
-    on<IncrementEvent>((event, emit) {
+    on<GridOutdoorIncrementEvent>((event, emit) {
       duration++;
       emit(GridOutdoorWizardState(
         date: date,
         duration: duration,
       ));
     });
-    on<DecrementEvent>((event, emit) {
+    on<GridOutdoorDecrementEvent>((event, emit) {
       duration--;
       emit(GridOutdoorWizardState(
         date: date,

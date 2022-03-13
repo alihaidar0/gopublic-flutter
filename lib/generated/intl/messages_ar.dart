@@ -21,6 +21,7 @@ class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'ar';
 
   final messages = _notInlinedMessages(_notInlinedMessages);
+
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
         "about": MessageLookupByLibrary.simpleMessage("حول"),
         "aboutTheApp": MessageLookupByLibrary.simpleMessage("حول التطبيق"),
@@ -44,6 +45,8 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("الإعلانات المتاحة"),
         "availableGrid":
             MessageLookupByLibrary.simpleMessage("الشبكات المتاحة"),
+        "availableRadios":
+            MessageLookupByLibrary.simpleMessage("الإذاعات المتاحة"),
         "backToMain": MessageLookupByLibrary.simpleMessage("عودة إلى الرئيسية"),
         "bill": MessageLookupByLibrary.simpleMessage("فاتورة"),
         "billDetails": MessageLookupByLibrary.simpleMessage("تفاصيل الفاتورة"),
@@ -68,6 +71,8 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("اختر طريقة الدفع"),
         "chooseTheTypeOfAdvertisement":
             MessageLookupByLibrary.simpleMessage("اختر نوع الإعلان"),
+        "chooseTheTypeOfRadioAds":
+            MessageLookupByLibrary.simpleMessage("اختر نوع إعلانات الراديو"),
         "complete": MessageLookupByLibrary.simpleMessage("تم"),
         "confirm": MessageLookupByLibrary.simpleMessage("تأكيد"),
         "confirmIdentity": MessageLookupByLibrary.simpleMessage("تأكيد الهوية"),
@@ -111,7 +116,6 @@ class MessageLookup extends MessageLookupByLibrary {
             "كلمة المرور يجب ان تتكون من 8 محارف وعلى الاقل حرف و رقم"),
         "errorInPhoneNumberInput": MessageLookupByLibrary.simpleMessage(
             "الرجاء التأكد أن رقم الجوال المدخل صالح"),
-        "externalTransfer": MessageLookupByLibrary.simpleMessage("نقل خارجي"),
         "facebook": MessageLookupByLibrary.simpleMessage("فيس بوك"),
         "facebookAd": MessageLookupByLibrary.simpleMessage("إعلان فيسبوك"),
         "features": MessageLookupByLibrary.simpleMessage("الميزات"),
@@ -144,6 +148,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "messagePackage": MessageLookupByLibrary.simpleMessage("باقة رسائل"),
         "myCampaigns": MessageLookupByLibrary.simpleMessage("حملاتي"),
         "myProfile": MessageLookupByLibrary.simpleMessage("الملف الشخصي"),
+        "narrations": MessageLookupByLibrary.simpleMessage("نشرات"),
         "newscast": MessageLookupByLibrary.simpleMessage("نشرة"),
         "newscastDuration": MessageLookupByLibrary.simpleMessage("مدة النشرة"),
         "newscastTimes": MessageLookupByLibrary.simpleMessage("أوقات النشرة"),
@@ -169,6 +174,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "orders": MessageLookupByLibrary.simpleMessage("الطلبات"),
         "outdoor": MessageLookupByLibrary.simpleMessage("طرقي"),
         "outdoorAds": MessageLookupByLibrary.simpleMessage("إعلانات طرقية"),
+        "outdoorStreaming": MessageLookupByLibrary.simpleMessage("نقل خارجي"),
         "pageName": MessageLookupByLibrary.simpleMessage("اسم الصفحة"),
         "panel": MessageLookupByLibrary.simpleMessage("لوحة"),
         "paragraphName": MessageLookupByLibrary.simpleMessage("اسم الفقرة"),
@@ -197,9 +203,11 @@ class MessageLookup extends MessageLookupByLibrary {
         "province": MessageLookupByLibrary.simpleMessage("المحافظة"),
         "publicationDuration":
             MessageLookupByLibrary.simpleMessage("مدة النشر"),
+        "quickNews": MessageLookupByLibrary.simpleMessage("خبر سريع"),
         "radio": MessageLookupByLibrary.simpleMessage("راديو"),
         "radioAds": MessageLookupByLibrary.simpleMessage("إعلانات راديو"),
         "radioName": MessageLookupByLibrary.simpleMessage("اسم الإذاعة"),
+        "radios": MessageLookupByLibrary.simpleMessage("الإذاعات"),
         "recordingType": MessageLookupByLibrary.simpleMessage("نوع التسجيل"),
         "register": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
         "registerANewAccount":
@@ -252,6 +260,8 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("المجموع قبل الضريبة"),
         "totalServices": MessageLookupByLibrary.simpleMessage("مجموع الخدمات"),
         "transferDuration": MessageLookupByLibrary.simpleMessage("مدة النقل"),
+        "tv": MessageLookupByLibrary.simpleMessage("تلفزيون"),
+        "tvAd": MessageLookupByLibrary.simpleMessage("تلفزيون اعلاني"),
         "tvAds": MessageLookupByLibrary.simpleMessage("إعلانات تلفزيونية"),
         "typeOfService": MessageLookupByLibrary.simpleMessage("نوع الخدمة"),
         "typesOfServices":

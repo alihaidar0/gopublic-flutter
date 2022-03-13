@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 
 import '../../../../../../generated/l10n.dart';
-import '../../../../utils/helper.dart';
+import '../../../../utils/utils.dart';
 
 class OAODWReviewItemWidget extends StatelessWidget {
   const OAODWReviewItemWidget({Key? key}) : super(key: key);
@@ -29,11 +29,10 @@ class OAODWReviewItemWidget extends StatelessWidget {
                   child: Text(
                     S.of(context).singlePanel,
                     style: Theme.of(context).textTheme.headline5?.merge(
-                      TextStyle(
-                        color:
-                        Theme.of(context).colorScheme.secondary,
-                      ),
-                    ),
+                          TextStyle(
+                            color: Theme.of(context).colorScheme.secondary,
+                          ),
+                        ),
                   ),
                 ),
               ],

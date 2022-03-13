@@ -3,12 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../../generated/l10n.dart';
-import '../bloc/home_page_bloc.dart';
-import '../cart_screen/widgets/cart_screen.dart';
-import '../main_screen/widgets/main_screen.dart';
-import '../my_profile_screen/widgets/my_profile_screen.dart';
-import '../orders_screen/widgets/orders_screen.dart';
-import 'drawer_widget.dart';
+import '../home_page.dart';
 
 class HomePage extends StatelessWidget {
   HomePage({Key? key}) : super(key: key);
