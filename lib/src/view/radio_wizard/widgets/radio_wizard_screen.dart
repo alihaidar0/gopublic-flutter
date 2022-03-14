@@ -96,7 +96,9 @@ class RadioWizardScreen extends StatelessWidget {
                     ),
                     RadioWizardWidget(
                       size: deviceData.screenWidth * 0.4,
-                      onTap: () {},
+                      onTap: () {
+                        Navigator.of(context).pushNamed('/hostingRadioScreen');
+                      },
                       category: S.of(context).hosting,
                       image: 'assets/img/radio/hosting.png',
                     ),
@@ -109,7 +111,10 @@ class RadioWizardScreen extends StatelessWidget {
                   children: [
                     RadioWizardWidget(
                       size: deviceData.screenWidth * 0.4,
-                      onTap: () {},
+                      onTap: () {
+                        Navigator.of(context)
+                            .pushNamed('/sponsorshipRadioScreen');
+                      },
                       category: S.of(context).sponsoringAParagraph,
                       image: 'assets/img/radio/sponsorship.png',
                     ),
@@ -134,7 +139,10 @@ class RadioWizardScreen extends StatelessWidget {
                     ),
                     RadioWizardWidget(
                       size: deviceData.screenWidth * 0.4,
-                      onTap: () {},
+                      onTap: () {
+                        Navigator.of(context)
+                            .pushNamed('/tvRadioScreen');
+                      },
                       category: S.of(context).tvAd,
                       image: 'assets/img/radio/tv.png',
                     ),
@@ -147,7 +155,10 @@ class RadioWizardScreen extends StatelessWidget {
                   children: [
                     RadioWizardWidget(
                       size: deviceData.screenWidth * 0.4,
-                      onTap: () {},
+                      onTap: () {
+                        Navigator.of(context)
+                            .pushNamed('/quickNewsRadioScreen');
+                      },
                       category: S.of(context).quickNews,
                       image: 'assets/img/radio/quick-news.png',
                     ),

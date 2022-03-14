@@ -4,18 +4,20 @@ class CounterWidget extends StatelessWidget {
   final VoidCallback increment;
   final VoidCallback decrement;
   final int duration;
+  final double width;
 
   const CounterWidget({
     Key? key,
     required this.increment,
     required this.decrement,
     required this.duration,
+    required this.width,
   }) : super(key: key);
 
   @override
   Widget build(BuildContext context) {
     return Container(
-      width: 130,
+      width: width,
       height: 40,
       decoration: BoxDecoration(
         borderRadius: const BorderRadius.all(Radius.circular(10)),

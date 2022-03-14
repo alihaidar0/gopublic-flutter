@@ -305,7 +305,7 @@ ThemeData lightTheme = ThemeData(
     /// The smallest style.
     overline: TextStyle(
       fontFamily: 'AwanZaman',
-      fontSize: 8.0,
+      fontSize: 17.0,
       fontWeight: FontWeight.w500,
       color: Colors.white,
       height: 1.0,
@@ -465,7 +465,7 @@ ThemeData lightTheme = ThemeData(
       fontFamily: 'AwanZaman',
       fontSize: 20.0,
       fontWeight: FontWeight.w500,
-      color: Colors.white,
+      color: Color(0xFF707070),
       height: 1.2,
     ),
     errorStyle: const TextStyle(
@@ -504,7 +504,7 @@ ThemeData lightTheme = ThemeData(
       height: 1.2,
     ),
     filled: false,
-    fillColor: Colors.white,
+    fillColor: const Color(0xFF022342),
     focusColor: Colors.white,
     hoverColor: Colors.white,
     border: OutlineInputBorder(
@@ -665,7 +665,7 @@ ThemeData lightTheme = ThemeData(
     secondaryContainer: const Color(0xFFEA9F00),
 
     /// Theme.of(context).colorScheme.onSecondaryContainer
-    onSecondaryContainer: const Color(0xFF707070),
+    onSecondaryContainer: const Color(0xFFF9F6EE),
 
     /// Theme.of(context).colorScheme.tertiary
     tertiary: const Color(0xFFF9F6EE),

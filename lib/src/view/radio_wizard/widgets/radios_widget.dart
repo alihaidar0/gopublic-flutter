@@ -7,12 +7,16 @@ class RadiosWidget extends StatelessWidget {
   final String radioName;
   final String radioImage;
   final double width;
+  final VoidCallback onTapDemand;
+  final VoidCallback onTapReview;
 
   const RadiosWidget({
     Key? key,
     required this.radioName,
     required this.radioImage,
     required this.width,
+    required this.onTapDemand,
+    required this.onTapReview,
   }) : super(key: key);
 
   @override
@@ -57,13 +61,17 @@ class RadiosWidget extends StatelessWidget {
                         radioName,
                         style: Theme.of(context).primaryTextTheme.headline4,
                       ),
-                      Text(
-                        S.of(context).review,
-                        style: Theme.of(context).textTheme.subtitle2?.merge(
-                              TextStyle(
-                                color: Theme.of(context).colorScheme.secondary,
+                      InkWell(
+                        onTap: onTapReview,
+                        child: Text(
+                          S.of(context).review,
+                          style: Theme.of(context).textTheme.subtitle2?.merge(
+                                TextStyle(
+                                  color:
+                                      Theme.of(context).colorScheme.secondary,
+                                ),
                               ),
-                            ),
+                        ),
                       ),
                     ],
                   ),
@@ -87,7 +95,7 @@ class RadiosWidget extends StatelessWidget {
                               const BorderRadius.all(Radius.circular(6)),
                           border: Border.all(
                             color: Theme.of(context).colorScheme.secondary,
-                            width: 1,
+                            width: 0.5,
                           ),
                           color: Theme.of(context).colorScheme.onBackground,
                         ),
@@ -105,7 +113,7 @@ class RadiosWidget extends StatelessWidget {
                               const BorderRadius.all(Radius.circular(6)),
                           border: Border.all(
                             color: Theme.of(context).colorScheme.secondary,
-                            width: 1,
+                            width: 0.5,
                           ),
                           color: Theme.of(context).colorScheme.onBackground,
                         ),
@@ -123,7 +131,7 @@ class RadiosWidget extends StatelessWidget {
                               const BorderRadius.all(Radius.circular(6)),
                           border: Border.all(
                             color: Theme.of(context).colorScheme.secondary,
-                            width: 1,
+                            width: 0.5,
                           ),
                           color: Theme.of(context).colorScheme.onBackground,
                         ),
@@ -143,8 +151,9 @@ class RadiosWidget extends StatelessWidget {
                             decoration: BoxDecoration(
                               borderRadius: BorderRadius.circular(15),
                               border: Border.all(
-                                  color:
-                                      Theme.of(context).colorScheme.secondary),
+                                color: Theme.of(context).colorScheme.secondary,
+                                width: 0.5,
+                              ),
                             ),
                             padding: const EdgeInsets.symmetric(
                                 vertical: 1, horizontal: 3),
@@ -160,8 +169,9 @@ class RadiosWidget extends StatelessWidget {
                             decoration: BoxDecoration(
                               borderRadius: BorderRadius.circular(15),
                               border: Border.all(
-                                  color:
-                                      Theme.of(context).colorScheme.secondary),
+                                color: Theme.of(context).colorScheme.secondary,
+                                width: 0.5,
+                              ),
                             ),
                             padding: const EdgeInsets.symmetric(
                                 vertical: 1, horizontal: 3),
@@ -177,8 +187,9 @@ class RadiosWidget extends StatelessWidget {
                             decoration: BoxDecoration(
                               borderRadius: BorderRadius.circular(15),
                               border: Border.all(
-                                  color:
-                                      Theme.of(context).colorScheme.secondary),
+                                color: Theme.of(context).colorScheme.secondary,
+                                width: 0.5,
+                              ),
                             ),
                             padding: const EdgeInsets.symmetric(
                                 vertical: 1, horizontal: 3),
@@ -194,8 +205,9 @@ class RadiosWidget extends StatelessWidget {
                             decoration: BoxDecoration(
                               borderRadius: BorderRadius.circular(15),
                               border: Border.all(
-                                  color:
-                                      Theme.of(context).colorScheme.secondary),
+                                color: Theme.of(context).colorScheme.secondary,
+                                width: 0.5,
+                              ),
                             ),
                             padding: const EdgeInsets.symmetric(
                                 vertical: 1, horizontal: 3),
@@ -212,15 +224,20 @@ class RadiosWidget extends StatelessWidget {
                         decoration: BoxDecoration(
                           borderRadius: BorderRadius.circular(15),
                           border: Border.all(
-                              color: Theme.of(context).colorScheme.secondary),
+                            color: Theme.of(context).colorScheme.secondary,
+                            width: 0.5,
+                          ),
                           color: Theme.of(context).colorScheme.secondary,
                         ),
                         padding: const EdgeInsets.symmetric(
                             vertical: 1, horizontal: 5),
-                        child: Center(
-                          child: Text(
-                            'طلب',
-                            style: Theme.of(context).textTheme.subtitle2,
+                        child: InkWell(
+                          onTap: onTapDemand,
+                          child: Center(
+                            child: Text(
+                              'طلب',
+                              style: Theme.of(context).textTheme.subtitle2,
+                            ),
                           ),
                         ),
                       ),

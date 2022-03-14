@@ -6,10 +6,14 @@ class DatePickerWidget extends StatelessWidget {
   const DatePickerWidget({
     Key? key,
     required this.deliveryDay,
+    required this.label,
+    required this.size,
     required this.onChanged,
   }) : super(key: key);
 
   final DateTime deliveryDay;
+  final String label;
+  final double size;
   final ValueChanged<DateTime> onChanged;
 
   String getText(dateTime) {
@@ -47,7 +51,7 @@ class DatePickerWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      width: 200,
+      width: size,
       height: 40,
       decoration: BoxDecoration(
         borderRadius: const BorderRadius.all(Radius.circular(10)),
@@ -75,8 +79,9 @@ class DatePickerWidget extends StatelessWidget {
             Expanded(
               child: Center(
                 child: Text(
-                  getText(deliveryDay),
-                  style: Theme.of(context).textTheme.headline4,
+                  label == ''?
+                  getText(deliveryDay): label,
+                  style: Theme.of(context).textTheme.headline5,
                 ),
               ),
             ),

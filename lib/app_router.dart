@@ -206,6 +206,38 @@ class AppRouter {
         return MaterialPageRoute(
           builder: (_) => const NarrationsRadioScreen(),
         );
+      case '/rwNarrationsDatesAndQuantitiesScreen':
+        return MaterialPageRoute(
+          builder: (_) => const RWNarrationsDatesAndQuantitiesScreen(),
+        );
+      case '/hostingRadioScreen':
+        return MaterialPageRoute(
+          builder: (_) => const HostingRadioScreen(),
+        );
+      case '/rwHostingProgramsScreen':
+        return MaterialPageRoute(
+          builder: (_) => const RWHostingProgramsScreen(),
+        );
+      case '/quickNewsRadioScreen':
+        return MaterialPageRoute(
+          builder: (_) => const QuickNewsRadioScreen(),
+        );
+      case '/rwQuickNewsProgramsScreen':
+        return MaterialPageRoute(
+          builder: (_) => const RWQuickNewsProgramsScreen(),
+        );
+      case '/sponsorshipRadioScreen':
+        return MaterialPageRoute(
+          builder: (_) => const SponsorshipRadioScreen(),
+        );
+      case '/rwSponsorshipProgramsScreen':
+        return MaterialPageRoute(
+          builder: (_) => const RWSponsorshipProgramsScreen(),
+        );
+      case '/tvRadioScreen':
+        return MaterialPageRoute(
+          builder: (_) => const TvRadioScreen(),
+        );
       default:
         return MaterialPageRoute(
           builder: (_) => const Scaffold(

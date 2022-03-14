@@ -660,7 +660,7 @@ class OAODWCampaignItemsScreen extends StatelessWidget {
                             child: Image.asset(
                               'assets/img/wizard/1.png',
                               fit: BoxFit.cover,
-                              height: width * 0.5,
+                              height: width * 0.45,
                               width: width,
                             ),
                           ),

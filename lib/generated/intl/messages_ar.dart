@@ -21,7 +21,6 @@ class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'ar';
 
   final messages = _notInlinedMessages(_notInlinedMessages);
-
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
         "about": MessageLookupByLibrary.simpleMessage("حول"),
         "aboutTheApp": MessageLookupByLibrary.simpleMessage("حول التطبيق"),
@@ -37,6 +36,8 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("تفاصيل إضافية"),
         "ads": MessageLookupByLibrary.simpleMessage("الإعلانات"),
         "adsDetails": MessageLookupByLibrary.simpleMessage("تفاصيل الاعلانات"),
+        "advertisingPeakTimes":
+            MessageLookupByLibrary.simpleMessage("أوقات ذروة الإعلان"),
         "advertisingPlan":
             MessageLookupByLibrary.simpleMessage("الخطة الإعلانية"),
         "amountDetails": MessageLookupByLibrary.simpleMessage("تفاصيل المبلغ"),
@@ -54,9 +55,12 @@ class MessageLookup extends MessageLookupByLibrary {
         "byRegion": MessageLookupByLibrary.simpleMessage("حسب المنطقة"),
         "byType": MessageLookupByLibrary.simpleMessage("حسب النوع"),
         "campaign": MessageLookupByLibrary.simpleMessage("الحملة"),
+        "campaignDate": MessageLookupByLibrary.simpleMessage("تاريخ الحملة"),
         "campaignDuration": MessageLookupByLibrary.simpleMessage("مدة الحملة"),
+        "campaignEnd": MessageLookupByLibrary.simpleMessage("نهاية الحملة"),
         "campaignLocations":
             MessageLookupByLibrary.simpleMessage("أماكن الحملة"),
+        "campaignStart": MessageLookupByLibrary.simpleMessage("بداية الحملة"),
         "campaignStartDate":
             MessageLookupByLibrary.simpleMessage("تاريخ بداية الحملة"),
         "campaignType": MessageLookupByLibrary.simpleMessage("نوع الحملة"),
@@ -69,6 +73,8 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("تغيير كلمة المرور"),
         "chooseAPaymentMethod":
             MessageLookupByLibrary.simpleMessage("اختر طريقة الدفع"),
+        "chooseCampaignShowTimes":
+            MessageLookupByLibrary.simpleMessage("اختر أوقات عرض الحملة"),
         "chooseTheTypeOfAdvertisement":
             MessageLookupByLibrary.simpleMessage("اختر نوع الإعلان"),
         "chooseTheTypeOfRadioAds":
@@ -153,6 +159,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "newscastDuration": MessageLookupByLibrary.simpleMessage("مدة النشرة"),
         "newscastTimes": MessageLookupByLibrary.simpleMessage("أوقات النشرة"),
         "next": MessageLookupByLibrary.simpleMessage("التالي"),
+        "normalTimes":
+            MessageLookupByLibrary.simpleMessage("الأوقات الإعتيادية"),
         "notes": MessageLookupByLibrary.simpleMessage("ملاحظات"),
         "notifications": MessageLookupByLibrary.simpleMessage("الإشعارات"),
         "num": MessageLookupByLibrary.simpleMessage("رقم"),
@@ -216,6 +224,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("اطلب العرض الآن"),
         "resend": MessageLookupByLibrary.simpleMessage("أرسل مرة أخرى"),
         "review": MessageLookupByLibrary.simpleMessage("استعراض"),
+        "rushHours": MessageLookupByLibrary.simpleMessage("أوقات الذروة"),
         "save": MessageLookupByLibrary.simpleMessage("حفظ"),
         "segment": MessageLookupByLibrary.simpleMessage("الشريحة"),
         "selectTheStartDateOfTheAdvertisingCampaign":
@@ -261,7 +270,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "totalServices": MessageLookupByLibrary.simpleMessage("مجموع الخدمات"),
         "transferDuration": MessageLookupByLibrary.simpleMessage("مدة النقل"),
         "tv": MessageLookupByLibrary.simpleMessage("تلفزيون"),
-        "tvAd": MessageLookupByLibrary.simpleMessage("تلفزيون اعلاني"),
+        "tvAd": MessageLookupByLibrary.simpleMessage("تلفزيون إذاعي"),
         "tvAds": MessageLookupByLibrary.simpleMessage("إعلانات تلفزيونية"),
         "typeOfService": MessageLookupByLibrary.simpleMessage("نوع الخدمة"),
         "typesOfServices":

@@ -21,7 +21,6 @@ class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'en';
 
   final messages = _notInlinedMessages(_notInlinedMessages);
-
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
         "about": MessageLookupByLibrary.simpleMessage("About"),
         "aboutTheApp": MessageLookupByLibrary.simpleMessage("About the app"),
@@ -36,6 +35,8 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("Additional details"),
         "ads": MessageLookupByLibrary.simpleMessage("Ads"),
         "adsDetails": MessageLookupByLibrary.simpleMessage("Ads details"),
+        "advertisingPeakTimes":
+            MessageLookupByLibrary.simpleMessage("Advertising peak times"),
         "advertisingPlan":
             MessageLookupByLibrary.simpleMessage("Advertising plan"),
         "amountDetails": MessageLookupByLibrary.simpleMessage("Amount details"),
@@ -52,10 +53,13 @@ class MessageLookup extends MessageLookupByLibrary {
         "byRegion": MessageLookupByLibrary.simpleMessage("by region"),
         "byType": MessageLookupByLibrary.simpleMessage("By type"),
         "campaign": MessageLookupByLibrary.simpleMessage("Campaign"),
+        "campaignDate": MessageLookupByLibrary.simpleMessage("Campaign Date"),
         "campaignDuration":
             MessageLookupByLibrary.simpleMessage("Campaign duration"),
+        "campaignEnd": MessageLookupByLibrary.simpleMessage("Campaign End"),
         "campaignLocations":
             MessageLookupByLibrary.simpleMessage("Campaign locations"),
+        "campaignStart": MessageLookupByLibrary.simpleMessage("Campaign Start"),
         "campaignStartDate":
             MessageLookupByLibrary.simpleMessage("Campaign start date"),
         "campaignType": MessageLookupByLibrary.simpleMessage("Campaign type"),
@@ -68,6 +72,8 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("Change password"),
         "chooseAPaymentMethod":
             MessageLookupByLibrary.simpleMessage("Choose a payment method"),
+        "chooseCampaignShowTimes":
+            MessageLookupByLibrary.simpleMessage("Choose campaign show times"),
         "chooseTheTypeOfAdvertisement": MessageLookupByLibrary.simpleMessage(
             "Choose the type of advertisement"),
         "chooseTheTypeOfRadioAds": MessageLookupByLibrary.simpleMessage(
@@ -154,6 +160,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("Newscast duration"),
         "newscastTimes": MessageLookupByLibrary.simpleMessage("Newscast times"),
         "next": MessageLookupByLibrary.simpleMessage("Next"),
+        "normalTimes": MessageLookupByLibrary.simpleMessage("Normal times"),
         "notes": MessageLookupByLibrary.simpleMessage("Notes"),
         "notifications": MessageLookupByLibrary.simpleMessage("Notifications"),
         "num": MessageLookupByLibrary.simpleMessage("number"),
@@ -220,6 +227,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("Request the offer now"),
         "resend": MessageLookupByLibrary.simpleMessage("ٌResend"),
         "review": MessageLookupByLibrary.simpleMessage("Review"),
+        "rushHours": MessageLookupByLibrary.simpleMessage("Rush hours"),
         "save": MessageLookupByLibrary.simpleMessage("Save"),
         "segment": MessageLookupByLibrary.simpleMessage("Segment"),
         "selectTheStartDateOfTheAdvertisingCampaign":

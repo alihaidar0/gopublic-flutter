@@ -112,6 +112,8 @@ class IndoorWizardScreen extends StatelessWidget {
                       builder: (context, gridOutdoorWizardState) {
                         return DatePickerWidget(
                           deliveryDay: gridOutdoorWizardState.date,
+                          label: '',
+                          size: 200,
                           onChanged: (deliveryDay) {
                             context
                                 .read<IndoorWizardBloc>()
@@ -135,6 +137,7 @@ class IndoorWizardScreen extends StatelessWidget {
                       builder: (context, gridOutdoorWizardState) {
                         return CounterWidget(
                           duration: gridOutdoorWizardState.duration,
+                          width: 130,
                           increment: () {
                             context
                                 .read<IndoorWizardBloc>()

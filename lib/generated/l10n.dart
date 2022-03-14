@@ -1,7 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-
 import 'intl/messages_all.dart';
 
 // **************************************************************************
@@ -161,6 +160,16 @@ class S {
     );
   }
 
+  /// `Advertising peak times`
+  String get advertisingPeakTimes {
+    return Intl.message(
+      'Advertising peak times',
+      name: 'advertisingPeakTimes',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Advertising plan`
   String get advertisingPlan {
     return Intl.message(
@@ -291,6 +300,16 @@ class S {
     );
   }
 
+  /// `Campaign Date`
+  String get campaignDate {
+    return Intl.message(
+      'Campaign Date',
+      name: 'campaignDate',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Campaign duration`
   String get campaignDuration {
     return Intl.message(
@@ -301,11 +320,31 @@ class S {
     );
   }
 
+  /// `Campaign End`
+  String get campaignEnd {
+    return Intl.message(
+      'Campaign End',
+      name: 'campaignEnd',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Campaign locations`
   String get campaignLocations {
     return Intl.message(
       'Campaign locations',
       name: 'campaignLocations',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Campaign Start`
+  String get campaignStart {
+    return Intl.message(
+      'Campaign Start',
+      name: 'campaignStart',
       desc: '',
       args: [],
     );
@@ -396,6 +435,16 @@ class S {
     return Intl.message(
       'Choose a payment method',
       name: 'chooseAPaymentMethod',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Choose campaign show times`
+  String get chooseCampaignShowTimes {
+    return Intl.message(
+      'Choose campaign show times',
+      name: 'chooseCampaignShowTimes',
       desc: '',
       args: [],
     );
@@ -1011,6 +1060,16 @@ class S {
     );
   }
 
+  /// `Normal times`
+  String get normalTimes {
+    return Intl.message(
+      'Normal times',
+      name: 'normalTimes',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Notes`
   String get notes {
     return Intl.message(
@@ -1513,6 +1572,16 @@ class S {
     );
   }
 
+  /// `Rush hours`
+  String get rushHours {
+    return Intl.message(
+      'Rush hours',
+      name: 'rushHours',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Save`
   String get save {
     return Intl.message(
@@ -1956,10 +2025,8 @@ class AppLocalizationDelegate extends LocalizationsDelegate<S> {
 
   @override
   bool isSupported(Locale locale) => _isSupported(locale);
-
   @override
   Future<S> load(Locale locale) => S.load(locale);
-
   @override
   bool shouldReload(AppLocalizationDelegate old) => false;
 

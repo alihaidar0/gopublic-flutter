@@ -113,6 +113,8 @@ class GODWCampaignDateScreen extends StatelessWidget {
                       builder: (context, gridOutdoorWizardState) {
                         return DatePickerWidget(
                           deliveryDay: gridOutdoorWizardState.date,
+                          label: '',
+                          size: 200,
                           onChanged: (deliveryDay) {
                             context.read<GridOutdoorWizardBloc>().add(
                                 GridOutdoorChangeDateEvent(date: deliveryDay));
@@ -135,6 +137,7 @@ class GODWCampaignDateScreen extends StatelessWidget {
                       builder: (context, gridOutdoorWizardState) {
                         return CounterWidget(
                           duration: gridOutdoorWizardState.duration,
+                          width: 130,
                           increment: () {
                             context
                                 .read<GridOutdoorWizardBloc>()
