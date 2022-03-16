@@ -120,7 +120,10 @@ class RadioWizardScreen extends StatelessWidget {
                     ),
                     RadioWizardWidget(
                       size: deviceData.screenWidth * 0.4,
-                      onTap: () {},
+                      onTap: () {
+                        Navigator.of(context)
+                            .pushNamed('/recordingRadioScreen');
+                      },
                       category: S.of(context).adRecording,
                       image: 'assets/img/radio/recording.png',
                     ),
@@ -133,7 +136,10 @@ class RadioWizardScreen extends StatelessWidget {
                   children: [
                     RadioWizardWidget(
                       size: deviceData.screenWidth * 0.4,
-                      onTap: () {},
+                      onTap: () {
+                        Navigator.of(context)
+                            .pushNamed('/outdoorStreamingScreen');
+                      },
                       category: S.of(context).outdoorStreaming,
                       image: 'assets/img/radio/outdoor-streaming.png',
                     ),

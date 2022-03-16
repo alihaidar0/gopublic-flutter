@@ -238,6 +238,14 @@ class AppRouter {
         return MaterialPageRoute(
           builder: (_) => const TvRadioScreen(),
         );
+      case '/recordingRadioScreen':
+        return MaterialPageRoute(
+          builder: (_) => const RecordingRadioScreen(),
+        );
+      case '/outdoorStreamingScreen':
+        return MaterialPageRoute(
+          builder: (_) => const OutdoorStreamingScreen(),
+        );
       default:
         return MaterialPageRoute(
           builder: (_) => const Scaffold(

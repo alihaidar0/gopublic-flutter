@@ -57,6 +57,8 @@ flutter:
     - assets/img/main-screen/
     - assets/img/radio/
     - assets/img/narrations/
+    - assets/img/recording/
+    - assets/img/outdoor-streaming/
     - assets/img/tv/
     - assets/img/radios/
     - assets/img/wizard/
