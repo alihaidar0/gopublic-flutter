@@ -7,4 +7,5 @@ export 'offers_screen/offers_screen.dart';
 export 'outdoor_wizard/outdoor_wizard.dart';
 export 'radio_wizard/radio_wizard.dart';
 export 'splash_screen/splash_screen.dart';
+export 'tv_wizard/tv_wizard.dart';
 export 'widgets/widgets.dart';

@@ -246,6 +246,10 @@ class AppRouter {
         return MaterialPageRoute(
           builder: (_) => const OutdoorStreamingScreen(),
         );
+      case '/tvWizardScreen':
+        return MaterialPageRoute(
+          builder: (_) => const TvWizardScreen(),
+        );
       default:
         return MaterialPageRoute(
           builder: (_) => const Scaffold(

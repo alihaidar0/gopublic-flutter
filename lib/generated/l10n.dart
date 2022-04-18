@@ -110,6 +110,16 @@ class S {
     );
   }
 
+  /// `AD Tape`
+  String get adTape {
+    return Intl.message(
+      'AD Tape',
+      name: 'adTape',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Ad type`
   String get adType {
     return Intl.message(
@@ -465,6 +475,16 @@ class S {
     return Intl.message(
       'Choose the type of radio advertisement',
       name: 'chooseTheTypeOfRadioAds',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Choose the type of tv advertisement`
+  String get chooseTheTypeOfTvAds {
+    return Intl.message(
+      'Choose the type of tv advertisement',
+      name: 'chooseTheTypeOfTvAds',
       desc: '',
       args: [],
     );

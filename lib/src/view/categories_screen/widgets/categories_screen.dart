@@ -131,7 +131,9 @@ class CategoriesScreen extends StatelessWidget {
                   children: [
                     CategoryWidget(
                       width: 110,
-                      onTap: () {},
+                      onTap: () {
+                        Navigator.of(context).pushNamed('/tvWizardScreen');
+                      },
                       category: S.of(context).tvAds,
                       image: 'assets/icons/categories/tv.svg',
                     ),

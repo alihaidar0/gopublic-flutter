@@ -29,6 +29,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "adPlaces": MessageLookupByLibrary.simpleMessage("أماكن الإعلانات"),
         "adPrice": MessageLookupByLibrary.simpleMessage("سعر الاعلان"),
         "adRecording": MessageLookupByLibrary.simpleMessage("تسجيل إعلاني"),
+        "adTape": MessageLookupByLibrary.simpleMessage("شريط اعلاني"),
         "adType": MessageLookupByLibrary.simpleMessage("نوع الإعلان"),
         "addToCart":
             MessageLookupByLibrary.simpleMessage("إضافة إلى سلة الطلبات"),
@@ -79,6 +80,8 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("اختر نوع الإعلان"),
         "chooseTheTypeOfRadioAds":
             MessageLookupByLibrary.simpleMessage("اختر نوع إعلانات الراديو"),
+        "chooseTheTypeOfTvAds":
+            MessageLookupByLibrary.simpleMessage("اختر نوع إعلانات التلفزيون"),
         "complete": MessageLookupByLibrary.simpleMessage("تم"),
         "confirm": MessageLookupByLibrary.simpleMessage("تأكيد"),
         "confirmIdentity": MessageLookupByLibrary.simpleMessage("تأكيد الهوية"),

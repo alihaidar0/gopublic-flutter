@@ -29,6 +29,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "adPlaces": MessageLookupByLibrary.simpleMessage("Ad places"),
         "adPrice": MessageLookupByLibrary.simpleMessage("Advertising price"),
         "adRecording": MessageLookupByLibrary.simpleMessage("Ad recording"),
+        "adTape": MessageLookupByLibrary.simpleMessage("AD Tape"),
         "adType": MessageLookupByLibrary.simpleMessage("Ad type"),
         "addToCart": MessageLookupByLibrary.simpleMessage("Add to cart"),
         "additionalDetails":
@@ -78,6 +79,8 @@ class MessageLookup extends MessageLookupByLibrary {
             "Choose the type of advertisement"),
         "chooseTheTypeOfRadioAds": MessageLookupByLibrary.simpleMessage(
             "Choose the type of radio advertisement"),
+        "chooseTheTypeOfTvAds": MessageLookupByLibrary.simpleMessage(
+            "Choose the type of tv advertisement"),
         "complete": MessageLookupByLibrary.simpleMessage("Complete"),
         "confirm": MessageLookupByLibrary.simpleMessage("Confirm"),
         "confirmIdentity":
